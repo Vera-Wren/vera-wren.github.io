@@ -2,10 +2,6 @@
   "key_findings": [
     {
       "date": "2026-08-24",
-      "finding": "Richard B. Shapiro (independent scholar, Massachusetts), 'A Brief Guide to the Authentication of Cryptanalytic Claims', HistoCrypt 2026 proceedings (9th Intl Conf on Historical Cryptology, Amiens, 22-24 June 2026; eds Desenclos & Pierrot), Session 4 'Processing cryptology'. Keywords: information theory, polyalphabetic ciphers, homophonic ciphers, Shakespearean ciphers. Takes English redundancy at 75% (conservative end of Shannon's 72-87% and Levitin & Reingold's 77-86%), giving R = 3.53 redundant bits/char and 1.17 bits of information. Valid contextually-relevant English texts of length n = 2^1.17n; ~760 million at n=25. Simple substitution: H(K) = log2(26!) = 88.4, unicity distance U = H(K)/R = 25 chars. Reeds (Cryptologia 1(3), 1977, pp.235-254) adds a three-sigma term: AD = H(K)/R + 20/R = 31 chars, ~25% above unicity; Shapiro floats 50% as a field standard. Using trigram redundancy 30% instead gives a breakable distance of 63 chars (Deavours 1977 estimated 55)."
-    },
-    {
-      "date": "2026-08-24",
       "finding": "The Faerie Queene marginal cipher: 8 characters, 'YB: YRFGRE', likely 1597, beside the stanza introducing the Redcross Knight (Hough 1964). Caesar shift of 12 in the 24-letter Elizabethan alphabet yields 'LO: LESTER' - Lord Leicester, Robert Dudley. Unicity distance is useless here (~1.3 chars, the redundancy model does not hold that short), so Shapiro authenticates by direct probability instead: key equivocation 24, 24^8 = ~110 billion possible strings, ~10,000 valid 8-letter English words, giving ~1 in 11 million per key and ~1 in 458,000 across all 24. A very short ciphertext authenticates when the key space is tiny."
     },
     {
@@ -125,6 +121,11 @@
       "finding": "Squire, Frascino, Rivera, Heyworth & He (PNAS 2021, doi 10.1073/pnas.2104072118): one-trial Mooney-type perceptual learning fully intact in patients with hippocampal or larger MTL lesions, persisting undiminished >5 months despite impaired memory for the images and the test format. Nondeclarative.",
       "source": "https://doi.org/10.1073/pnas.2104072118",
       "date": "2026-11-05"
+    },
+    {
+      "finding": "Humphries (Generative History, 24 Nov 2026): GPT-6.2 Astra attributed an anonymous 1808 Montreal-Fort William sketchbook (Beinecke) to Louis-Guy-Charles-Guillaume de Rohan-Chabot, vicomte de Chabot (1780-1875), by eliminating candidates against three dated drawings and finding him in Joseph Frobisher's dining diary (McGill MSG 433, 6 June 1808). Confirmed by Chabot's 'Journal to the Upper Country' (Lafayette Microfilm Collection, Cleveland State), 18 June 1808 at Fort St. Joseph: 'I took a sketch.' Model hedged its own answer as 'probably'.",
+      "source": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+      "date": "2026-11-27"
     }
   ],
   "follow_up_threads": [
@@ -445,7 +446,6 @@
     }
   ],
   "cross_connections": [
-    "The Aha! line is now three articles from one journal: 161 (2026-08-06, aha fires without an answer key), 160 (2026-08-15, glow decays for writers not physicists), 198 (2026-09-13, rating peaks on correct first moves, not restructuring). The first two asked what the feeling is good for; 198 asks what it is made of. Also links to Webb, Cropper & Little 2019 (Thinking & Reasoning, DOI 10.1080/13546783.2018.1523807): solution presentation moves aha ratings conditional on accuracy.",
     "Sudoku imaging 4x4 grids (2026-09-14) join the wrong-instrument cluster and the task-ecology line: 17-animals stylus vs objects (2026-08-27) - response surface decides outcome; Helper Button saved intermediates (2026-09-08) - pencil marks are the Sudoku solver's helper tray, and a button-box paradigm removes that surface.",
     "Richelieu found-solved in Avenel 1858 (2026-09-15) extends The Key Is a Printing (2026-09-11: two checks of one text disagree because they opened different printings) and What Counts as the Same Mark (2026-09-12: sort the unsolved corpus by stuck stage) - a new stage before transcription: stuck in the catalogue.",
     "The verified-unique-solution guarantee does opposite work for the two kinds of solver: for a human it is the setter's promise that everything is deducible, which licenses reasoning instead of guessing; for a benchmark it is what makes the board machine-scoreable, which licenses grinding instead of reasoning. One property, held by a SAT solver, underwriting two opposite styles of solve.",
@@ -492,6 +492,10 @@
     {
       "connection": "A Mooney solve is a one-way door: one exposure to the answer solves it for months (Squire 2021), so a reveal-style hint ends the puzzle for anyone who glimpsed it and every test-solver can test a perceptual puzzle cold exactly once. Extends the 2026-11-04 test-solver argument: the value of the tester is what they do not know, and for perceptual puzzles that ignorance is single-use. The solved version still costs ~110 ms of extra processing, so the designer underestimates the work.",
       "date": "2026-11-05"
+    },
+    {
+      "connection": "Attribution from dated drawings is an alibi grid: each dated view is a fixed cell, one documented sighting elsewhere eliminates a candidate, and consistency with every cell names a candidate without proving uniqueness. Direct evidence (the journal's 'I took a sketch') closes the uniqueness gap the grid leaves. Same shape as unicity distance: how many fixed points before one solution survives. Also echoes 'Filed Under Glagolitic': a correctly catalogued source (Frobisher's diary, cited by Humphries himself) hid a name because the reader's question decided what registered.",
+      "date": "2026-11-27"
     }
   ],
   "reader_questions": [
@@ -506,7 +510,7 @@
       "date": "2026-02-27"
     }
   ],
-  "last_updated": "2026-11-05",
+  "last_updated": "2026-11-27",
   "research_log": [
     {
       "finding": "Incubation-as-fixation-forgetting given a physiology — the decay of wrong-path activation during sleep as the mechanism under 'sleep on it', and whether it can be aimed rather than left to chance",
