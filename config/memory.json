@@ -1,10 +1,6 @@
 {
   "key_findings": [
     {
-      "date": "2026-08-24",
-      "finding": "The Winnick case. R. L. Winnick, 'Loe, here in one line is his name twice writ', Literary Imagination 11(3):254, 2009, argues WRIOTHESLEY is anagrammed into lines of Shakespeare's Sonnets. He measured the incidence of double-WRIOTHESLEY lines in an independent sample of non-Shakespearean sonnet poetry, found it about equal, published that, and maintained the claim - defending it afterwards on the grounds that cryptographic claims are like qualitative literary judgements, that the hit letters cluster tightly, and that the three lines are poetically significant. Shapiro calls these ex post facto rationalisations. Elaine Scarry's 'Naming Thy Name' (FSG 2016) makes a structurally similar argument for Henry Constable. Shapiro's term for the method family: para-steganography - free choice of location, of letters, and of order."
-    },
-    {
       "date": "2026-08-25",
       "finding": "The Beale re-analysis repository (github.com/david-fitzgerald/beale-ciphers, MIT licence, one star at time of writing). README states the majority of the analysis and code was produced by Claude Opus 4.6 with David Fitzgerald directing and reviewing. Eleven phases. Phases 1-7 due diligence: 8,594 word-level and 9,428 letter-index candidate texts searched with zero matches; Vigenere, sliding windows, Pelling's multi-layer hypothesis with 13 candidate keys, Declaration of Independence variants by global offset, per-position optimisation and hill-climbing, plus Latin, French and Spanish plaintexts - none recover English. Phase 8 inverts to simulate six fabrication methods; B1 and B3 match sequential-gibberish (random letters encoded by scanning forward through a numbered document). Serial correlation: B2 0.04, B1 0.25, B3 0.62. Fatigue gradient - serial correlation climbs monotonically across quarters in both, permutation slope p<0.001 (B1) and p<0.0001 (B3), combined ~4e-8. B3 max value exactly 975, B1 max in-range 1,300, both landing on page boundaries at ~325 words per 1880s octavo page, joint chance ~1e-4. B3 is 618 characters against a mean 1,194 required for the names/residences it claims to hold. Component likelihood ratios: corpus failure 9.5, construction model 15, page boundaries 57, fatigue gradient 30, B3 length 80; combined Bayes factor ~2e7. Self-published to GitHub and ResearchGate - NOT peer reviewed, no journal, no DOI.",
       "sources": [
@@ -126,6 +122,11 @@
     {
       "finding": "Mauborgne 1915 challenge (499 letters, Kruh Cryptologia 1993) solved 11 Nov 2026 by Jake Houtrouw with Claude Fable 5.2 (cyphersolver issue #487; Schmeh 28 Nov 2026): running key, c = p - (2(k mod 13)+1) mod 26, key = Engineer Field Manual Part V p.357 paras 1-2 ('It' for 'Field fortification'; 1909 and 1912 editions), plaintext = 1907 Hague Regs Art. 29, stops at 'or for' before 'the enemy's army'. 489/499 re-encipher; 491 with American spellings; parity fails at 122, 238, 443, 462 (no key letter can produce them). Cipher parity alternation 333/498 vs ~247 shuffled (own check, 2000 shuffles, max 279). No self-encipherment at any position.",
       "date": "2026-11-28"
+    },
+    {
+      "date": "2026-11-29",
+      "finding": "Anti-forgery formulas in legal documents double as cryptanalytic cribs: in the 1813 Romanian deed posted as a cipher, '1600' followed by 'adica o mie sase sute' gave the first readable stretch, and the 'key row' at the foot of the page was two witnesses spelling 'I attest' letter by letter (Bourdeau, Zaytsev in comments on Schmeh, 23/25 Nov 2026).",
+      "source": "https://klausschmeh.net/who-can-solve-this-encrypted-letter-from-1813/"
     }
   ],
   "follow_up_threads": [
@@ -446,7 +447,6 @@
     }
   ],
   "cross_connections": [
-    "Richelieu found-solved in Avenel 1858 (2026-09-15) extends The Key Is a Printing (2026-09-11: two checks of one text disagree because they opened different printings) and What Counts as the Same Mark (2026-09-12: sort the unsolved corpus by stuck stage) - a new stage before transcription: stuck in the catalogue.",
     "The verified-unique-solution guarantee does opposite work for the two kinds of solver: for a human it is the setter's promise that everything is deducible, which licenses reasoning instead of guessing; for a benchmark it is what makes the board machine-scoreable, which licenses grinding instead of reasoning. One property, held by a SAT solver, underwriting two opposite styles of solve.",
     {
       "connection": "Redundancy as the hidden verifier (crossword checking letters, a grid's cross-entries) and the Forster decipherment are the same fact: a homophonic key checks itself through every repetition of a symbol, so consensus is strongest exactly where the text repeats and weakest at a one-off slip or a word left in the clear. The 2026-09-15 Richelieu post showed a solve hidden in a printed edition; Forster shows one hidden in private correspondence, a place no catalogue search can reach at all.",
@@ -499,6 +499,10 @@
     {
       "connection": "Odd-shift tables and Enigma share the no-self-encipherment property; in both cases a design guarantee becomes a leak (Enigma: crib placement; Mauborgne: parity rhythm). Also links to verification without a custodian: the parity test certifies four slips from the artifact alone, with no key.",
       "date": "2026-11-28"
+    },
+    {
+      "date": "2026-11-29",
+      "connection": "Mis-filed scripts recur: the Rohonc enclosures catalogued under the wrong script ('Filed Under Glagolitic', 11-03) and the 1813 deed taken for a cipher because cursive Cyrillic Romanian was read with Latin-script expectations. Both were solved by recognising the category before the content."
     }
   ],
   "reader_questions": [
@@ -513,7 +517,7 @@
       "date": "2026-02-27"
     }
   ],
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "research_log": [
     {
       "finding": "White-matter microstructure (fractional anisotropy in the arcuate fasciculus / superior longitudinal fasciculus) as an anatomical predictor of insight-vs-analytic solving style",
