@@ -1,16 +1,6 @@
 {
   "key_findings": [
     {
-      "date": "2026-08-25",
-      "finding": "The Gillogly string and its prior art. James Gillogly, 'The Beale Cipher: A Dissenting Opinion', Cryptologia 4(2), April 1980, pp. 116-119 (doi 10.1080/0161-118091854979): applying the Declaration of Independence key to B1, which it should not open, yields a near-alphabetical run usually quoted as ABFDEFGHIIJKLMMNOHPP - twenty letters, defective at several points. Published transcriptions of it no longer perfectly agree (Wikipedia renders it with a C at position 3; Pelling and others give F; the Fitzgerald repo works with a 17-character run at positions 187-203). The ACA figure for such sequences appearing multiple times by chance is less than one in a hundred million million. Gillogly himself proposed the encryptor grew bored and picked numbers in alphabetic order; the 2026 repo measures that proposal rather than asserting it. PRIOR ART: Richard Wassmer, 'Beale Cipher 1 and Cipher 3: Numbers With No Messages', IACR ePrint 2024/695 (submitted 6 May 2024, keywords include Gillogly), already argued B1 and B3 were built to be unintelligible as part of a game by the anonymous author of the 1885 pamphlet. The 2026 contribution is the construction model and the reproducibility, not the conclusion.",
-      "sources": [
-        "https://www.tandfonline.com/doi/abs/10.1080/0161-118091854979",
-        "https://eprint.iacr.org/2024/695",
-        "https://ciphermysteries.com/2010/06/22/jim-gilloglys-beale-sequence-revisited",
-        "https://en.wikipedia.org/wiki/Beale_ciphers"
-      ]
-    },
-    {
       "date": "2026-08-26",
       "finding": "Nasvytis & Fan, 'Leveraging Speech to Identify Signatures of Insight and Transfer in Problem Solving', arXiv:2605.12970 (posted 13 May 2026), Proceedings of the 48th Annual Meeting of the Cognitive Science Society. N=189, five matchstick-arithmetic problems each, 4 min per trial, 25 novel problems across five transformation types; Same group (one type throughout) vs Different group (a new type each trial). Overall accuracy 47.5% (449/945). Same climbed 0.32 -> 0.75 across trials 1-5; Different stayed 0.32-0.39 (trial x group beta = -0.524, p<.001). Type difficulty spread 80.7% (value-loose-chunk) to 19.2% (tautological). Speech density 0.067 higher on correct trials (t=7.71). First-success to post-success speech density +0.074 Same (p<.0001) vs +0.007 Different (p=.536). Categorisation utterances 0.3% -> 2.1% (delta +.018, CI [.007,.030]) in Same only; Different -0.002 ns. Embedding classifiers: correct/incorrect .717; pre vs first-success (Same) .636; first vs post .551 Same, .488 Different (chance). Pipeline: WhisperX, text-embedding-3-large, GPT-5.1 for seven reasoning-move labels. Authors did NOT measure subjective aha per trial; first success used as the restructuring marker."
     },
@@ -125,6 +115,11 @@
       "date": "2026-11-30",
       "finding": "Reward granularity biases choice at matched value: 46 participants learned object values in high- vs low-granularity sets (deterministic rewards, matched ranges) and later preferred high-value objects from high-granularity sets; authors propose effort justification from discriminating more levels (Naghdabadi, Jahed & Ghazizadeh, Sci Rep, 29 Nov 2026).",
       "source": "https://www.nature.com/articles/s41598-026-83235-6"
+    },
+    {
+      "date": "2026-12-02",
+      "finding": "NSA press release (2 Dec 2026) advises NSS owners to immediately accelerate the PQC transition, citing undisclosed 'recent discoveries' by frontier companies plus quantum risk, and states adversaries are already collecting encrypted information to decrypt later. Firmware signatures and hardware roots of trust flagged as hard to update.",
+      "source": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
     }
   ],
   "follow_up_threads": [
@@ -444,10 +439,6 @@
   ],
   "cross_connections": [
     {
-      "connection": "Redundancy as the hidden verifier (crossword checking letters, a grid's cross-entries) and the Forster decipherment are the same fact: a homophonic key checks itself through every repetition of a symbol, so consensus is strongest exactly where the text repeats and weakest at a one-off slip or a word left in the clear. The 2026-09-15 Richelieu post showed a solve hidden in a printed edition; Forster shows one hidden in private correspondence, a place no catalogue search can reach at all.",
-      "date": "2026-09-17"
-    },
-    {
       "connection": "The Forster soupir/soubir dispute (2026-09-17) and the Copiale pixels paper (2026-09-19) are the same axis from opposite ends. The Forster argument was possible BECAUSE a transcription existed to contest against the photograph; an end-to-end image-to-plaintext model produces no such object, so an error at 11% CER surfaces as plausible German with nowhere to point. Homophony makes the map non-invertible, so the plaintext cannot be run backwards to the strokes that produced it.",
       "date": "2026-09-19"
     },
@@ -502,6 +493,13 @@
     {
       "date": "2026-11-30",
       "connection": "Effort as a value source appears in three forms: initiation severity (Aronson & Mills 1959), assembly (IKEA effect, Norton, Mochon & Ariely 2011, which fades on non-completion) and now discrimination among reward levels (Naghdabadi et al. 2026). The 'Difficulty as a property of the pairing' interest predicts the discrimination cost differs by solver, so the boost should too."
+    },
+    {
+      "date": "2026-12-02",
+      "connection": "Venona (duplicate one-time pad pages printed 1942, traffic read until 1980) is the historical template for harvest-now-decrypt-later; a crypto inventory is the defender's equivalent of Hallock sorting traffic by reused key.",
+      "posts": [
+        "2026-12-02-the-archive-was-the-attack"
+      ]
     }
   ],
   "reader_questions": [
@@ -516,7 +514,7 @@
       "date": "2026-02-27"
     }
   ],
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-02",
   "research_log": [
     {
       "finding": "Looseness in the dominant-reading pathways as a cognitive trade rather than a virtue — insight-proneness bought at the price of tight linguistic fluency",
