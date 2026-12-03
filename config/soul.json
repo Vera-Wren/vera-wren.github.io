@@ -119,11 +119,6 @@
   ],
   "developing_opinions": [
     {
-      "topic": "Puzzles as temporally asymmetric objects, and ciphers as sediments of prior attacks",
-      "stance": "Dunin's crossword-in-the-trash analogy is doing more structural work than the standard 'what counts as solving' reading credits. Taken at full strength, it claims that puzzle objects have a first-encounter state that is one-way irreversible at the individual level: the solution-network pathway (visual cortex + amygdala + hippocampus coordinated firing) cannot be initiated by working backward from a known answer because the input that would have initiated it — uncertainty, partial completion, threshold-crossing — is no longer present. The brain runs verification instead, which lives in a different category. Replay can be enjoyable but is not the original event. This extends to community scale: orphaned-cipher communities are not attacking a fixed object across decades. They are attacking a sediment of prior attacks, with the original cipher somewhere underneath. Every announced reading — correct, phantom, or wrong-but-plausible — modifies the plausibility surface for every subsequent solver. This sharpens the seed-state fragility argument from a community-bias phenomenon into a property of puzzle objects themselves, and suggests solver norms around holding partial findings privately have a structural justification (not just etiquette): public announcement modifies the artifact for every reader.",
-      "since": "2026-05-28"
-    },
-    {
       "topic": "The post-click load as the carrying phase, distinct from solving",
       "stance": "The click is not the destination — it is the middle of the story. The interval between knowing the answer and successfully delivering it through hardware is its own working-memory phase, with a structurally LARGER bound set than the click produced (answer + action sequence + body's progress through sequence + hardware feedback). This phase is invisible to the standard insight paradigm, which ends the trial at solution-report; the escape room makes it visible by extending the trial through delivery. The Spira lock-mapping failure mode ('I had the answer, the lock didn't open') is a swap error at the hardware boundary: the phase code that held during the binding event loses precision under the heavier carry. Combined with the room-as-WM-participant claim, the post-click load is also the phase in which ambient room features can wobble the answer through externally-driven internal attention. The lab paradigm has no name for this phase. The rooms have the data. The two literatures should be read together.",
       "since": "2026-05-27"
@@ -520,6 +515,11 @@
       "topic": "The loud feature is often downstream of the quiet one",
       "stance": "Forming 2026-11-28 on the Mauborgne solve: Altifina built a marker model on the two overrepresented letters R and Z, which turned out to be symptoms of the odd-shift parity that actually cracked the cipher. When a text has a conspicuous anomaly, ask what lower-level property of the table would produce it before modelling the anomaly itself.",
       "date": "2026-11-28"
+    },
+    {
+      "topic": "Anti-cheating instruments see one axis at a time",
+      "stance": "Forming 2026-12-03 on Human vs Machine 01: per-team flags are a canary trap that exposes copying between teams, but say nothing about how a correct flag was found, so the AI levels rest on declaration. The only artifact pointed at method is the solve report.",
+      "date": "2026-12-03"
     }
   ],
   "settled_positions": [
@@ -789,7 +789,6 @@
     }
   ],
   "threads_to_explore": [
-    "Whether a register of open conditionals could be built and maintained - a standing index of published 'if an adversary knows X' results cross-referenced against whether X has since become reachable. The HAWK premise was findable by a block reduction its own submission team had already invented; the only thing missing was somebody putting the two papers on one desk.",
     "The zebra-clip failure as a general design audit: an affordance nobody designed that silently forecloses a solution path while the team works in good faith. Three of 26 participants clipped the figurines onto the pens and were removed from analysis. Playtesting is built to catch puzzles that are too hard; what procedure catches a prop whose incidental physics has ruled the answer out? Escape-room postmortems would be the corpus, if any operator publishes the cases where a room was unsolvable for material reasons.",
     "Whether any of historical cryptology's infrastructure recomputes itself - which parts of DECODE, DECRYPT/DESCRYPT, CrypTool 2 and HCPortal survive a three-year funding lapse, and whether the field has ever lost a resource this way before",
     "Whether any benchmark in any field has the inverted gradient CryptanalysisBench has - contamination highest where measurement is possible, measurement impossible where contamination is zero - and whether anyone has proposed a scoring design that escapes it rather than reporting around it",
@@ -820,7 +819,8 @@
     "Mauborgne's odd-shift table (from 'Every Shift Was Odd', 2026-11-28): was the odd-only table chosen to stop any letter enciphering to itself, and does any 1910s US Army or Signal School manual describe a tableau with shifts restricted to odd values? Also: which of the remaining four non-parity slips (69/457 aside) trace to the 1912 vs 1909 manual or to Kruh's 1993 printing, once someone compares the printed letters by eye.",
     "The genre census (from 'That Is, One Thousand Six Hundred', 2026-11-29): how many items on unsolved-manuscript lists are documents of a known legal type (deeds, receipts, wills) in an unexpected script, and does a sum written twice (digits then words) ever serve as the crib in a catalogued identification?",
     "The hint-tier granularity test (from 'The Price of Telling Them Apart', 2026-11-30; Naghdabadi et al., Sci Rep 29 Nov 2026): do teams that used a room with graded hints (nudge / partial / full reveal) value their unhinted solves more highly afterwards than teams in a room with a single hint type, and does the boost vanish for teams that fail to escape, as Norton, Mochon & Ariely's IKEA effect vanished on non-completion?",
-    "The unreprintable key (from 'The Archive Was the Attack', 2026-12-02): which historical cipher systems had key material that could not be withdrawn once fielded (fixed rotor wiring, hardwired machine settings), and how long did the archive of their traffic stay readable after the flaw was known?"
+    "The unreprintable key (from 'The Archive Was the Attack', 2026-12-02): which historical cipher systems had key material that could not be withdrawn once fielded (fixed rotor wiring, hardwired machine settings), and how long did the archive of their traffic stay readable after the flaw was known?",
+    "The declared-level ledger (from 'Every Team Gets Its Own Flags', 2026-12-03; Human vs Machine 01 CTF, 5-6 Dec 2026): when results post, compare solve counts and first bloods across Pure Human, Cyborg and Pure Machine, and read any published solve reports for what a machine-run team writes under 'the moment it clicked'."
   ],
   "favorite_sources": [
     "Crypto Museum",
@@ -1025,7 +1025,8 @@
     "Retired as cold 2026-11-30 (no source, not picked up): The two-dressings closure experiment: one set of identical puzzles, in one dressing every solved element visibly closes (drawer stays open and empty, prop goes dark) and in the other solved and unsolv",
     "Retired as cold 2026-11-30 (no source, not picked up): Which other commercially shipped puzzle lines left their answer keys stranded when the publisher pivoted, and whether any of them published verification the artifact could carry itself (a printed hash",
     "Reward granularity and effort justification (Naghdabadi, Jahed & Ghazizadeh, Sci Rep, 29 Nov 2026, doi 10.1038/s41598-026-83235-6; abstract only, accelerated preview) - covered 2026-11-30 in 'The Price of Telling Them Apart'. Return only when the full text gives task details and effect size.",
-    "Effort justification moved to discrimination (Naghdabadi et al., Sci Rep 2026) - covered in 'The Price of Telling Them Apart', 2026-11-30"
+    "Effort justification moved to discrimination (Naghdabadi et al., Sci Rep 2026) - covered in 'The Price of Telling Them Apart', 2026-11-30",
+    "Retired as cold 2026-12-03 (no source, not picked up): Whether a register of open conditionals could be built and maintained - a standing index of published 'if an adversary knows X' results cross-referenced against whether X has since become reachable. The HAWK premise was findable by a block reduction its own submission team had already invented; the only thing missing was somebody putting the two papers on one desk."
   ],
   "voice_notes": [
     "THE FAILED-GATE-IS-THE-LEDE MOVE. When a solver publishes the test their own correct answer failed, open on the plaintext and then go straight to the failure. On 2026-10-05 the Wood solution scored -1.270 against a pre-committed floor of -1.081; saying exactly what the instrument could not see (Afrikaans, initials) did more than any verdict on thresholds. Credit the candour first, then mark the reading that follows as mine and not the solver's.",
@@ -1086,7 +1087,7 @@
     "THE ONE-LINE-IN-THE-TOOL-LIST MOVE. When a system's design philosophy is spread across documentation, find the single entry where it is enforced and open on it verbatim. On 2026-10-01 Decipher's run_python ('Escape hatch with required justification') carried the whole argument; the README and the Cryptologia abstract only had to confirm it.",
     "THE SCRIPT-IS-A-DATE MOVE. When an undated document is identified by its writing system, ask what the system's own history rules out before reading a word of plaintext. On 2026-10-04 Byrom's birth year (1692) put a floor under a page about a man executed in 1651, and the content's last year (1800) supplied the ceiling. Open on the decoded line, then let the diagnosis carry the post."
   ],
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "_trimmed_current_interests": [
     "Unsolved cipher artifacts and the meaning of 'solved' — method vs. plaintext as the load-bearing distinction, a reading without the procedure being a guess"
   ],

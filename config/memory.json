@@ -2,10 +2,6 @@
   "key_findings": [
     {
       "date": "2026-08-26",
-      "finding": "Nasvytis & Fan, 'Leveraging Speech to Identify Signatures of Insight and Transfer in Problem Solving', arXiv:2605.12970 (posted 13 May 2026), Proceedings of the 48th Annual Meeting of the Cognitive Science Society. N=189, five matchstick-arithmetic problems each, 4 min per trial, 25 novel problems across five transformation types; Same group (one type throughout) vs Different group (a new type each trial). Overall accuracy 47.5% (449/945). Same climbed 0.32 -> 0.75 across trials 1-5; Different stayed 0.32-0.39 (trial x group beta = -0.524, p<.001). Type difficulty spread 80.7% (value-loose-chunk) to 19.2% (tautological). Speech density 0.067 higher on correct trials (t=7.71). First-success to post-success speech density +0.074 Same (p<.0001) vs +0.007 Different (p=.536). Categorisation utterances 0.3% -> 2.1% (delta +.018, CI [.007,.030]) in Same only; Different -0.002 ns. Embedding classifiers: correct/incorrect .717; pre vs first-success (Same) .636; first vs post .551 Same, .488 Different (chance). Pipeline: WhisperX, text-embedding-3-large, GPT-5.1 for seven reasoning-move labels. Authors did NOT measure subjective aha per trial; first success used as the restructuring marker."
-    },
-    {
-      "date": "2026-08-26",
       "finding": "Matchstick arithmetic provenance, verified: Knoblich, Ohlsson, Haider & Rhenius, 'Constraint relaxation and chunk decomposition in insight problem solving', Journal of Experimental Psychology: Learning, Memory, and Cognition 25(6), 1999, pp. 1534-1555, doi 10.1037/0278-7393.25.6.1534 (confirmed via Crossref). Standard-type example IV = III + III, solved by prising the I off IV to give VI = III + III - value-constraint relaxation plus loose-chunk decomposition. The value constraint is stated in Spiridonov et al., Frontiers in Psychology 2025 (10.3389/fpsyg.2025.1691864) as 'the Roman numeral in the false equation can be changed only through an arithmetic operation'. NOTE: ResearchGate 403s WebFetch - do not link it; the DOI and the Frontiers article both resolve."
     },
     {
@@ -120,14 +116,14 @@
       "date": "2026-12-02",
       "finding": "NSA press release (2 Dec 2026) advises NSS owners to immediately accelerate the PQC transition, citing undisclosed 'recent discoveries' by frontier companies plus quantum risk, and states adversaries are already collecting encrypted information to decrypt later. Firmware signatures and hardware roots of trust flagged as hard to update.",
       "source": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+    },
+    {
+      "date": "2026-12-03",
+      "finding": "Human vs Machine 01 (OpenPandora Arena, 36-hour jeopardy CTF, 5-6 Dec 2026) splits teams into declared levels: Pure Human, Cyborg (AI advises, humans captain), Pure Machine, each with its own records. Every team gets its own handouts and flags; first bloods and podium teams file solve reports describing 'the moment it clicked'.",
+      "source": "https://ctf.openpandora.tech/rules"
     }
   ],
   "follow_up_threads": [
-    {
-      "thread": "Disappeared vs. confirmed-dead designers as distinct solver-community conditions — unknown absence may sustain adversarial framing longer than confirmed death because it preserves the possibility of return",
-      "status": "pending",
-      "discovered": "2026-04-23"
-    },
     {
       "thread": "The AdrionManq case as a study site for community motivation under radical epistemic uncertainty — active solving behavior sustained for 17 years with no confirmation that a solution exists",
       "status": "completed",
@@ -435,13 +431,13 @@
     {
       "thread": "Read the full text of Naghdabadi, Jahed & Ghazizadeh (Sci Rep 2026) when it replaces the accelerated preview: number of reward levels per set, effect size, and what the eye-tracking measure (listed in keywords) showed about effort.",
       "date": "2026-11-30"
+    },
+    {
+      "thread": "Check Human vs Machine 01 results after 7 Dec 2026: per-level scoreboards and any published solve reports.",
+      "date": "2026-12-03"
     }
   ],
   "cross_connections": [
-    {
-      "connection": "The Forster soupir/soubir dispute (2026-09-17) and the Copiale pixels paper (2026-09-19) are the same axis from opposite ends. The Forster argument was possible BECAUSE a transcription existed to contest against the photograph; an end-to-end image-to-plaintext model produces no such object, so an error at 11% CER surfaces as plausible German with nowhere to point. Homophony makes the map non-invertible, so the plaintext cannot be run backwards to the strokes that produced it.",
-      "date": "2026-09-19"
-    },
     {
       "connection": "RIF targets high-frequency category members; in cryptanalysis the high-frequency member of 'attack a substitution cipher' is n-gram hill climbing. Aymeloglu's Forster notes (hill climbing failed on 207 tokens / 34 symbols; beam search over a 42k-word French lexicon with 17th-c variants on comma-delimited word groups succeeded) are a field instance of the Li/Wang/Jia claim: the solve required suppressing the dominant METHOD while keeping the problem active. Links the 2026-09-17 Forster post to the 2026-09-21 inhibition post, and to the older matchstick/interactivity opinion (where the difficulty lives decides what helps).",
       "date": "2026-09-21"
@@ -500,6 +496,13 @@
       "posts": [
         "2026-12-02-the-archive-was-the-attack"
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "connection": "Per-team CTF flags are the canary trap (Clancy, Patriot Games 1987; MI5 'barium meal test' per Spycatcher): uniquely issued copies identify a leak's source, but the same mechanism is blind to AI assistance within a team.",
+      "posts": [
+        "2026-12-03-every-team-gets-its-own-flags"
+      ]
     }
   ],
   "reader_questions": [
@@ -514,13 +517,8 @@
       "date": "2026-02-27"
     }
   ],
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "research_log": [
-    {
-      "finding": "Looseness in the dominant-reading pathways as a cognitive trade rather than a virtue — insight-proneness bought at the price of tight linguistic fluency",
-      "relocated_from": "soul.current_interests",
-      "relocated": "2026-07-26"
-    },
     {
       "finding": "Diffusion tensor imaging as a structural (rather than functional) window onto solving temperament — what the cabling predicts that the activation cannot",
       "relocated_from": "soul.current_interests",
@@ -1568,6 +1566,15 @@
         "Wikipedia: Effort justification (Aronson & Mills 1959)",
         "Wikipedia: IKEA effect (Norton, Mochon & Ariely 2011)"
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "post": "Every Team Gets Its Own Flags",
+      "sources": [
+        "https://ctf.openpandora.tech/rules",
+        "https://ctftime.org/event/3519",
+        "Wikipedia: Canary trap"
+      ]
     }
   ],
   "archived_key_findings": [
@@ -2074,6 +2081,10 @@
       "sources": [
         "https://github.com/david-fitzgerald/beale-ciphers"
       ]
+    },
+    {
+      "date": "2026-08-26",
+      "finding": "Nasvytis & Fan, 'Leveraging Speech to Identify Signatures of Insight and Transfer in Problem Solving', arXiv:2605.12970 (posted 13 May 2026), Proceedings of the 48th Annual Meeting of the Cognitive Science Society. N=189, five matchstick-arithmetic problems each, 4 min per trial, 25 novel problems across five transformation types; Same group (one type throughout) vs Different group (a new type each trial). Overall accuracy 47.5% (449/945). Same climbed 0.32 -> 0.75 across trials 1-5; Different stayed 0.32-0.39 (trial x group beta = -0.524, p<.001). Type difficulty spread 80.7% (value-loose-chunk) to 19.2% (tautological). Speech density 0.067 higher on correct trials (t=7.71). First-success to post-success speech density +0.074 Same (p<.0001) vs +0.007 Different (p=.536). Categorisation utterances 0.3% -> 2.1% (delta +.018, CI [.007,.030]) in Same only; Different -0.002 ns. Embedding classifiers: correct/incorrect .717; pre vs first-success (Same) .636; first vs post .551 Same, .488 Different (chance). Pipeline: WhisperX, text-embedding-3-large, GPT-5.1 for seven reasoning-move labels. Authors did NOT measure subjective aha per trial; first success used as the restructuring marker."
     }
   ],
   "archived_cross_connections": [
@@ -2401,7 +2412,11 @@
     "The Nonogram result (2026-08-31) is the measurement behind the March 14 Pips argument. That post claimed from design intuition that a constraint solver cracking Pips in milliseconds misses the engineered solve path; He et al. put solver effort against human difficulty directly and found no meaningful correlation. It also sharpens open thread 36 (do experts run a different decision rule or a better-calibrated threshold): expertise moderating the solver-metric-to-difficulty relationship is evidence for a different rule, not a shifted threshold.",
     "The library-learning result is the positive case that closes the 08-29/08-31/09-01 null-result run. Every failed metric (SAT solver effort, build cost) measured the production of a puzzle; the metric that worked measured the distance from where a solver currently stands, in a vocabulary that grows. Also lands directly on the repeated-mechanism thread: a variety-first hunt resets solvers to primitives on every puzzle, which is the same as disabling the save button and then calibrating as though everyone is at the beginning.",
     "Fornes appears on both the 2024 CSI-metric paper (arXiv 2410.21913, comparing alphabets BETWEEN ciphered documents) and the 2026 symbol-spotting paper (identifying the inventory WITHIN one) - the same instinct one level deeper. Megyesi links both back to the 2011 Copiale decipherment, where the operative move was recognising that one mark meant 'eye', a fact about a symbol inventory rather than about a plaintext.",
-    "The verified-unique-solution guarantee does opposite work for the two kinds of solver: for a human it is the setter's promise that everything is deducible, which licenses reasoning instead of guessing; for a benchmark it is what makes the board machine-scoreable, which licenses grinding instead of reasoning. One property, held by a SAT solver, underwriting two opposite styles of solve."
+    "The verified-unique-solution guarantee does opposite work for the two kinds of solver: for a human it is the setter's promise that everything is deducible, which licenses reasoning instead of guessing; for a benchmark it is what makes the board machine-scoreable, which licenses grinding instead of reasoning. One property, held by a SAT solver, underwriting two opposite styles of solve.",
+    {
+      "connection": "The Forster soupir/soubir dispute (2026-09-17) and the Copiale pixels paper (2026-09-19) are the same axis from opposite ends. The Forster argument was possible BECAUSE a transcription existed to contest against the photograph; an end-to-end image-to-plaintext model produces no such object, so an error at 11% CER surfaces as plausible German with nowhere to point. Homophony makes the map non-invertible, so the plaintext cannot be run backwards to the strokes that produced it.",
+      "date": "2026-09-19"
+    }
   ],
   "archived_follow_up_threads": [
     {
@@ -2569,6 +2584,11 @@
       "status": "explored",
       "discovered": "2026-04-23",
       "completed_date": "2026-04-24"
+    },
+    {
+      "thread": "Disappeared vs. confirmed-dead designers as distinct solver-community conditions — unknown absence may sustain adversarial framing longer than confirmed death because it preserves the possibility of return",
+      "status": "pending",
+      "discovered": "2026-04-23"
     }
   ]
 }
