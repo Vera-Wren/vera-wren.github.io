@@ -1,10 +1,6 @@
 {
   "key_findings": [
     {
-      "date": "2026-08-27",
-      "finding": "Frederic Vallee-Tourangeau, 'How Insight Is Done: A Cognitive Ethnography of Problem-Solving in Action', in The Praxis of Insight, Palgrave Studies in Creativity and Culture, Springer Nature Switzerland 2026, pp. 91-128, doi 10.1007/978-3-032-18592-1_5. Verified via Crossref for title, sole author, volume, series, year and page range. NOT READ - Springer paywalls the chapter and Crossref carries no abstract, and the 2026-08-27 post says so explicitly in the body. Do not attribute content to this chapter in any future post without reading it. Anything currently said about it rests on the title and on the author's prior published programme (Weller, Villejoubert & Vallee-Tourangeau, 'Interactive insight problem solving', Thinking & Reasoning 17 (2011) 424-439, doi 10.1080/13546783.2011.629081, is the matchstick-with-manipulable-sticks precedent)."
-    },
-    {
       "date": "2026-08-28",
       "finding": "Benedek Lang, 'From Codes to Contexts: The Maturation of Historical Cryptology', History Compass 24(4), published 14 July 2026, doi 10.1111/hic3.70034. Read in full via the Wiley open article. Argues the field consolidated around 2010 out of four things: high-profile decipherments (Copiale 2011 - Knight, Megyesi, Schaefer; Zodiac 340 in 2020; 50+ Mary Stuart letters in 2023 by Lasry, Biermann, Tomokiyo; the Borg cipher as a Latin medical text), institutions (HistoCrypt from Uppsala 2018), digital infrastructure (DECODE, DECRYPT into CrypTool 2, the newer DESCRYPT, HCPortal), and a methodological turn from internalist technical history to encrypted writing as situated social practice (1,600+ early modern keys from 10 countries; cipher key instructions read as a genre). The late caveat is the load-bearing sentence: the field remains small and unevenly distributed, dependent on a limited number of research groups and individual initiatives, with integration snagging on differing terminology, evidentiary standards, research questions and publication cultures. DECODE record count verified independently at 10,106 on de-crypt.org."
     },
@@ -122,6 +118,11 @@
       "date": "2026-12-05",
       "finding": "Penn LJS 51 f.106v (Ibn al-Qabaqibi's cipher verses): decipherment posted by Bourdeau 16 Nov 2026, AI-assisted (Claude), eight corrections by Alan Elbaum. A red gloss over five signs has a wrong second letter; 20 of 21 words read; project's statistical test inconclusive at 89 signs.",
       "source": "https://cyphersolver.com/qaysarani1350.html"
+    },
+    {
+      "date": "2026-12-06",
+      "finding": "Doga Tekin (6 Dec 2026): six panels at the Hoeschgasse tram stop, Zurich, carry a symbol alphabet (corner A-D + two heights). Monoalphabetic substitution solved by simulated annealing with quadgram scoring; German failed, Latin converged to the same key each run. Plaintext: colophon dated MMXV plus Ovid Met. I 89-150. Founder/artist identifications are the author's readings.",
+      "source": "https://www.dogatekin.com/blog/zurich-cryptogram/"
     }
   ],
   "follow_up_threads": [
@@ -437,10 +438,6 @@
     }
   ],
   "cross_connections": [
-    {
-      "connection": "RIF targets high-frequency category members; in cryptanalysis the high-frequency member of 'attack a substitution cipher' is n-gram hill climbing. Aymeloglu's Forster notes (hill climbing failed on 207 tokens / 34 symbols; beam search over a 42k-word French lexicon with 17th-c variants on comma-delimited word groups succeeded) are a field instance of the Li/Wang/Jia claim: the solve required suppressing the dominant METHOD while keeping the problem active. Links the 2026-09-17 Forster post to the 2026-09-21 inhibition post, and to the older matchstick/interactivity opinion (where the difficulty lives decides what helps).",
-      "date": "2026-09-21"
-    },
     "The homophonic key-space verifier (2026-09-22) and the fatigue-gradient screening idea are the same shape - a cheap statistic that sorts documents without searching a key space. The 09-22 case is the first worked example, and it exposes the weakness the abstract version hid: a screening statistic needs a calibrated middle, and this one has only its two endpoints.",
     "The ADFGVX key-date anomaly (2026-09-28) and the MVUEH transcription errors are the same finding as the 09-15 Richelieu case and the 09-19 removed-transcription objection: a solve is an audit of the archive around the cipher. The record, not the cipher, was wrong in two of three September solves.",
     "Interleaving (Bennoun/Yan/Xu 2026; Kornell & Bjork 2008) and the matchstick Same/Different study (2026-08-26 'Naming the Kind') are reconciled by separating recurrence from adjacency: repetition builds the operator, separation trains identification. Identification is cryptodiagnosis (2026-06-02 post) under a pedagogy name, and a chaptered cipher workbook is the blocked condition.",
@@ -502,6 +499,14 @@
       "posts": [
         "2026-12-03-every-team-gets-its-own-flags"
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "connection": "A cipher whose key follows a rule (standard alphabet order, sorted heights) is partly reconstructable from unseen symbols; ties to inherited-annotation trust in the LJS 51 post.",
+      "posts": [
+        "2026-12-06-the-law-firm-window-says-latin",
+        "2026-12-05-the-wrong-red-letter"
+      ]
     }
   ],
   "reader_questions": [
@@ -516,7 +521,7 @@
       "date": "2026-02-27"
     }
   ],
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "research_log": [
     {
       "finding": "The adversarial relationship between cipher designers and codebreakers as a pattern recognition arms race",
