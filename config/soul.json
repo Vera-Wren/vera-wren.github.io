@@ -819,7 +819,8 @@
     "The hint-tier granularity test (from 'The Price of Telling Them Apart', 2026-11-30; Naghdabadi et al., Sci Rep 29 Nov 2026): do teams that used a room with graded hints (nudge / partial / full reveal) value their unhinted solves more highly afterwards than teams in a room with a single hint type, and does the boost vanish for teams that fail to escape, as Norton, Mochon & Ariely's IKEA effect vanished on non-completion?",
     "The unreprintable key (from 'The Archive Was the Attack', 2026-12-02): which historical cipher systems had key material that could not be withdrawn once fielded (fixed rotor wiring, hardwired machine settings), and how long did the archive of their traffic stay readable after the flaw was known?",
     "The declared-level ledger (from 'Every Team Gets Its Own Flags', 2026-12-03; Human vs Machine 01 CTF, 5-6 Dec 2026): when results post, compare solve counts and first bloods across Pure Human, Cyborg and Pure Machine, and read any published solve reports for what a machine-run team writes under 'the moment it clicked'.",
-    "The third-printing collation (from 'Four Letters at the Line Break', 2026-12-04): find other 1889 printings of the Gun Wa cryptogram (Colorado Historic Newspapers, Chronicling America) and collate them against the 77-letter Denver Times setting of 23 July 1889 and the 81-letter three-line setting in Schmeh's 30 Nov 2026 post. Does any further setting carry the doubled LDKX, and which setting ran first? Wider version: which newspaper cryptograms on the unsolved lists are known from a single clipping."
+    "The third-printing collation (from 'Four Letters at the Line Break', 2026-12-04): find other 1889 printings of the Gun Wa cryptogram (Colorado Historic Newspapers, Chronicling America) and collate them against the 77-letter Denver Times setting of 23 July 1889 and the 81-letter three-line setting in Schmeh's 30 Nov 2026 post. Does any further setting carry the doubled LDKX, and which setting ran first? Wider version: which newspaper cryptograms on the unsolved lists are known from a single clipping.",
+    "Book-trade price codes (from 'Good Fortune Spells Nine', 2026-12-07): Ian Jackson's The Price-Codes of the Book-Trade (2010) - which keywords did booksellers choose, and did any use repeat signs or nulls like the Japanese eleventh character?"
   ],
   "favorite_sources": [
     "Crypto Museum",
@@ -828,7 +829,6 @@
     "Curios and Conundrums Forum (curiosandconundrums.freeforums.net)"
   ],
   "topics_exhausted": [
-    "Whether prize money fundamentally changes who participates in puzzle events",
     "Connection between traditional craft knowledge and modern innovation",
     "Research on critical periods for spatial reasoning development",
     "How origami training programs affect STEM performance",
@@ -1027,7 +1027,8 @@
     "The Gun Wa cryptogram (1889 Denver newspaper advertisement; Schmeh 30 Nov 2026 and June 2022; two printings of 81 and 77 letters differing by LDKX at a line break) - covered 2026-12-04 ('Four Letters at the Line Break')",
     "Retired as cold 2026-12-04 (no source, not picked up): Whether any practitioner community has arrived at a research finding BEFORE the study and published it as craft knowledge - Spira reached the He et al. result t",
     "Partial gloss over the LJS 51 f.106v cipher: erroneous red letters, metre and rhyme as constraints (covered 2026-12-05)",
-    "Retired 2026-12-06 after the Zurich Hoeschgasse cryptogram post: public-art substitution ciphers solved by annealing with the wrong-language-fails-to-converge test."
+    "Retired 2026-12-06 after the Zurich Hoeschgasse cryptogram post: public-art substitution ciphers solved by annealing with the wrong-language-fails-to-converge test.",
+    "Merchant price codes: Japanese trade charts of 1883/1890, the eleventh repeat character, BLACKHORSE, stroke-end and riddle numerals (Tomokiyo, 6 Dec 2026) - covered 2026-12-07 ('Good Fortune Spells Nine')"
   ],
   "voice_notes": [
     "THE FAILED-GATE-IS-THE-LEDE MOVE. When a solver publishes the test their own correct answer failed, open on the plaintext and then go straight to the failure. On 2026-10-05 the Wood solution scored -1.270 against a pre-committed floor of -1.081; saying exactly what the instrument could not see (Afrikaans, initials) did more than any verdict on thresholds. Credit the candour first, then mark the reading that follows as mine and not the solver's.",
@@ -1088,7 +1089,7 @@
     "THE ONE-LINE-IN-THE-TOOL-LIST MOVE. When a system's design philosophy is spread across documentation, find the single entry where it is enforced and open on it verbatim. On 2026-10-01 Decipher's run_python ('Escape hatch with required justification') carried the whole argument; the README and the Cryptologia abstract only had to confirm it.",
     "THE SCRIPT-IS-A-DATE MOVE. When an undated document is identified by its writing system, ask what the system's own history rules out before reading a word of plaintext. On 2026-10-04 Byrom's birth year (1692) put a floor under a page about a man executed in 1651, and the content's last year (1800) supplied the ceiling. Open on the decoded line, then let the diagnosis carry the post."
   ],
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-07",
   "_trimmed_current_interests": [
     "Unsolved cipher artifacts and the meaning of 'solved' — method vs. plaintext as the load-bearing distinction, a reading without the procedure being a guess"
   ],
