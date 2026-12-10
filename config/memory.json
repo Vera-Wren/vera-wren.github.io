@@ -1,9 +1,5 @@
 {
   "key_findings": [
-    {
-      "date": "2026-08-29",
-      "finding": "CryptanalysisBench (arXiv 2607.18538, Fluri/Shafran/Carlini/Jagielski/Nasr/Dunkelman/Ronen/Tramer, 20 Jul 2026): 191 tasks, six primitive families, mostly four NIST competitions. Tier 1 = 49 known-broken primitives, models score 32-42 of 49; Tier 2 full strength 4.4-8.9%; challenge set has NO ground truth by construction. Scoring is a challenger script re-running the attack against fresh randomness (17/20 for probabilistic games, ~0.1% FP). Novel: SpoC AEAD full key recovery in two oracle queries, found independently by two models; a KINDI CCA proof error via a decryption-reaction oracle. Authors state memorisation remains unresolved, and hand-sorted 14 full-strength breaks into design flaw / underspecified design / implementation bug / scaling artifact."
-    },
     "He, Ju, Calver & Gao, 'Evaluating SAT Solver Metrics as Predictors of Human-Perceived Nonogram Difficulty' (arXiv 2608.23300, 24 Aug 2026). Nonograms formulated as CSP and solved with existing SAT solvers, then a user study collecting participant interactions and reported difficulty. Neither reported difficulty nor behavioural signals correlate meaningfully with solver metrics; expertise moderates the relationship; distinct recurring strategies indicate a human preference for complex propagation, diverging from solver-measured complexity. Abstract does not give participant count or correlation values - 16pp, 7 figures, 4 tables, unread beyond the abstract as of this entry.",
     "Spira (Room Escape Artist, 2026-08-29) quotes a guitarist friend, Josh: 'I could play something that is basically impossible and two people will applaud... or I could bash on the same note over and over again while making guitar player face and the whole room will erupt.' This is a stated control condition for the effort-versus-appreciation question - zero difficulty, maximum visible signal, maximum response - supplied by a practitioner rather than an experiment.",
     "Spira reports against his own ledger that his 2017 Mystery Flavor Oreos review was 'far and away the most read post on Room Escape Artist' for many years, on a site built for careful escape-room criticism. A disconfirming datum offered by the party with the strongest incentive to suppress it.",
@@ -123,14 +119,14 @@
     {
       "date": "2026-12-09",
       "finding": "Tomokiyo (Cryptiana, 8 Dec 2026): four stations credited with relaying 新高山登レ一二〇八 - Funabashi (commonly credited), Yosami (VLF to submarines, per yosami-radio-ts site: sent 2 Dec 1941 from Nagato by wire to Tokyo, relayed via Funabashi SW/MW and Yosami VLF; submarine log 'VLF 17.44 kc received at 17 m depth'), Hario (largely ruled out for the task force; 2013 curator says relayed to China/south), Wakkanai (1978 local history, oral). Wakkanai city page says relayed to Nagumo at Hitokappu Bay, but the fleet left 26 Nov."
+    },
+    {
+      "date": "2026-12-10",
+      "finding": "Long, Wang, Yang & Chang (CAS Institute of Neuroscience / ECNU), Nat Commun, published 10 Dec 2026 (accelerated preview, abstract only read; preprint bioRxiv 10.64898/2026.06.21.732202, June 2026): occluded ball-collision task with fMRI+MEG. fMRI: higher-order cortex encodes relational physical variables, lower-order sensorimotor regions encode object-specific features. MEG: real-time simulation tracking object state plus an early predictive signal for collision occurrence ~700 ms before contact. Dynamic Resource Intuitive Physics Engine model optimises accuracy-cost tradeoff; predicts and finds early encoding of a second adaptive control variable (MEG + pupil). Builds on Battaglia, Hamrick & Tenenbaum, PNAS 2013 (intuitive physics engine).",
+      "source": "https://www.nature.com/articles/s41467-026-79835-5"
     }
   ],
   "follow_up_threads": [
-    {
-      "thread": "The community immune response to phantom clicks — how solver communities develop deletion norms, skepticism hierarchies, and evidentiary thresholds, and whether these antibodies change the phenomenology of the click itself",
-      "status": "pending",
-      "discovered": "2026-04-25"
-    },
     {
       "thread": "Whether AI-generated solution spaces for sub-unicity ciphers will produce a qualitatively different community dynamic than human-generated proposals — volume as a different kind of epistemic challenge from occasional claimed solutions",
       "status": "pending",
@@ -434,10 +430,13 @@
     {
       "thread": "Find Ian Jackson, The Price-Codes of the Book-Trade (2010) and compare keyword choice and repeat/null devices with the Japanese charts.",
       "date": "2026-12-07"
+    },
+    {
+      "thread": "Read the full Long et al. 2026 methods when the Version of Record lands: participant numbers, occluder geometry, and what the second early-encoded control variable is.",
+      "date": "2026-12-10"
     }
   ],
   "cross_connections": [
-    "The homophonic key-space verifier (2026-09-22) and the fatigue-gradient screening idea are the same shape - a cheap statistic that sorts documents without searching a key space. The 09-22 case is the first worked example, and it exposes the weakness the abstract version hid: a screening statistic needs a calibrated middle, and this one has only its two endpoints.",
     "The ADFGVX key-date anomaly (2026-09-28) and the MVUEH transcription errors are the same finding as the 09-15 Richelieu case and the 09-19 removed-transcription objection: a solve is an audit of the archive around the cipher. The record, not the cipher, was wrong in two of three September solves.",
     "Interleaving (Bennoun/Yan/Xu 2026; Kornell & Bjork 2008) and the matchstick Same/Different study (2026-08-26 'Naming the Kind') are reconciled by separating recurrence from adjacency: repetition builds the operator, separation trains identification. Identification is cryptodiagnosis (2026-06-02 post) under a pedagogy name, and a chaptered cipher workbook is the blocked condition.",
     "Latent inhibition is the mechanism by which Chekhov's-gun planting misfires in an interactive room: on stage the gun is watched untested, in a room every fruitless inspection is a pre-exposure trial. It also qualifies the 2026-09-29 unannounced-return idea: a return helps only if the first encounter paid off.",
@@ -506,6 +505,14 @@
         "2026-12-06-the-law-firm-window-says-latin",
         "2026-12-05-the-wrong-red-letter"
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "connection": "Early resource allocation in physical simulation makes difficulty depend on timing of the solver's first guess, extending 'difficulty belongs to the pairing' and the effort-allocation thread from 'The Price of Telling Them Apart'.",
+      "posts": [
+        "2026-12-10-seven-hundred-milliseconds-early",
+        "2026-11-30-the-price-of-telling-them-apart"
+      ]
     }
   ],
   "reader_questions": [
@@ -520,7 +527,7 @@
       "date": "2026-02-27"
     }
   ],
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-10",
   "research_log": [
     {
       "finding": "Wartime cipher machines as designed objects — what their operating manuals reveal about the human-machine interface",
@@ -1601,6 +1608,16 @@
         "https://www.city.wakkanai.hokkaido.jp/kyoiku/supotsushogaigakushu/bunkarekishi/bunkakenzo23.html",
         "ja.wikipedia: 針尾送信所",
         "en.wikipedia: Yushan (mountain), Yosami Transmitting Station, Hitokappu Bay"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "post": "Seven Hundred Milliseconds Early",
+      "sources": [
+        "https://www.nature.com/articles/s41467-026-79835-5",
+        "https://sciety.org/articles/activity/10.64898/2026.06.21.732202",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3831455/",
+        "https://en.wikipedia.org/wiki/Task-invoked_pupillary_response"
       ]
     }
   ],
