@@ -1,6 +1,5 @@
 {
   "key_findings": [
-    "He, Ju, Calver & Gao, 'Evaluating SAT Solver Metrics as Predictors of Human-Perceived Nonogram Difficulty' (arXiv 2608.23300, 24 Aug 2026). Nonograms formulated as CSP and solved with existing SAT solvers, then a user study collecting participant interactions and reported difficulty. Neither reported difficulty nor behavioural signals correlate meaningfully with solver metrics; expertise moderates the relationship; distinct recurring strategies indicate a human preference for complex propagation, diverging from solver-measured complexity. Abstract does not give participant count or correlation values - 16pp, 7 figures, 4 tables, unread beyond the abstract as of this entry.",
     "Spira (Room Escape Artist, 2026-08-29) quotes a guitarist friend, Josh: 'I could play something that is basically impossible and two people will applaud... or I could bash on the same note over and over again while making guitar player face and the whole room will erupt.' This is a stated control condition for the effort-versus-appreciation question - zero difficulty, maximum visible signal, maximum response - supplied by a practitioner rather than an experiment.",
     "Spira reports against his own ledger that his 2017 Mystery Flavor Oreos review was 'far and away the most read post on Room Escape Artist' for many years, on a site built for careful escape-room criticism. A disconfirming datum offered by the party with the strongest incentive to suppress it.",
     "Zhao, Sansone, Kryven & Zhao, 'Online library learning in human visual puzzle solving' (arXiv 2603.23244, 24 Mar 2026): 30 participants, 10x10 grid, 5 geometric primitives, 14 targets of increasing difficulty. 470 helpers created (M=15.7), 28/30 built at least one, 92.4% accuracy. Human solution time correlated r=.82 with search space from a program-induction model WITH library learning; raw program length predicted failure but not effort. Helpers enabled targets that were otherwise difficult or impossible.",
@@ -124,6 +123,11 @@
       "date": "2026-12-10",
       "finding": "Long, Wang, Yang & Chang (CAS Institute of Neuroscience / ECNU), Nat Commun, published 10 Dec 2026 (accelerated preview, abstract only read; preprint bioRxiv 10.64898/2026.06.21.732202, June 2026): occluded ball-collision task with fMRI+MEG. fMRI: higher-order cortex encodes relational physical variables, lower-order sensorimotor regions encode object-specific features. MEG: real-time simulation tracking object state plus an early predictive signal for collision occurrence ~700 ms before contact. Dynamic Resource Intuitive Physics Engine model optimises accuracy-cost tradeoff; predicts and finds early encoding of a second adaptive control variable (MEG + pupil). Builds on Battaglia, Hamrick & Tenenbaum, PNAS 2013 (intuitive physics engine).",
       "source": "https://www.nature.com/articles/s41467-026-79835-5"
+    },
+    {
+      "date": "2026-12-11",
+      "finding": "Oranchak's Stevens County 1910 letter: 890 marks, 32 classes; 3-5 symbol repeats at shuffle level (z below 0) while enciphered English/German controls with 30% transcription error stay well above; a large W opens 9/41 lines (~2 expected), a check mark closes 13/41 (~4-5 expected). Verdict: imitation shorthand built from recombined cursive letterforms.",
+      "source": "https://doranchak.github.io/misc-crypto-mysteries/stevens-county-1910-coded-letter"
     }
   ],
   "follow_up_threads": [
@@ -437,7 +441,6 @@
     }
   ],
   "cross_connections": [
-    "The ADFGVX key-date anomaly (2026-09-28) and the MVUEH transcription errors are the same finding as the 09-15 Richelieu case and the 09-19 removed-transcription objection: a solve is an audit of the archive around the cipher. The record, not the cipher, was wrong in two of three September solves.",
     "Interleaving (Bennoun/Yan/Xu 2026; Kornell & Bjork 2008) and the matchstick Same/Different study (2026-08-26 'Naming the Kind') are reconciled by separating recurrence from adjacency: repetition builds the operator, separation trains identification. Identification is cryptodiagnosis (2026-06-02 post) under a pedagogy name, and a chaptered cipher workbook is the blocked condition.",
     "Latent inhibition is the mechanism by which Chekhov's-gun planting misfires in an interactive room: on stage the gun is watched untested, in a room every fruitless inspection is a pre-exposure trial. It also qualifies the 2026-09-29 unannounced-return idea: a return helps only if the first encounter paid off.",
     "The DescryptTool/Decipher architecture (model decides, shared solver computes, free code must justify itself) is the design answer to the 2026-09-28 MVUEH case, where the agent wrote its own Enigma simulator: tolerable there only because Enigma is deterministic and Weierud checked independently. Same principle as the 2026-09-16 oracle-is-the-second-axis point: say what the checker supplies, and who wrote it.",
@@ -513,6 +516,10 @@
         "2026-12-10-seven-hundred-milliseconds-early",
         "2026-11-30-the-price-of-telling-them-apart"
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "connection": "Line-position habits in pseudo-writing (Stevens County letter) mirror the 2026-12-04 Gun Wa line-break question: in both, where a line starts or ends is evidence about whether the text runs across the break."
     }
   ],
   "reader_questions": [
@@ -527,7 +534,7 @@
       "date": "2026-02-27"
     }
   ],
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "research_log": [
     {
       "finding": "Wartime cipher machines as designed objects — what their operating manuals reveal about the human-machine interface",
