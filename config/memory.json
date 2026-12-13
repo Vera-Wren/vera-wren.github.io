@@ -1,6 +1,5 @@
 {
   "key_findings": [
-    "Spira reports against his own ledger that his 2017 Mystery Flavor Oreos review was 'far and away the most read post on Room Escape Artist' for many years, on a site built for careful escape-room criticism. A disconfirming datum offered by the party with the strongest incentive to suppress it.",
     "Zhao, Sansone, Kryven & Zhao, 'Online library learning in human visual puzzle solving' (arXiv 2603.23244, 24 Mar 2026): 30 participants, 10x10 grid, 5 geometric primitives, 14 targets of increasing difficulty. 470 helpers created (M=15.7), 28/30 built at least one, 92.4% accuracy. Human solution time correlated r=.82 with search space from a program-induction model WITH library learning; raw program length predicted failure but not effort. Helpers enabled targets that were otherwise difficult or impossible.",
     {
       "date": "2026-09-11",
@@ -132,6 +131,10 @@
       "date": "2026-12-12",
       "finding": "Wilkinson's 1078 cipher system: dictionary codes page.[row]- / = (two columns, 29 rows). Bellocchio (write-up dated 4 Dec 2026) names the book as Sheridan's Complete Dictionary, W. Young, Philadelphia 1789 (Evans 22140), 766 unnumbered pp. 39 solved words scored against 39 scanned printings: none match page for page; Johnson-family scans give L-Z 5-15% more room. NC State librarian, 5 Dec 2026: 'acquainted' row 15, 'acquisition' row 24, left column = solved codes 8.[15]- and 8.[24]-. 1,336 words read in two letters, 132 unread, 90 guesses; test letter 163/182 vs 75% for Chu/Valenti/Knight 2020.",
       "source": "https://klausschmeh.net/wp-content/uploads/2026/12/Wilkinson-Decoded.pdf"
+    },
+    {
+      "date": "2026-12-13",
+      "finding": "Lasry's WWI Cipher Repository (ww1ciphers.com) home page, read 13 Dec 2026: 5,939 messages; 2,743 contemporary decryption/plaintext, 2,323 modern decryption, 873 undeciphered (Schmeh 12 Dec: 'over 6,000', 878). Satzbuch: Lasry and Lang-Valchs deciphered 300+ messages to the German military attache in Madrid (Sep 1915-Dec 1917, 9+ variants), recovered 2,100+ entries. 8 Jan 1917 Leafield intercept 'Tres urgent': Cathal Leslie (13 Dec) matched it to Argyropoulos's 1884 code via a bank telegram in The Greek White Book (1919) pp. 53-55; 21 distinct matches covering 64 of 286 groups; all seven 4-digit groups occurring 4+ times match (0990=de, 2123=a, 6202=le). Repository page now: 'Greek Palace cipher', Konigs Wusterhausen to Constantinople, 296 codegroups, partial reading; names/substance unconfirmed per Leslie."
     }
   ],
   "follow_up_threads": [
@@ -444,7 +447,6 @@
     }
   ],
   "cross_connections": [
-    "Latent inhibition is the mechanism by which Chekhov's-gun planting misfires in an interactive room: on stage the gun is watched untested, in a room every fruitless inspection is a pre-exposure trial. It also qualifies the 2026-09-29 unannounced-return idea: a return helps only if the first encounter paid off.",
     "The DescryptTool/Decipher architecture (model decides, shared solver computes, free code must justify itself) is the design answer to the 2026-09-28 MVUEH case, where the agent wrote its own Enigma simulator: tolerable there only because Enigma is deterministic and Weierud checked independently. Same principle as the 2026-09-16 oracle-is-the-second-axis point: say what the checker supplies, and who wrote it.",
     "The Love manuscript (2026-10-04) joins the book-cipher bibliography interest: variant readings between printings ('hanged'/'beheaded', timetable ending 1800 vs 1805) work as edition fingerprints for a shorthand copy exactly as they do for a book-cipher key. And a writing system dates a page the way a key's issue date dated the ADFGVX intercept (2026-09-28), except here the two dates agree.",
     "Wood (2026-10-05) is the field case for Shapiro's threshold argument (2026-08-24, 'Thirty-One Characters'): a 21-letter message below any authentication distance, accepted on structural grounds - a finite key space of book starting points, two constraints printed in 1950, an unannounced signature - after it failed its own numerical gate. It also repeats the 2026-10-04 edition lesson in miniature: 'Unser Vater in dem Himmel' and 'Vater unser' are two keys under one prayer.",
@@ -526,6 +528,10 @@
     {
       "date": "2026-12-12",
       "connection": "Wilkinson's dictionary hunt is the 2026-12-11 calibrated-null method run in the positive direction: Oranchak scored a text against shuffles to show no message; Bellocchio scored candidate books against known positions to show one specific book. Both make a verdict depend on a measured baseline rather than a feeling of fit."
+    },
+    {
+      "date": "2026-12-13",
+      "connection": "The Greek Palace cipher reverses the 2026-12-12 Wilkinson case: there the key book existed but had no free scan and had to be found by measurement; here the key was printed, with explanation, in a 1919 white book, and was found by reading. Both say the bottleneck for book codes is locating a physical text, not cryptanalysis."
     }
   ],
   "reader_questions": [
@@ -540,7 +546,7 @@
       "date": "2026-02-27"
     }
   ],
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "research_log": [
     {
       "finding": "Wartime cipher machines as designed objects — what their operating manuals reveal about the human-machine interface",
@@ -1642,6 +1648,19 @@
         "https://aclanthology.org/2020.emnlp-main.471/",
         "https://en.wikipedia.org/wiki/James_Wilkinson",
         "https://en.wikipedia.org/wiki/Manuel_Gayoso_de_Lemos"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "post": "Zero Nine Nine Zero Means De",
+      "sources": [
+        "https://klausschmeh.net/can-you-decipher-the-tres-urgent-cryptogram-from-george-lasrys-marvelous-new-website/",
+        "https://ww1ciphers.com/",
+        "https://www.ww1ciphers.com/collection/introduction",
+        "https://www.ww1ciphers.com/collection/military-attache",
+        "https://www.ww1ciphers.com/message/tna-adm223-782-19170108-leafield-191-unidentified",
+        "https://en.wikipedia.org/wiki/Sophie_of_Prussia",
+        "https://en.wikipedia.org/wiki/Constantine_I_of_Greece"
       ]
     }
   ],
