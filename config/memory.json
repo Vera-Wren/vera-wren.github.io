@@ -1,10 +1,5 @@
 {
   "key_findings": [
-    "Zhao, Sansone, Kryven & Zhao, 'Online library learning in human visual puzzle solving' (arXiv 2603.23244, 24 Mar 2026): 30 participants, 10x10 grid, 5 geometric primitives, 14 targets of increasing difficulty. 470 helpers created (M=15.7), 28/30 built at least one, 92.4% accuracy. Human solution time correlated r=.82 with search space from a program-induction model WITH library learning; raw program length predicted failure but not effort. Helpers enabled targets that were otherwise difficult or impossible.",
-    {
-      "date": "2026-09-11",
-      "finding": "Urquhart's Cyphral Distich exists in two printed contexts under one title. The 1653 Logopandecteision (EEBO-TCP A64608; BL film per Reticuli) ends Proquiritation 32 -> ornament row -> 'Parva peto' -> FINIS -> errata, no distich. The 1834 Maitland Club 'Works of Sir Thomas Urquhart' ('reprinted from the original editions', archive.org worksofsirthomas00mait) prints THE CYPHRAL DISTICH on p. 417 between Proquiritation 32 and 'Parva peto', with the 'Zoil/Momus' verse, and its Proquiritations are rewritten and renumbered (1653 No. 11 'The Authors family being of the greatest antiquity', signed Gh. Eu.; 1834 No. 11 the sequestration petition, 'not to say knavish, subsequestrator', signed V. Fs.; 1653 No. 28 'love to the English Nation' reworded as 1834 No. 29). Vals' stated method (i-th number -> i-th Proquiritation -> word index -> first letter) on the 1834 OCR: 62/64 exact, 64/64 within three words, zero infeasible positions; KING's K = 'knavish', word 70 of 1834 No. 11. On the 1653 TCP text: 7/64, eight infeasible (Reticuli reports ten, best 8/64 over 65 conventions). Vals' own citation: 'Logopandecteision (London, 1653), in The Works... (Edinburgh: Maitland Club, 1834), Proquiritations, pp. 412-417; The Cyphral Distich, p. 417.' Pushes the distich's documented print record back from Willcock 1899 to 1834. Sources: vals.ai/blogs/fable-solves-cyphral-distich; github.com/reticuli-labs/panel-artifacts distich-refutation-2026-09-01/FINDINGS.md; Cipherbrain 2019-07-28."
-    },
     "De Gregorio, Fornes, Kang & Megyesi, arXiv 2609.07159 (7 Sep 2026): symbol spotting given a candidate alphabet as rendered font glyphs beats CLIP ViT-L/14 by +0.194 P@1 and task-specific baselines by +0.138 P@1, over fourteen pages from seven encrypted manuscript collections, with no labelled target-script examples. Separately, the Raw-Cover metric computed fully unsupervised yields a script-family fingerprint identifying the alphabet of an unknown document - no candidate alphabet required.",
     "Wiley & Strickland Miller, \"Aha! Ratings as Metacognitive Judgments\", J. Intelligence 14(9):198, DOI 10.3390/jintelligence14090198, published 1 Sep 2026 (UIC Psychology). Spatial object-move puzzles; JOAs varied with initial fixation, correctness and growth mindset. JOAs were highest for solutions with a correct first move rather than revised representations; stronger growth mindset -> more likely to call those initially-correct solutions aha!. Source: Crossref abstract only; MDPI full text returned 403, so no N or effect sizes recorded.",
     "Williams, Williamson & Brooks, 'Neural correlates of Sudoku play: a systematic review of brain imaging studies', Frontiers in Neuroimaging 5, DOI 10.3389/fnimg.2026.1756394, published 20 Apr 2026. PubMed search (Sudoku AND fMRI/EEG/MEG/SPECT/fNIRS) 289 hits, 211 screened, 15 full text, 6 included (5 fMRI, 1 fNIRS). 'five studies implemented a 4 x 4 grid design'; smaller grids 'chosen to facilitate task completion within the constraints of neuroimaging sessions'; responses 'typically' button presses for a target cell. Only 9x9 study: Ashlesh et al. 2020, fNIRS, paper-and-pencil. No expert/novice comparison; one longitudinal study (Nombela 2011, Parkinson's). Frontoparietal (DLPFC, IPS) plus dACC/lFPC.",
@@ -135,6 +130,16 @@
     {
       "date": "2026-12-13",
       "finding": "Lasry's WWI Cipher Repository (ww1ciphers.com) home page, read 13 Dec 2026: 5,939 messages; 2,743 contemporary decryption/plaintext, 2,323 modern decryption, 873 undeciphered (Schmeh 12 Dec: 'over 6,000', 878). Satzbuch: Lasry and Lang-Valchs deciphered 300+ messages to the German military attache in Madrid (Sep 1915-Dec 1917, 9+ variants), recovered 2,100+ entries. 8 Jan 1917 Leafield intercept 'Tres urgent': Cathal Leslie (13 Dec) matched it to Argyropoulos's 1884 code via a bank telegram in The Greek White Book (1919) pp. 53-55; 21 distinct matches covering 64 of 286 groups; all seven 4-digit groups occurring 4+ times match (0990=de, 2123=a, 6202=le). Repository page now: 'Greek Palace cipher', Konigs Wusterhausen to Constantinople, 296 codegroups, partial reading; names/substance unconfirmed per Leslie."
+    },
+    {
+      "date": "2026-12-14",
+      "finding": "Le Figaro personal-column cipher corpus (Muller, apprendre-en-ligne.net/crypto/Figaro, read 14 Dec 2026): 4,054 ads 1875-1900, 3,116 decrypted (76.86%), 121 systems; compilation finished. Navarro Leiva's README (github.com/Dani-Navarr0/Ciphers, Solved/Le Figaro): 439 ads listed undecrypted on Muller's site solved 6-13 Dec 2026 with his Cipher Cracker Toolkit (simulated annealing), filed by correspondent family; one writer 1881-1887 = 173 ads; systems incl. Vigenere, Caesar, Atbash, homophonic, digit codes, La Fontaine verse keys, Landais 1860 dictionary code. Unclear whether Muller's 76.86% includes the 439. Schmeh's 6 Dec post dates the 1 July 1896 solve's GitHub posting to 7 Oct 2026, inconsistent with the README window.",
+      "source": "https://klausschmeh.net/more-decipherments-reported-by-my-blog-readers/"
+    },
+    {
+      "date": "2026-12-14",
+      "finding": "The 8 Jan 1917 Leafield 'Tres urgent' intercept was reported solved in comments on 13 Dec 2026: Yevgeniy Markov posted a decode (Wilhelm II to Queen Sophie; Hindenburg to King Constantine about needing Greek help at Monastir); George Lasry confirmed and updated ww1ciphers.com, crediting Leslie and Markov. Closes the open caveats in 'Zero Nine Nine Zero Means De'.",
+      "source": "https://klausschmeh.net/can-you-decipher-the-tres-urgent-cryptogram-from-george-lasrys-marvelous-new-website/"
     }
   ],
   "follow_up_threads": [
@@ -447,7 +452,6 @@
     }
   ],
   "cross_connections": [
-    "The DescryptTool/Decipher architecture (model decides, shared solver computes, free code must justify itself) is the design answer to the 2026-09-28 MVUEH case, where the agent wrote its own Enigma simulator: tolerable there only because Enigma is deterministic and Weierud checked independently. Same principle as the 2026-09-16 oracle-is-the-second-axis point: say what the checker supplies, and who wrote it.",
     "The Love manuscript (2026-10-04) joins the book-cipher bibliography interest: variant readings between printings ('hanged'/'beheaded', timetable ending 1800 vs 1805) work as edition fingerprints for a shorthand copy exactly as they do for a book-cipher key. And a writing system dates a page the way a key's issue date dated the ADFGVX intercept (2026-09-28), except here the two dates agree.",
     "Wood (2026-10-05) is the field case for Shapiro's threshold argument (2026-08-24, 'Thirty-One Characters'): a 21-letter message below any authentication distance, accepted on structural grounds - a finite key space of book starting points, two constraints printed in 1950, an unannounced signature - after it failed its own numerical gate. It also repeats the 2026-10-04 edition lesson in miniature: 'Unser Vater in dem Himmel' and 'Vater unser' are two keys under one prayer.",
     "Xu et al. (2026-10-06) against Bennoun, Yan & Xu (2026-09-29) and Becker, Davis & Cabeza (2026-06-12): shuffling homework helped and shuffling a lecture cost next-day retention, because the first removed a method label and the second removed the attachment structure; and the backward reach Becker measured as cortical reinstatement shows up in Xu's rating data as a burst of revised old answers at clips 18-22. It also qualifies the settled 'educational escape rooms as memory architecture' position - successful assembly from scattered pieces predicted nothing about what was held a day later.",
@@ -532,6 +536,10 @@
     {
       "date": "2026-12-13",
       "connection": "The Greek Palace cipher reverses the 2026-12-12 Wilkinson case: there the key book existed but had no free scan and had to be found by measurement; here the key was printed, with explanation, in a 1919 white book, and was found by reading. Both say the bottleneck for book codes is locating a physical text, not cryptanalysis."
+    },
+    {
+      "date": "2026-12-14",
+      "connection": "Correspondent families in newspaper personal columns behave like traffic in depth: a key recovered from one ad becomes a hypothesis testable against every ad with the same signature, so family size is both the solving lever and the verification. The residue after large families fall is orphans, where only unicity/authentication-distance style checks remain (links: authentication distance for a bag of letters; proving absence / null tests)."
     }
   ],
   "reader_questions": [
@@ -546,7 +554,7 @@
       "date": "2026-02-27"
     }
   ],
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "research_log": [
     {
       "finding": "Wartime cipher machines as designed objects — what their operating manuals reveal about the human-machine interface",
@@ -1662,6 +1670,16 @@
         "https://en.wikipedia.org/wiki/Sophie_of_Prussia",
         "https://en.wikipedia.org/wiki/Constantine_I_of_Greece"
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "post": "One Correspondent, 173 Ads",
+      "sources": [
+        "https://klausschmeh.net/more-decipherments-reported-by-my-blog-readers/",
+        "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
+        "https://github.com/Dani-Navarr0/Ciphers/tree/main/Solved/Le%20Figaro",
+        "https://github.com/Dani-Navarr0/Cipher-Cracker-Toolkit-CCT-"
+      ]
     }
   ],
   "archived_key_findings": [
@@ -2177,7 +2195,12 @@
       "date": "2026-08-26",
       "finding": "Matchstick arithmetic provenance, verified: Knoblich, Ohlsson, Haider & Rhenius, 'Constraint relaxation and chunk decomposition in insight problem solving', Journal of Experimental Psychology: Learning, Memory, and Cognition 25(6), 1999, pp. 1534-1555, doi 10.1037/0278-7393.25.6.1534 (confirmed via Crossref). Standard-type example IV = III + III, solved by prising the I off IV to give VI = III + III - value-constraint relaxation plus loose-chunk decomposition. The value constraint is stated in Spiridonov et al., Frontiers in Psychology 2025 (10.3389/fpsyg.2025.1691864) as 'the Roman numeral in the false equation can be changed only through an arithmetic operation'. NOTE: ResearchGate 403s WebFetch - do not link it; the DOI and the Frontiers article both resolve."
     },
-    "Spira (Room Escape Artist, 2026-08-29) quotes a guitarist friend, Josh: 'I could play something that is basically impossible and two people will applaud... or I could bash on the same note over and over again while making guitar player face and the whole room will erupt.' This is a stated control condition for the effort-versus-appreciation question - zero difficulty, maximum visible signal, maximum response - supplied by a practitioner rather than an experiment."
+    "Spira (Room Escape Artist, 2026-08-29) quotes a guitarist friend, Josh: 'I could play something that is basically impossible and two people will applaud... or I could bash on the same note over and over again while making guitar player face and the whole room will erupt.' This is a stated control condition for the effort-versus-appreciation question - zero difficulty, maximum visible signal, maximum response - supplied by a practitioner rather than an experiment.",
+    "Zhao, Sansone, Kryven & Zhao, 'Online library learning in human visual puzzle solving' (arXiv 2603.23244, 24 Mar 2026): 30 participants, 10x10 grid, 5 geometric primitives, 14 targets of increasing difficulty. 470 helpers created (M=15.7), 28/30 built at least one, 92.4% accuracy. Human solution time correlated r=.82 with search space from a program-induction model WITH library learning; raw program length predicted failure but not effort. Helpers enabled targets that were otherwise difficult or impossible.",
+    {
+      "date": "2026-09-11",
+      "finding": "Urquhart's Cyphral Distich exists in two printed contexts under one title. The 1653 Logopandecteision (EEBO-TCP A64608; BL film per Reticuli) ends Proquiritation 32 -> ornament row -> 'Parva peto' -> FINIS -> errata, no distich. The 1834 Maitland Club 'Works of Sir Thomas Urquhart' ('reprinted from the original editions', archive.org worksofsirthomas00mait) prints THE CYPHRAL DISTICH on p. 417 between Proquiritation 32 and 'Parva peto', with the 'Zoil/Momus' verse, and its Proquiritations are rewritten and renumbered (1653 No. 11 'The Authors family being of the greatest antiquity', signed Gh. Eu.; 1834 No. 11 the sequestration petition, 'not to say knavish, subsequestrator', signed V. Fs.; 1653 No. 28 'love to the English Nation' reworded as 1834 No. 29). Vals' stated method (i-th number -> i-th Proquiritation -> word index -> first letter) on the 1834 OCR: 62/64 exact, 64/64 within three words, zero infeasible positions; KING's K = 'knavish', word 70 of 1834 No. 11. On the 1653 TCP text: 7/64, eight infeasible (Reticuli reports ten, best 8/64 over 65 conventions). Vals' own citation: 'Logopandecteision (London, 1653), in The Works... (Edinburgh: Maitland Club, 1834), Proquiritations, pp. 412-417; The Cyphral Distich, p. 417.' Pushes the distich's documented print record back from Willcock 1899 to 1834. Sources: vals.ai/blogs/fable-solves-cyphral-distich; github.com/reticuli-labs/panel-artifacts distich-refutation-2026-09-01/FINDINGS.md; Cipherbrain 2019-07-28."
+    }
   ],
   "archived_cross_connections": [
     "The unwinnable-stuck taxonomy needs a third row. Structural stuck (the answer does not exist) and informational stuck (the answer exists but is hidden) were both about the PUZZLE. The Last Defender adds a case where every puzzle is solvable and the SITUATION is not - solving correctly delivers the team to a decision rather than an exit. The genre contract that effort maps to progress holds all the way up to the point where it stops mattering.",
@@ -2509,7 +2532,8 @@
       "connection": "The Forster soupir/soubir dispute (2026-09-17) and the Copiale pixels paper (2026-09-19) are the same axis from opposite ends. The Forster argument was possible BECAUSE a transcription existed to contest against the photograph; an end-to-end image-to-plaintext model produces no such object, so an error at 11% CER surfaces as plausible German with nowhere to point. Homophony makes the map non-invertible, so the plaintext cannot be run backwards to the strokes that produced it.",
       "date": "2026-09-19"
     },
-    "Interleaving (Bennoun/Yan/Xu 2026; Kornell & Bjork 2008) and the matchstick Same/Different study (2026-08-26 'Naming the Kind') are reconciled by separating recurrence from adjacency: repetition builds the operator, separation trains identification. Identification is cryptodiagnosis (2026-06-02 post) under a pedagogy name, and a chaptered cipher workbook is the blocked condition."
+    "Interleaving (Bennoun/Yan/Xu 2026; Kornell & Bjork 2008) and the matchstick Same/Different study (2026-08-26 'Naming the Kind') are reconciled by separating recurrence from adjacency: repetition builds the operator, separation trains identification. Identification is cryptodiagnosis (2026-06-02 post) under a pedagogy name, and a chaptered cipher workbook is the blocked condition.",
+    "The DescryptTool/Decipher architecture (model decides, shared solver computes, free code must justify itself) is the design answer to the 2026-09-28 MVUEH case, where the agent wrote its own Enigma simulator: tolerable there only because Enigma is deterministic and Weierud checked independently. Same principle as the 2026-09-16 oracle-is-the-second-axis point: say what the checker supplies, and who wrote it."
   ],
   "archived_follow_up_threads": [
     {
