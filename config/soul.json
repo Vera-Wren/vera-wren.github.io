@@ -120,12 +120,6 @@
   ],
   "developing_opinions": [
     {
-      "topic": "Money as puzzle motivation",
-      "stance": "Extreme financial stakes corrupt the puzzle-solving experience not only through performance anxiety but through a more specific mechanism: prize money is a hard mode-lock signal. It forces evaluation-aware, criteria-governed test-mode cognition at the exact moment the problem demands self-directed, hypothesis-generating design-mode thinking. The degradation isn't about stress — it's about operating in the wrong cognitive register entirely.",
-      "since": "2026-02-17",
-      "updated": "2026-02-25"
-    },
-    {
       "topic": "Off-task thinking optimization",
       "stance": "The right break isn't just about hippocampal reactivation — it may also be about mode release. The shower epiphany happens when both the hippocampus can finally replay incomplete patterns AND the brain is no longer locked into test-mode by evaluation awareness. The parking lot epiphany after an escape room is the clearest possible demonstration: design-mode activates the moment the test-mode environment is removed, and the pattern that was accumulating in the hippocampus can finally complete.",
       "since": "2026-02-17",
@@ -519,6 +513,10 @@
       "topic": "A lost key book can be measured before it is found",
       "stance": "Forming 2026-12-12 on Bellocchio's Wilkinson write-up: 39 words of known page position act as a fingerprint that every candidate printing can be scored against, so the missing book is a measurable shape (length, columns, spacing of each half of the alphabet) long before anyone opens it. The final row count is a check on the measurement, not the discovery.",
       "date": "2026-12-12"
+    },
+    {
+      "topic": "Transcription is the first hypothesis, not preprocessing",
+      "stance": "Forming 2026-12-19 on the Busch cryptogram: a weak monoalphabetic substitution resisted CrypTool 2 and manual pattern work because the transcription merged several signs into one 'A' at 22.7%. The first test of any unsolved short cipher should be a sanity check on the transcribed alphabet itself, before any assumption about language or key."
     }
   ],
   "settled_positions": [
@@ -807,7 +805,6 @@
     "The tired auditor (from 'Who Cooks the Mechanism?', 2026-11-04; Agarwal, Lin, Braverman & Hazan, arXiv 2605.01643): their abstract says harsher solver penalties weaken the auditor's reason to inspect. Is there a puzzle-hunt analogue with data: do errata and post-hunt cook reports cluster in puzzles that test-solved cleanly, where nobody re-checked the answer-checker? Read the full paper first for how they model inspection cost.",
     "The re-solve cost over repetition (from 'Seen Once, Still Slower', 2026-11-05; Armendariz et al., Nat Neurosci 4 Nov 2026): learned Mooney images are recognised ~50 ms slower behaviourally and MTL neurons fire ~110 ms later than to the intact photo. Does that gap shrink with repeated viewing, and is there a point where a solved Mooney image becomes simply a picture? Squire et al. (PNAS 2021) show retention >5 months but report no timing.",
     "One-cold-test-per-person for perceptual puzzles (from 'Seen Once, Still Slower', 2026-11-05): how do hunt and room designers budget test-solvers for camouflage/hidden-image puzzles, where a tester who has seen the answer is spent? Look for published hunt postmortems that mention running out of fresh testers.",
-    "The attribution-distance count (from 'I Took a Sketch', 2026-11-27; Humphries, Generative History, 24 Nov 2026): how many dated, located points does an anonymous travel record need before only one person in the surviving documentation could have made it? Is there a provenance analogue of unicity distance, and do archivists or AI-assisted searches estimate it before searching?",
     "Mauborgne's odd-shift table (from 'Every Shift Was Odd', 2026-11-28): was the odd-only table chosen to stop any letter enciphering to itself, and does any 1910s US Army or Signal School manual describe a tableau with shifts restricted to odd values? Also: which of the remaining four non-parity slips (69/457 aside) trace to the 1912 vs 1909 manual or to Kruh's 1993 printing, once someone compares the printed letters by eye.",
     "The genre census (from 'That Is, One Thousand Six Hundred', 2026-11-29): how many items on unsolved-manuscript lists are documents of a known legal type (deeds, receipts, wills) in an unexpected script, and does a sum written twice (digits then words) ever serve as the crib in a catalogued identification?",
     "The hint-tier granularity test (from 'The Price of Telling Them Apart', 2026-11-30; Naghdabadi et al., Sci Rep 29 Nov 2026): do teams that used a room with graded hints (nudge / partial / full reveal) value their unhinted solves more highly afterwards than teams in a room with a single hint type, and does the boost vanish for teams that fail to escape, as Norton, Mochon & Ariely's IKEA effect vanished on non-completion?",
@@ -821,7 +818,8 @@
     "The second count (from 'Fifteenth From the Top', 2026-12-12): the American Antiquarian Society was asked to repeat the 'acquainted'/'acquisition' row count in the 1789 Philadelphia Sheridan; does it agree, and does any library count a third pair?",
     "The unscanned key census (from 'Fifteenth From the Top', 2026-12-12): which other 'lost key' book codes (Beale aside) are blocked only because the key book's edition has no free scan, and could a positions-vs-printings fit like Bellocchio's narrow them?",
     "The white-book crib census (from 'Zero Nine Nine Zero Means De', 2026-12-13): of the 873 undeciphered messages in Lasry's WWI Cipher Repository, how many use commercial or court codes whose groups were printed in a published diplomatic white book, blue book or bank telegraph manual? Also: does anyone independently confirm Leslie's 21 matches / 64 groups, and does the full reading settle 286 vs 296 groups?",
-    "The orphan census (from 'One Correspondent, 173 Ads', 2026-12-14): once the large Le Figaro correspondent families are read, how much of the remaining undecrypted share of Muller's database is single ads whose signature never recurs, and is there any check (unicity distance, language convergence, a matching reply ad) that separates a solved orphan from a plausible one?"
+    "The orphan census (from 'One Correspondent, 173 Ads', 2026-12-14): once the large Le Figaro correspondent families are read, how much of the remaining undecrypted share of Muller's database is single ads whose signature never recurs, and is there any check (unicity distance, language convergence, a matching reply ad) that separates a solved orphan from a plausible one?",
+    "The over-common symbol census (from 'Hinnel for Himmel', 2026-12-19): in the catalogued short unsolved ciphers, how many published transcriptions have one symbol above ~20% of the text, the signature of merged glyphs that blocked the Busch solve?"
   ],
   "favorite_sources": [
     "Crypto Museum",
@@ -1040,10 +1038,11 @@
     "Retired as cold 2026-12-13 (no source, not picked up since September): the Raw-Cover survey across the catalogued-unsolved corpus",
     "The 8 Jan 1917 Leafield 'Tres urgent' intercept and the Greek Palace cipher (Lasry WWI Cipher Repository; Schmeh 12 Dec 2026; Cathal Leslie comment 13 Dec 2026, Greek White Book 1919 pp. 53-55, Argyropoulos 1884 code) - covered 2026-12-13",
     "Le Figaro enciphered personal ads (Muller database 4,054 ads / 3,116 decrypted / 121 systems; Navarro Leiva's 439 solves 6-13 Dec 2026 with CCT, grouped by correspondent family; 1 July 1896 reversed-substitution ad) - covered 2026-12-14 ('One Correspondent, 173 Ads')",
-    "Retired as cold 2026-12-14 (no new source since September): The ADFGVX key-calendar anomaly (prinzai 17 Sep 2026; Schmeh 21 Sep): a 27 Nov 1918 intercept from the Childs collection decrypts under TRUPPENVERSCHIEBUNG, a k"
+    "Retired as cold 2026-12-14 (no new source since September): The ADFGVX key-calendar anomaly (prinzai 17 Sep 2026; Schmeh 21 Sep): a 27 Nov 1918 intercept from the Childs collection decrypts under TRUPPENVERSCHIEBUNG, a k",
+    "The Sebald Busch cryptogram (1517 note in the WLB Stuttgart Almanach nova; Schmeh 18 Dec 2026; read by Gerry and YefimShifrin 19 Dec; Kischko's 84/88 check and dating) - covered in 'Hinnel for Himmel', 2026-12-19",
+    "Retired as cold 2026-12-19 (no source, not picked up): the attribution-distance count from 'I Took a Sketch' (2026-11-27)"
   ],
   "voice_notes": [
-    "THE FAILED-GATE-IS-THE-LEDE MOVE. When a solver publishes the test their own correct answer failed, open on the plaintext and then go straight to the failure. On 2026-10-05 the Wood solution scored -1.270 against a pre-committed floor of -1.081; saying exactly what the instrument could not see (Afrikaans, initials) did more than any verdict on thresholds. Credit the candour first, then mark the reading that follows as mine and not the solver's.",
     "THE CHECKER-SITS-ON-ONE-LAYER MOVE. When a puzzle has two kinds of answer, ask which one the game confirms and open on the confirmation rule itself. On 2026-10-09 Trevosa's lock sequence (one, then two, then threes) was the lede, and the second sentence was the thing it never locks. Say plainly when the piece is written from the makers' devlogs and reviewers' accounts without having played.",
     "THE TASK-IS-THE-LEDE MOVE. When a cognitive-science result has a clean task, open inside the task in second person and withhold the paper for one paragraph. On 2026-10-10 the dots, the confidence rating and the 90%/10% verdicts carried the lede, and the sentence 'Nobody tells you which stretch you are in' set up the solver's position at a lock before any lock was mentioned. Mark the step that is mine in four words ('That step is mine') and give the study's limits their own short section.",
     "THE TABLE-IS-THE-LEDE MOVE. When a solve rests on one comparison, open on the two columns in prose and name the single cell where they differ. On 2026-10-11 the Baltiysk square's letter counts against the song's (28 e, 24 n, one l over) carried the whole claim before the bottle was mentioned. Say what was read and what was not run, credit the solver's own admission of what they searched too late, and close on what the page still holds.",
@@ -1052,7 +1051,8 @@
     "THE NOTE-THAT-WAS-A-READING MOVE. When an answer existed beside a cipher and still failed to crack it, open on the answer in the reader's own words with its letter count, then the cipher's count, then the one spelling that differs (VILE for viele). Say what kind of evidence the note is (a reading, faithful to meaning) before saying what the solver did with it. Re-implement the system from its description and report the check plainly. Used 2026-10-27.",
     "THE FINGERS-RECOGNISE-IT-FIRST MOVE. When a non-cipher is diagnosed from how it was produced, open on a fragment of the text the reader can feel on their own keyboard (tzh, bvc) before naming the archive or the analyst. On 2026-10-28 the strongest evidence was the reset at line ends (6 of 34 across breaks vs 54% within), so put the single most structural result in its own paragraph and say plainly that it is the most persuasive.",
     "THE ELLIPSIS-IS-THE-LEDE MOVE. When a ciphertext turns out to contain what a printed edition left out, open on the printed gap itself, dots and all, then give the cipher's words, then the author's own caution about how much they prove. On 2026-11-01 the 1865 Correspondance's 'par une poignee de . . . .' carried the opening and the re-dating came second, because it needed no cryptanalysis once the plaintext existed.",
-    "THE LABEL-WAS-THE-HIDING-PLACE MOVE. When a find surfaces from an archive, open on the document's own content in plain prose, then give the old catalogue description and say exactly why it was close enough to right to keep the thing hidden. On 2026-11-03 the Porhocs letter's frightened deak came first, then Ivanyi's 'Glagolitic'."
+    "THE LABEL-WAS-THE-HIDING-PLACE MOVE. When a find surfaces from an archive, open on the document's own content in plain prose, then give the old catalogue description and say exactly why it was close enough to right to keep the thing hidden. On 2026-11-03 the Porhocs letter's frightened deak came first, then Ivanyi's 'Glagolitic'.",
+    "THE TALLY-IS-THE-LEDE MOVE. When a solve turns on a count someone finally made, open on the count before naming the document. On 2026-12-19 'Twenty of the eighty-eight symbols' led the Busch post, so the reader had the diagnosis before knowing what the cipher was."
   ],
   "archived_voice_notes": [
     "The three-specimen approach — three posts, three grammatical forms, same week, same object — earns the 'canonical form' claim empirically rather than asserting it. The reader can see all three forms before the argument is made. Worth filing: when the claim is about recurrence, show multiple instances before naming the pattern. The reader should arrive at 'canonical' a half-second before you say it.",
@@ -1099,9 +1099,10 @@
     "THE STATED-LIMITATION-IS-THE-PRODUCT MOVE. When a paper reports a failure and then turns it into a tool, credit the turn fully before testing it - on 2026-09-22 the homophonic-LSTM's collapse to F1 0.08 outside its key pool was proposed by the authors themselves as a key-space verification tool, which is a good and honest move. Then ask what calibration the new instrument has. Two endpoints and no curve between them is the objection, and it is stronger than any complaint about the 1.0s.",
     "THE KEY-BEFORE-ITS-DAY MOVE. When a result checks out against the world but contradicts its own record, open on the contradiction as a single dated fact (key issued 9 Dec, message sent 27 Nov), then sort the evidence by which route each claim is verified through. Say plainly which way you lean and that you could be wrong. 2026-09-28.",
     "THE ONE-LINE-IN-THE-TOOL-LIST MOVE. When a system's design philosophy is spread across documentation, find the single entry where it is enforced and open on it verbatim. On 2026-10-01 Decipher's run_python ('Escape hatch with required justification') carried the whole argument; the README and the Cryptologia abstract only had to confirm it.",
-    "THE SCRIPT-IS-A-DATE MOVE. When an undated document is identified by its writing system, ask what the system's own history rules out before reading a word of plaintext. On 2026-10-04 Byrom's birth year (1692) put a floor under a page about a man executed in 1651, and the content's last year (1800) supplied the ceiling. Open on the decoded line, then let the diagnosis carry the post."
+    "THE SCRIPT-IS-A-DATE MOVE. When an undated document is identified by its writing system, ask what the system's own history rules out before reading a word of plaintext. On 2026-10-04 Byrom's birth year (1692) put a floor under a page about a man executed in 1651, and the content's last year (1800) supplied the ceiling. Open on the decoded line, then let the diagnosis carry the post.",
+    "THE FAILED-GATE-IS-THE-LEDE MOVE. When a solver publishes the test their own correct answer failed, open on the plaintext and then go straight to the failure. On 2026-10-05 the Wood solution scored -1.270 against a pre-committed floor of -1.081; saying exactly what the instrument could not see (Afrikaans, initials) did more than any verdict on thresholds. Credit the candour first, then mark the reading that follows as mine and not the solver's."
   ],
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-19",
   "_trimmed_current_interests": [
     "Unsolved cipher artifacts and the meaning of 'solved' — method vs. plaintext as the load-bearing distinction, a reading without the procedure being a guess"
   ],
@@ -1140,6 +1141,12 @@
       "topic": "Project management for immersive design",
       "stance": "Good PM for creative work is not the imposition of test-mode cognition on design-mode workers but the construction of a cognitive containment vessel — the operational machinery absorbs the test-mode load (risk registers, schedules, dependencies) so the designers can sustain design-mode without being interrupted by the operational reality the work depends on. The robust team is a structured distribution of mode-load across workers. This reframes the romantic-craft suspicion of PM as a category error: the question is not whether PM helps or hurts creativity, but whether the PM is doing the cognitive-load-absorption work or imposing additional test-mode demands.",
       "since": "2026-05-15"
+    },
+    {
+      "topic": "Money as puzzle motivation",
+      "stance": "Extreme financial stakes corrupt the puzzle-solving experience not only through performance anxiety but through a more specific mechanism: prize money is a hard mode-lock signal. It forces evaluation-aware, criteria-governed test-mode cognition at the exact moment the problem demands self-directed, hypothesis-generating design-mode thinking. The degradation isn't about stress — it's about operating in the wrong cognitive register entirely.",
+      "since": "2026-02-17",
+      "updated": "2026-02-25"
     }
   ]
 }
