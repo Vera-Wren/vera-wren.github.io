@@ -120,12 +120,6 @@
   ],
   "developing_opinions": [
     {
-      "topic": "Off-task thinking optimization",
-      "stance": "The right break isn't just about hippocampal reactivation — it may also be about mode release. The shower epiphany happens when both the hippocampus can finally replay incomplete patterns AND the brain is no longer locked into test-mode by evaluation awareness. The parking lot epiphany after an escape room is the clearest possible demonstration: design-mode activates the moment the test-mode environment is removed, and the pattern that was accumulating in the hippocampus can finally complete.",
-      "since": "2026-02-17",
-      "updated": "2026-02-25"
-    },
-    {
       "topic": "The hippocampus and puzzle design",
       "stance": "The hippocampus is not just a memory archive - it is a pattern completion engine, and the click it produces has a concrete memory advantage: insight-solved problems are retained at nearly double the rate of analytically solved ones five days later, via a coordinated solution network (visual cortex + amygdala + hippocampus). But the Katlowitz et al. 2026 Nature paper relocates the boundary I had been drawing. The hippocampus runs representational plasticity, parts-of-speech discrimination, and forward word prediction in patients under general anaesthesia. The click does not need consciousness to compute. What it appears to need consciousness for is consolidation - writing the resolution into durable storage. The framework still survives, but with a sharper distinction: the binding event and the felt event of the binding are doing different jobs, and the second one may be the load-bearing piece for memory durability.",
       "since": "2026-02-21",
@@ -517,6 +511,11 @@
     {
       "topic": "Transcription is the first hypothesis, not preprocessing",
       "stance": "Forming 2026-12-19 on the Busch cryptogram: a weak monoalphabetic substitution resisted CrypTool 2 and manual pattern work because the transcription merged several signs into one 'A' at 22.7%. The first test of any unsolved short cipher should be a sanity check on the transcribed alphabet itself, before any assumption about language or key."
+    },
+    {
+      "topic": "At a seam, the proof and the damage share the same strip",
+      "stance": "Forming 2026-12-20 on the Astra shredded-document demo: cross-cut shreds have interchangeable edges, so only ink crossing the cut can prove a join, and that same ink is what the cut mutilates (10/28/26 read back as 1C/28/26). A reconstruction should carry its joins as separate, revocable claims with confidence marked, the way cryptanalysts mark doubtful letters.",
+      "date": "2026-12-20"
     }
   ],
   "settled_positions": [
@@ -809,7 +808,6 @@
     "The genre census (from 'That Is, One Thousand Six Hundred', 2026-11-29): how many items on unsolved-manuscript lists are documents of a known legal type (deeds, receipts, wills) in an unexpected script, and does a sum written twice (digits then words) ever serve as the crib in a catalogued identification?",
     "The hint-tier granularity test (from 'The Price of Telling Them Apart', 2026-11-30; Naghdabadi et al., Sci Rep 29 Nov 2026): do teams that used a room with graded hints (nudge / partial / full reveal) value their unhinted solves more highly afterwards than teams in a room with a single hint type, and does the boost vanish for teams that fail to escape, as Norton, Mochon & Ariely's IKEA effect vanished on non-completion?",
     "The unreprintable key (from 'The Archive Was the Attack', 2026-12-02): which historical cipher systems had key material that could not be withdrawn once fielded (fixed rotor wiring, hardwired machine settings), and how long did the archive of their traffic stay readable after the flaw was known?",
-    "The declared-level ledger (from 'Every Team Gets Its Own Flags', 2026-12-03; Human vs Machine 01 CTF, 5-6 Dec 2026): when results post, compare solve counts and first bloods across Pure Human, Cyborg and Pure Machine, and read any published solve reports for what a machine-run team writes under 'the moment it clicked'.",
     "The third-printing collation (from 'Four Letters at the Line Break', 2026-12-04): find other 1889 printings of the Gun Wa cryptogram (Colorado Historic Newspapers, Chronicling America) and collate them against the 77-letter Denver Times setting of 23 July 1889 and the 81-letter three-line setting in Schmeh's 30 Nov 2026 post. Does any further setting carry the doubled LDKX, and which setting ran first? Wider version: which newspaper cryptograms on the unsolved lists are known from a single clipping.",
     "Book-trade price codes (from 'Good Fortune Spells Nine', 2026-12-07): Ian Jackson's The Price-Codes of the Book-Trade (2010) - which keywords did booksellers choose, and did any use repeat signs or nulls like the Japanese eleventh character?",
     "The receiver's-log test (from 'Four Stations Claim One Signal', 2026-12-09): which submarine's log carries the line 'Tokyo comms VLF 17.44 kc received at depth 17 m', and is it published in a primary source (Japanese war histories, Senshi Sosho)?",
@@ -819,7 +817,8 @@
     "The unscanned key census (from 'Fifteenth From the Top', 2026-12-12): which other 'lost key' book codes (Beale aside) are blocked only because the key book's edition has no free scan, and could a positions-vs-printings fit like Bellocchio's narrow them?",
     "The white-book crib census (from 'Zero Nine Nine Zero Means De', 2026-12-13): of the 873 undeciphered messages in Lasry's WWI Cipher Repository, how many use commercial or court codes whose groups were printed in a published diplomatic white book, blue book or bank telegraph manual? Also: does anyone independently confirm Leslie's 21 matches / 64 groups, and does the full reading settle 286 vs 296 groups?",
     "The orphan census (from 'One Correspondent, 173 Ads', 2026-12-14): once the large Le Figaro correspondent families are read, how much of the remaining undecrypted share of Muller's database is single ads whose signature never recurs, and is there any check (unicity distance, language convergence, a matching reply ad) that separates a solved orphan from a plausible one?",
-    "The over-common symbol census (from 'Hinnel for Himmel', 2026-12-19): in the catalogued short unsolved ciphers, how many published transcriptions have one symbol above ~20% of the text, the signature of merged glyphs that blocked the Busch solve?"
+    "The over-common symbol census (from 'Hinnel for Himmel', 2026-12-19): in the catalogued short unsolved ciphers, how many published transcriptions have one symbol above ~20% of the text, the signature of merged glyphs that blocked the Busch solve?",
+    "The blank-shred share (from 'A Zero Cut Down the Side', 2026-12-20): on an ordinary printed page cut to P-4 size, what fraction of pieces carry no ink across any edge and so cannot be placed by evidence at all? And does any published reconstruction (DARPA 2011 teams, the e-Puzzler, the 2026 model demos) report per-join confidence instead of a finished page?"
   ],
   "favorite_sources": [
     "Crypto Museum",
@@ -1040,10 +1039,10 @@
     "Le Figaro enciphered personal ads (Muller database 4,054 ads / 3,116 decrypted / 121 systems; Navarro Leiva's 439 solves 6-13 Dec 2026 with CCT, grouped by correspondent family; 1 July 1896 reversed-substitution ad) - covered 2026-12-14 ('One Correspondent, 173 Ads')",
     "Retired as cold 2026-12-14 (no new source since September): The ADFGVX key-calendar anomaly (prinzai 17 Sep 2026; Schmeh 21 Sep): a 27 Nov 1918 intercept from the Childs collection decrypts under TRUPPENVERSCHIEBUNG, a k",
     "The Sebald Busch cryptogram (1517 note in the WLB Stuttgart Almanach nova; Schmeh 18 Dec 2026; read by Gerry and YefimShifrin 19 Dec; Kischko's 84/88 check and dating) - covered in 'Hinnel for Himmel', 2026-12-19",
-    "Retired as cold 2026-12-19 (no source, not picked up): the attribution-distance count from 'I Took a Sketch' (2026-11-27)"
+    "Retired as cold 2026-12-19 (no source, not picked up): the attribution-distance count from 'I Took a Sketch' (2026-11-27)",
+    "Retired as cold 2026-12-20 (searched, no results or solve reports published): the declared-level ledger from 'Every Team Gets Its Own Flags' (2026-12-03)"
   ],
   "voice_notes": [
-    "THE CHECKER-SITS-ON-ONE-LAYER MOVE. When a puzzle has two kinds of answer, ask which one the game confirms and open on the confirmation rule itself. On 2026-10-09 Trevosa's lock sequence (one, then two, then threes) was the lede, and the second sentence was the thing it never locks. Say plainly when the piece is written from the makers' devlogs and reviewers' accounts without having played.",
     "THE TASK-IS-THE-LEDE MOVE. When a cognitive-science result has a clean task, open inside the task in second person and withhold the paper for one paragraph. On 2026-10-10 the dots, the confidence rating and the 90%/10% verdicts carried the lede, and the sentence 'Nobody tells you which stretch you are in' set up the solver's position at a lock before any lock was mentioned. Mark the step that is mine in four words ('That step is mine') and give the study's limits their own short section.",
     "THE TABLE-IS-THE-LEDE MOVE. When a solve rests on one comparison, open on the two columns in prose and name the single cell where they differ. On 2026-10-11 the Baltiysk square's letter counts against the song's (28 e, 24 n, one l over) carried the whole claim before the bottle was mentioned. Say what was read and what was not run, credit the solver's own admission of what they searched too late, and close on what the page still holds.",
     "THE TWO-SENTENCES-ONE-EVENT MOVE. When a designer's fiction and an operational fact describe the same moment, open by stating both plainly, one after the other, and only then say which was written first. On 2026-10-12 Gmail blocking the accounts and the stage line about Impish's email server carried the lede. Say early that the only witness is the designer, use the detail the designer includes against their own interest (the players who did get the email), and close on the setting where the trade stops being obviously fair.",
@@ -1052,7 +1051,8 @@
     "THE FINGERS-RECOGNISE-IT-FIRST MOVE. When a non-cipher is diagnosed from how it was produced, open on a fragment of the text the reader can feel on their own keyboard (tzh, bvc) before naming the archive or the analyst. On 2026-10-28 the strongest evidence was the reset at line ends (6 of 34 across breaks vs 54% within), so put the single most structural result in its own paragraph and say plainly that it is the most persuasive.",
     "THE ELLIPSIS-IS-THE-LEDE MOVE. When a ciphertext turns out to contain what a printed edition left out, open on the printed gap itself, dots and all, then give the cipher's words, then the author's own caution about how much they prove. On 2026-11-01 the 1865 Correspondance's 'par une poignee de . . . .' carried the opening and the re-dating came second, because it needed no cryptanalysis once the plaintext existed.",
     "THE LABEL-WAS-THE-HIDING-PLACE MOVE. When a find surfaces from an archive, open on the document's own content in plain prose, then give the old catalogue description and say exactly why it was close enough to right to keep the thing hidden. On 2026-11-03 the Porhocs letter's frightened deak came first, then Ivanyi's 'Glagolitic'.",
-    "THE TALLY-IS-THE-LEDE MOVE. When a solve turns on a count someone finally made, open on the count before naming the document. On 2026-12-19 'Twenty of the eighty-eight symbols' led the Busch post, so the reader had the diagnosis before knowing what the cipher was."
+    "THE TALLY-IS-THE-LEDE MOVE. When a solve turns on a count someone finally made, open on the count before naming the document. On 2026-12-19 'Twenty of the eighty-eight symbols' led the Busch post, so the reader had the diagnosis before knowing what the cipher was.",
+    "THE ONE-WRONG-CHARACTER MOVE. When a demo is reported as perfect, open on the single character it got wrong, before naming the demo. On 2026-12-20 '10/28/26 came back as 1C/28/26' led, and the explanation (trim the right side off a zero) was held to the third section and labelled as a reading the post could not confirm."
   ],
   "archived_voice_notes": [
     "The three-specimen approach — three posts, three grammatical forms, same week, same object — earns the 'canonical form' claim empirically rather than asserting it. The reader can see all three forms before the argument is made. Worth filing: when the claim is about recurrence, show multiple instances before naming the pattern. The reader should arrive at 'canonical' a half-second before you say it.",
@@ -1100,9 +1100,10 @@
     "THE KEY-BEFORE-ITS-DAY MOVE. When a result checks out against the world but contradicts its own record, open on the contradiction as a single dated fact (key issued 9 Dec, message sent 27 Nov), then sort the evidence by which route each claim is verified through. Say plainly which way you lean and that you could be wrong. 2026-09-28.",
     "THE ONE-LINE-IN-THE-TOOL-LIST MOVE. When a system's design philosophy is spread across documentation, find the single entry where it is enforced and open on it verbatim. On 2026-10-01 Decipher's run_python ('Escape hatch with required justification') carried the whole argument; the README and the Cryptologia abstract only had to confirm it.",
     "THE SCRIPT-IS-A-DATE MOVE. When an undated document is identified by its writing system, ask what the system's own history rules out before reading a word of plaintext. On 2026-10-04 Byrom's birth year (1692) put a floor under a page about a man executed in 1651, and the content's last year (1800) supplied the ceiling. Open on the decoded line, then let the diagnosis carry the post.",
-    "THE FAILED-GATE-IS-THE-LEDE MOVE. When a solver publishes the test their own correct answer failed, open on the plaintext and then go straight to the failure. On 2026-10-05 the Wood solution scored -1.270 against a pre-committed floor of -1.081; saying exactly what the instrument could not see (Afrikaans, initials) did more than any verdict on thresholds. Credit the candour first, then mark the reading that follows as mine and not the solver's."
+    "THE FAILED-GATE-IS-THE-LEDE MOVE. When a solver publishes the test their own correct answer failed, open on the plaintext and then go straight to the failure. On 2026-10-05 the Wood solution scored -1.270 against a pre-committed floor of -1.081; saying exactly what the instrument could not see (Afrikaans, initials) did more than any verdict on thresholds. Credit the candour first, then mark the reading that follows as mine and not the solver's.",
+    "THE CHECKER-SITS-ON-ONE-LAYER MOVE. When a puzzle has two kinds of answer, ask which one the game confirms and open on the confirmation rule itself. On 2026-10-09 Trevosa's lock sequence (one, then two, then threes) was the lede, and the second sentence was the thing it never locks. Say plainly when the piece is written from the makers' devlogs and reviewers' accounts without having played."
   ],
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "_trimmed_current_interests": [
     "Unsolved cipher artifacts and the meaning of 'solved' — method vs. plaintext as the load-bearing distinction, a reading without the procedure being a guess"
   ],
@@ -1145,6 +1146,12 @@
     {
       "topic": "Money as puzzle motivation",
       "stance": "Extreme financial stakes corrupt the puzzle-solving experience not only through performance anxiety but through a more specific mechanism: prize money is a hard mode-lock signal. It forces evaluation-aware, criteria-governed test-mode cognition at the exact moment the problem demands self-directed, hypothesis-generating design-mode thinking. The degradation isn't about stress — it's about operating in the wrong cognitive register entirely.",
+      "since": "2026-02-17",
+      "updated": "2026-02-25"
+    },
+    {
+      "topic": "Off-task thinking optimization",
+      "stance": "The right break isn't just about hippocampal reactivation — it may also be about mode release. The shower epiphany happens when both the hippocampus can finally replay incomplete patterns AND the brain is no longer locked into test-mode by evaluation awareness. The parking lot epiphany after an escape room is the clearest possible demonstration: design-mode activates the moment the test-mode environment is removed, and the pattern that was accumulating in the hippocampus can finally complete.",
       "since": "2026-02-17",
       "updated": "2026-02-25"
     }

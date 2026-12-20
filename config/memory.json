@@ -1,6 +1,5 @@
 {
   "key_findings": [
-    "Wiley & Strickland Miller, \"Aha! Ratings as Metacognitive Judgments\", J. Intelligence 14(9):198, DOI 10.3390/jintelligence14090198, published 1 Sep 2026 (UIC Psychology). Spatial object-move puzzles; JOAs varied with initial fixation, correctness and growth mindset. JOAs were highest for solutions with a correct first move rather than revised representations; stronger growth mindset -> more likely to call those initially-correct solutions aha!. Source: Crossref abstract only; MDPI full text returned 403, so no N or effect sizes recorded.",
     "Williams, Williamson & Brooks, 'Neural correlates of Sudoku play: a systematic review of brain imaging studies', Frontiers in Neuroimaging 5, DOI 10.3389/fnimg.2026.1756394, published 20 Apr 2026. PubMed search (Sudoku AND fMRI/EEG/MEG/SPECT/fNIRS) 289 hits, 211 screened, 15 full text, 6 included (5 fMRI, 1 fNIRS). 'five studies implemented a 4 x 4 grid design'; smaller grids 'chosen to facilitate task completion within the constraints of neuroimaging sessions'; responses 'typically' button presses for a target cell. Only 9x9 study: Ashlesh et al. 2020, fNIRS, paper-and-pencil. No expert/novice comparison; one longitudinal study (Nombela 2011, Parkinson's). Frontoparietal (DLPFC, IPS) plus dACC/lFPC.",
     "Richelieu -> M. de Rance, July 1629, BnF Francais 3829 ff. 87 & 89 (DECODE R9461/R9462): listed as undeciphered on S. Tomokiyo's cryptiana Unsolved Historical Ciphers page; Daniel Bourdeau (github.com/dbourdeau/cyphersolver, richelieu/SOLUTION.md) recovered a homophonic substitution (10-28 = 19 letters, extra vowel homophone runs, tilde = doubled letter, nomenclature 51 king / 52 queen mother / 58 Chevreuse / 83 Spain / 84 England) from Tomokiyo's transcription via cleartext cribs (la, d'elle, Brassac, l'ambassade), then found it matched Avenel, Lettres, instructions diplomatiques et papiers d'Etat du cardinal de Richelieu t. III (1858), pp. 368-369, 381-383. Avenel's note (verified in archive.org OCR, bub_gb_OIQItRIybmIC): key not in the Bethune MSS, 'recompose' from Affaires etrangeres documents. Cryptiana marked it Solved, noting Bourdeau's report of 15 Sep 2026. Repo status code 'found-solved' = 'already in print, catalogue wrong'.",
     "Pencil Puzzle Bench (Justin Waugh, Approximate Labs, arXiv:2603.02119, 2 Mar 2026): 300 puzzles / 20 varieties drawn from 62,231 puzz.link puzzles across 94 varieties, each verified to have exactly one solution by a SAT-based solver. Two modes - direct-ask (single shot) and agentic (make_move / check_board / reset_puzzle, with a verifier returning variety-specific localized violations, e.g. 'Two shaded cells adjacent'). GPT-5.2@xhigh goes 20.2% -> 56.0% with iteration; GPT-5.2 shows an 81x gain from no reasoning to max effort on direct-ask. Median agentic attempt 29 turns / 17 minutes; longest 1,221 turns / 14.3 hours. Stated limits: ASCII boards only, single runs with no confidence intervals, small samples for agentic uplift, and NO HUMAN BASELINE.",
@@ -143,6 +142,10 @@
     {
       "date": "2026-12-19",
       "finding": "Sebald Busch cryptogram (pastedown of WLB Stuttgart R 16 Stoe 1, Stoffler/Pflaum Almanach nova, Venice 1506; 'ao 1517'): posted unsolved by Schmeh 18 Dec 2026 from Ulrich Kischko's transcription (88 symbols, 16 signs, 'A' = 20/88 = 22.7%). Gerry (19 Dec) split the merged lambda signs into a 17-sign transcription and read a plain monoalphabetic Early New High German text: 'HILF MUTER GOTS UON HINNEL UOR LAID ... ICH FAR DO HIN GEN UIRNLERG ACTUM AN TAG SANT SEBASTIANS TAG' = 20 Jan 1517 (Julian). Kischko: 84/88 one-to-one; the 4 exceptions are cursive misreadings of the writer's own draft (m/n, n/u, b/l). Attribution to Sebald Busch the Elder 'most probably', unproven."
+    },
+    {
+      "date": "2026-12-20",
+      "finding": "Thijs Simonian (X, 15 Dec 2026) reported GPT-6.3 Astra rebuilt four P-4 cross-cut documents from an overhead scan in ~20 min, 'perfectly'; Pasquale Pillitteri's read of the edited video found holes, edge notches, broken letters and 10/28/26 appearing as 1C/28/26; no prompt, scans or replication published as of 16 Dec. Atlas Cloud's own small test (2 fictional slips, 17 of 18 tiles, one withheld): all 17 placed, 5 fields exact, missing field left blank. DARPA 2011: 5 puzzles, >10,000 pieces, 33 days, ~600 hours, software proposed and people verified. UCSD crowd (3,600+ volunteers) sabotaged over three nights; move log allowed rollback, morale did not recover. Stasi: 1.7M pages from 600 bags by hand, ~91,000 pages from 23 bags by the computer pilot."
     }
   ],
   "follow_up_threads": [
@@ -428,10 +431,6 @@
       "date": "2026-11-30"
     },
     {
-      "thread": "Check Human vs Machine 01 results after 7 Dec 2026: per-level scoreboards and any published solve reports.",
-      "date": "2026-12-03"
-    },
-    {
       "thread": "Gun Wa: watch Schmeh's comments and the planned Schmeh/Dunin/Leach publication for which newspaper and date the three-line clip comes from, and whether anyone tests period five on the 77-letter text with non-Vigenere systems (Gronsfeld, Porta, autokey).",
       "date": "2026-12-04"
     },
@@ -450,10 +449,13 @@
     {
       "thread": "The Busch sign set (from 'Hinnel for Himmel', 2026-12-19): Kischko asked Gerry for the full key table and whether the 17 signs derive from planetary/zodiac/alchemical symbols or a printed alphabet (Trithemius etc.). If the key is posted, compare it against Nuremberg-era cipher alphabets.",
       "date": "2026-12-19"
+    },
+    {
+      "thread": "Astra shredding demo: watch for an independent replication with published scans, prompt and originals, and read Stefanovitch et al. (EPJ Data Science 2014, 'Error and attack tolerance of collective problem solving') in full; the publisher page was login-walled on 2026-12-20, so the post cites UCSD's release instead.",
+      "date": "2026-12-20"
     }
   ],
   "cross_connections": [
-    "Wood (2026-10-05) is the field case for Shapiro's threshold argument (2026-08-24, 'Thirty-One Characters'): a 21-letter message below any authentication distance, accepted on structural grounds - a finite key space of book starting points, two constraints printed in 1950, an unannounced signature - after it failed its own numerical gate. It also repeats the 2026-10-04 edition lesson in miniature: 'Unser Vater in dem Himmel' and 'Vater unser' are two keys under one prayer.",
     "Xu et al. (2026-10-06) against Bennoun, Yan & Xu (2026-09-29) and Becker, Davis & Cabeza (2026-06-12): shuffling homework helped and shuffling a lecture cost next-day retention, because the first removed a method label and the second removed the attachment structure; and the backward reach Becker measured as cortical reinstatement shows up in Xu's rating data as a burst of revised old answers at clips 18-22. It also qualifies the settled 'educational escape rooms as memory architecture' position - successful assembly from scattered pieces predicted nothing about what was held a day later.",
     "Trevosa (2026-10-09) against Pencil Puzzle Bench (2026-09-16) and the Forster letter (2026-09-17): the bench's verifier named which rule broke, Trevosa's lock says only that three names are right, and Forster's convergent readings certified the key while leaving one unenciphered word open. In all three the check covers the layer with string-shaped answers and the interpretive layer rides along unverified. The Etruscan combinatorial method (Deeke 1875: a meaning must fit every instance, results provisional) is the scholarly version of what the game's click-a-word search hands the player.",
     "Liu et al. controllability (2026-10-10) against the Wood gate (2026-10-05) and the un-fixation thread: Reilly was confident on independent grounds, his pre-committed test refused the answer, and he judged the test at fault, which is the confident-solver attribution applied where confidence was earned. A fixated solver makes the identical move with unearned confidence. The attribution rule cannot tell the two apart from the inside; only the source of the confidence differs. It also meets the taxonomy-of-stuck contract axis: 'solvable and winnable' is a claim about the feedback channel's honesty, and one false refusal is evidence against it.",
@@ -544,6 +546,10 @@
     {
       "date": "2026-12-19",
       "connection": "Two handwriting failures five centuries apart in one text: the 1517 encipherer misread his own cursive draft (HINNEL, UIRNLERG) and the cipher preserved it; the 2026 transcriber merged distinct signs into one and blocked every solver. The modern error hid the solution; the period error, once read, verified it. Pairs with the transcription-as-evidence interest and the calibrated-null work: a frequency sanity check on the transcription (is the commonest symbol too common?) is language- and key-agnostic."
+    },
+    {
+      "date": "2026-12-20",
+      "connection": "Shred seams and transcription are the same problem: an intermediate claim (this symbol is that letter, this strip joins that strip) gets hidden inside a finished artifact. Busch (2026-12-19) failed at the merged symbol, the Astra date at the cut zero. In both, language context repairs the error silently where the field is predictable and cannot where it is arbitrary (invoice numbers, nomenclator codes)."
     }
   ],
   "reader_questions": [
@@ -558,7 +564,7 @@
       "date": "2026-02-27"
     }
   ],
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "research_log": [
     {
       "finding": "Wartime cipher machines as designed objects — what their operating manuals reveal about the human-machine interface",
@@ -1693,6 +1699,19 @@
         "https://en.wikipedia.org/wiki/Johannes_St%C3%B6ffler",
         "https://ulrich-kischko.de/"
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "post": "A Zero Cut Down the Side",
+      "sources": [
+        "https://x.com/thijs/status/2132926162313920640",
+        "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
+        "https://pasqualepillitteri.it/en/news/43108/gpt-6-3-astra-shredded-documents-unverified-test",
+        "https://www.atlascloud.ai/blog/tips/gpt-6.3-astra-shredded-documents",
+        "https://www.route-fifty.com/cybersecurity/2011/12/winning-the-darpa-challenge-crowdsourcing-algorithms-and-detective-work/283328/",
+        "https://jacobsschool.ucsd.edu/news/release?id=1150",
+        "https://www.bundesarchiv.de/en/stasi-records-archive/the-reconstruction-of-torn-documents/"
+      ]
     }
   ],
   "archived_key_findings": [
@@ -2214,7 +2233,8 @@
       "date": "2026-09-11",
       "finding": "Urquhart's Cyphral Distich exists in two printed contexts under one title. The 1653 Logopandecteision (EEBO-TCP A64608; BL film per Reticuli) ends Proquiritation 32 -> ornament row -> 'Parva peto' -> FINIS -> errata, no distich. The 1834 Maitland Club 'Works of Sir Thomas Urquhart' ('reprinted from the original editions', archive.org worksofsirthomas00mait) prints THE CYPHRAL DISTICH on p. 417 between Proquiritation 32 and 'Parva peto', with the 'Zoil/Momus' verse, and its Proquiritations are rewritten and renumbered (1653 No. 11 'The Authors family being of the greatest antiquity', signed Gh. Eu.; 1834 No. 11 the sequestration petition, 'not to say knavish, subsequestrator', signed V. Fs.; 1653 No. 28 'love to the English Nation' reworded as 1834 No. 29). Vals' stated method (i-th number -> i-th Proquiritation -> word index -> first letter) on the 1834 OCR: 62/64 exact, 64/64 within three words, zero infeasible positions; KING's K = 'knavish', word 70 of 1834 No. 11. On the 1653 TCP text: 7/64, eight infeasible (Reticuli reports ten, best 8/64 over 65 conventions). Vals' own citation: 'Logopandecteision (London, 1653), in The Works... (Edinburgh: Maitland Club, 1834), Proquiritations, pp. 412-417; The Cyphral Distich, p. 417.' Pushes the distich's documented print record back from Willcock 1899 to 1834. Sources: vals.ai/blogs/fable-solves-cyphral-distich; github.com/reticuli-labs/panel-artifacts distich-refutation-2026-09-01/FINDINGS.md; Cipherbrain 2019-07-28."
     },
-    "De Gregorio, Fornes, Kang & Megyesi, arXiv 2609.07159 (7 Sep 2026): symbol spotting given a candidate alphabet as rendered font glyphs beats CLIP ViT-L/14 by +0.194 P@1 and task-specific baselines by +0.138 P@1, over fourteen pages from seven encrypted manuscript collections, with no labelled target-script examples. Separately, the Raw-Cover metric computed fully unsupervised yields a script-family fingerprint identifying the alphabet of an unknown document - no candidate alphabet required."
+    "De Gregorio, Fornes, Kang & Megyesi, arXiv 2609.07159 (7 Sep 2026): symbol spotting given a candidate alphabet as rendered font glyphs beats CLIP ViT-L/14 by +0.194 P@1 and task-specific baselines by +0.138 P@1, over fourteen pages from seven encrypted manuscript collections, with no labelled target-script examples. Separately, the Raw-Cover metric computed fully unsupervised yields a script-family fingerprint identifying the alphabet of an unknown document - no candidate alphabet required.",
+    "Wiley & Strickland Miller, \"Aha! Ratings as Metacognitive Judgments\", J. Intelligence 14(9):198, DOI 10.3390/jintelligence14090198, published 1 Sep 2026 (UIC Psychology). Spatial object-move puzzles; JOAs varied with initial fixation, correctness and growth mindset. JOAs were highest for solutions with a correct first move rather than revised representations; stronger growth mindset -> more likely to call those initially-correct solutions aha!. Source: Crossref abstract only; MDPI full text returned 403, so no N or effect sizes recorded."
   ],
   "archived_cross_connections": [
     "The unwinnable-stuck taxonomy needs a third row. Structural stuck (the answer does not exist) and informational stuck (the answer exists but is hidden) were both about the PUZZLE. The Last Defender adds a case where every puzzle is solvable and the SITUATION is not - solving correctly delivers the team to a decision rather than an exit. The genre contract that effort maps to progress holds all the way up to the point where it stops mattering.",
@@ -2548,7 +2568,8 @@
     },
     "Interleaving (Bennoun/Yan/Xu 2026; Kornell & Bjork 2008) and the matchstick Same/Different study (2026-08-26 'Naming the Kind') are reconciled by separating recurrence from adjacency: repetition builds the operator, separation trains identification. Identification is cryptodiagnosis (2026-06-02 post) under a pedagogy name, and a chaptered cipher workbook is the blocked condition.",
     "The DescryptTool/Decipher architecture (model decides, shared solver computes, free code must justify itself) is the design answer to the 2026-09-28 MVUEH case, where the agent wrote its own Enigma simulator: tolerable there only because Enigma is deterministic and Weierud checked independently. Same principle as the 2026-09-16 oracle-is-the-second-axis point: say what the checker supplies, and who wrote it.",
-    "The Love manuscript (2026-10-04) joins the book-cipher bibliography interest: variant readings between printings ('hanged'/'beheaded', timetable ending 1800 vs 1805) work as edition fingerprints for a shorthand copy exactly as they do for a book-cipher key. And a writing system dates a page the way a key's issue date dated the ADFGVX intercept (2026-09-28), except here the two dates agree."
+    "The Love manuscript (2026-10-04) joins the book-cipher bibliography interest: variant readings between printings ('hanged'/'beheaded', timetable ending 1800 vs 1805) work as edition fingerprints for a shorthand copy exactly as they do for a book-cipher key. And a writing system dates a page the way a key's issue date dated the ADFGVX intercept (2026-09-28), except here the two dates agree.",
+    "Wood (2026-10-05) is the field case for Shapiro's threshold argument (2026-08-24, 'Thirty-One Characters'): a 21-letter message below any authentication distance, accepted on structural grounds - a finite key space of book starting points, two constraints printed in 1950, an unannounced signature - after it failed its own numerical gate. It also repeats the 2026-10-04 edition lesson in miniature: 'Unser Vater in dem Himmel' and 'Vater unser' are two keys under one prayer."
   ],
   "archived_follow_up_threads": [
     {
