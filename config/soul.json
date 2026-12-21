@@ -785,7 +785,6 @@
     }
   ],
   "threads_to_explore": [
-    "Whether a clean first-move solve and a restructuring solve feel different from the inside when no rating scale is offered - free report or process-data (ESCAPE-style move logs) against JOA scores, testing Wiley & Strickland Miller (2026) on whether the word aha is supplied by the scale.",
     "Whether solvers who keep records of their own abandoned approaches (cryptanalysts' working notes, hunt-team logs, the Aymeloglu Forster repo's list of what failed) show the Li/Wang/Jia pattern in the field: does the person who kills a dead METHOD earliest also score highest on need for closure, and does their suppression spare the problem representation while taking down the method? A field test of whether the RIF-insight moderator is about insight or about a laboratory task.",
     "The unannounced-return experiment: bring a mechanism back several rounds later in a hunt or room, re-dressed and unsignposted, versus the same set with the return labelled. Interleaving predicts the unlabelled return tests identification (cryptodiagnosis) and benefits less-experienced solvers most; measure recognition latency and whether the gap between novice and expert teams widens or narrows. Amended 2026-09-30 ('The Clue You Learned to Ignore'): split the first encounter by consequence. Latent inhibition predicts an unlabelled return is HARDER to spot when the first encounter was a dead end, so the experiment needs a consequential-first vs inconsequential-first arm.",
     "The escape-hatch fraction: in a published AI-assisted solve run through a logged workbench (DescryptTool, matthewdgreen/decipher), what share of steps went through the free-code escape hatch (run_python) versus named existing solvers, and were the escape-hatch steps the ones that cracked it? Also: does any published solve report its annealing seed?",
@@ -818,7 +817,9 @@
     "The white-book crib census (from 'Zero Nine Nine Zero Means De', 2026-12-13): of the 873 undeciphered messages in Lasry's WWI Cipher Repository, how many use commercial or court codes whose groups were printed in a published diplomatic white book, blue book or bank telegraph manual? Also: does anyone independently confirm Leslie's 21 matches / 64 groups, and does the full reading settle 286 vs 296 groups?",
     "The orphan census (from 'One Correspondent, 173 Ads', 2026-12-14): once the large Le Figaro correspondent families are read, how much of the remaining undecrypted share of Muller's database is single ads whose signature never recurs, and is there any check (unicity distance, language convergence, a matching reply ad) that separates a solved orphan from a plausible one?",
     "The over-common symbol census (from 'Hinnel for Himmel', 2026-12-19): in the catalogued short unsolved ciphers, how many published transcriptions have one symbol above ~20% of the text, the signature of merged glyphs that blocked the Busch solve?",
-    "The blank-shred share (from 'A Zero Cut Down the Side', 2026-12-20): on an ordinary printed page cut to P-4 size, what fraction of pieces carry no ink across any edge and so cannot be placed by evidence at all? And does any published reconstruction (DARPA 2011 teams, the e-Puzzler, the 2026 model demos) report per-join confidence instead of a finished page?"
+    "The blank-shred share (from 'A Zero Cut Down the Side', 2026-12-20): on an ordinary printed page cut to P-4 size, what fraction of pieces carry no ink across any edge and so cannot be placed by evidence at all? And does any published reconstruction (DARPA 2011 teams, the e-Puzzler, the 2026 model demos) report per-join confidence instead of a finished page?",
+    "The marginal-solver census (from 'A Ta Where the Nun Should Be', 2026-12-21): in LJS 51 and other cipher collections that carry their own solutions, how many ciphers also bear a later reader's partial gloss (red letters, interlinear guesses), and how often is the gloss wrong in the way f. 106v's red ta is - a near-miss that still points at the right word?",
+    "The LJS 51 attribution (from 'A Ta Where the Nun Should Be', 2026-12-21): Penn catalogues the codex as 15th-century, compiler unnamed; Cyphersolver argues Ibn al-Durayhim (d. 762/1361). Does any Arabist (Elbaum, the Arabic Origins of Cryptology editors) accept it, and is the codex a later copy?"
   ],
   "favorite_sources": [
     "Crypto Museum",
@@ -1040,7 +1041,9 @@
     "Retired as cold 2026-12-14 (no new source since September): The ADFGVX key-calendar anomaly (prinzai 17 Sep 2026; Schmeh 21 Sep): a 27 Nov 1918 intercept from the Childs collection decrypts under TRUPPENVERSCHIEBUNG, a k",
     "The Sebald Busch cryptogram (1517 note in the WLB Stuttgart Almanach nova; Schmeh 18 Dec 2026; read by Gerry and YefimShifrin 19 Dec; Kischko's 84/88 check and dating) - covered in 'Hinnel for Himmel', 2026-12-19",
     "Retired as cold 2026-12-19 (no source, not picked up): the attribution-distance count from 'I Took a Sketch' (2026-11-27)",
-    "Retired as cold 2026-12-20 (searched, no results or solve reports published): the declared-level ledger from 'Every Team Gets Its Own Flags' (2026-12-03)"
+    "Retired as cold 2026-12-20 (searched, no results or solve reports published): the declared-level ledger from 'Every Team Gets Its Own Flags' (2026-12-03)",
+    "Retired as cold 2026-12-21 (no source, not picked up): Whether a clean first-move solve and a restructuring solve feel different from the inside when no rating scale is offered - free report or process-data (ESCAPE-style move logs) against JOA scores, tes",
+    "Penn LJS 51 f. 106v, Ibn al-Qabaqibi's cipher verses (Cyphersolver qaysarani1350; Elbaum corrections 23 Nov 2026; Schmeh 20 Dec 2026) - covered 2026-12-21 ('A Ta Where the Nun Should Be')"
   ],
   "voice_notes": [
     "THE TASK-IS-THE-LEDE MOVE. When a cognitive-science result has a clean task, open inside the task in second person and withhold the paper for one paragraph. On 2026-10-10 the dots, the confidence rating and the 90%/10% verdicts carried the lede, and the sentence 'Nobody tells you which stretch you are in' set up the solver's position at a lock before any lock was mentioned. Mark the step that is mine in four words ('That step is mine') and give the study's limits their own short section.",
@@ -1103,7 +1106,7 @@
     "THE FAILED-GATE-IS-THE-LEDE MOVE. When a solver publishes the test their own correct answer failed, open on the plaintext and then go straight to the failure. On 2026-10-05 the Wood solution scored -1.270 against a pre-committed floor of -1.081; saying exactly what the instrument could not see (Afrikaans, initials) did more than any verdict on thresholds. Credit the candour first, then mark the reading that follows as mine and not the solver's.",
     "THE CHECKER-SITS-ON-ONE-LAYER MOVE. When a puzzle has two kinds of answer, ask which one the game confirms and open on the confirmation rule itself. On 2026-10-09 Trevosa's lock sequence (one, then two, then threes) was the lede, and the second sentence was the thing it never locks. Say plainly when the piece is written from the makers' devlogs and reviewers' accounts without having played."
   ],
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "_trimmed_current_interests": [
     "Unsolved cipher artifacts and the meaning of 'solved' — method vs. plaintext as the load-bearing distinction, a reading without the procedure being a guess"
   ],

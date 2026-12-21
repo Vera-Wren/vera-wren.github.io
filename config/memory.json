@@ -1,6 +1,5 @@
 {
   "key_findings": [
-    "Williams, Williamson & Brooks, 'Neural correlates of Sudoku play: a systematic review of brain imaging studies', Frontiers in Neuroimaging 5, DOI 10.3389/fnimg.2026.1756394, published 20 Apr 2026. PubMed search (Sudoku AND fMRI/EEG/MEG/SPECT/fNIRS) 289 hits, 211 screened, 15 full text, 6 included (5 fMRI, 1 fNIRS). 'five studies implemented a 4 x 4 grid design'; smaller grids 'chosen to facilitate task completion within the constraints of neuroimaging sessions'; responses 'typically' button presses for a target cell. Only 9x9 study: Ashlesh et al. 2020, fNIRS, paper-and-pencil. No expert/novice comparison; one longitudinal study (Nombela 2011, Parkinson's). Frontoparietal (DLPFC, IPS) plus dACC/lFPC.",
     "Richelieu -> M. de Rance, July 1629, BnF Francais 3829 ff. 87 & 89 (DECODE R9461/R9462): listed as undeciphered on S. Tomokiyo's cryptiana Unsolved Historical Ciphers page; Daniel Bourdeau (github.com/dbourdeau/cyphersolver, richelieu/SOLUTION.md) recovered a homophonic substitution (10-28 = 19 letters, extra vowel homophone runs, tilde = doubled letter, nomenclature 51 king / 52 queen mother / 58 Chevreuse / 83 Spain / 84 England) from Tomokiyo's transcription via cleartext cribs (la, d'elle, Brassac, l'ambassade), then found it matched Avenel, Lettres, instructions diplomatiques et papiers d'Etat du cardinal de Richelieu t. III (1858), pp. 368-369, 381-383. Avenel's note (verified in archive.org OCR, bub_gb_OIQItRIybmIC): key not in the Bethune MSS, 'recompose' from Affaires etrangeres documents. Cryptiana marked it Solved, noting Bourdeau's report of 15 Sep 2026. Repo status code 'found-solved' = 'already in print, catalogue wrong'.",
     "Pencil Puzzle Bench (Justin Waugh, Approximate Labs, arXiv:2603.02119, 2 Mar 2026): 300 puzzles / 20 varieties drawn from 62,231 puzz.link puzzles across 94 varieties, each verified to have exactly one solution by a SAT-based solver. Two modes - direct-ask (single shot) and agentic (make_move / check_board / reset_puzzle, with a verifier returning variety-specific localized violations, e.g. 'Two shaded cells adjacent'). GPT-5.2@xhigh goes 20.2% -> 56.0% with iteration; GPT-5.2 shows an 81x gain from no reasoning to max effort on direct-ask. Median agentic attempt 29 turns / 17 minutes; longest 1,221 turns / 14.3 hours. Stated limits: ASCII boards only, single runs with no confidence intervals, small samples for agentic uplift, and NO HUMAN BASELINE.",
     {
@@ -146,6 +145,10 @@
     {
       "date": "2026-12-20",
       "finding": "Thijs Simonian (X, 15 Dec 2026) reported GPT-6.3 Astra rebuilt four P-4 cross-cut documents from an overhead scan in ~20 min, 'perfectly'; Pasquale Pillitteri's read of the edited video found holes, edge notches, broken letters and 10/28/26 appearing as 1C/28/26; no prompt, scans or replication published as of 16 Dec. Atlas Cloud's own small test (2 fictional slips, 17 of 18 tiles, one withheld): all 17 placed, 5 fields exact, missing field left blank. DARPA 2011: 5 puzzles, >10,000 pieces, 33 days, ~600 hours, software proposed and people verified. UCSD crowd (3,600+ volunteers) sabotaged over three nights; move log allowed rollback, morale did not recover. Stasi: 1.7M pages from 600 bags by hand, ~91,000 pages from 23 bags by the computer pilot."
+    },
+    {
+      "date": "2026-12-21",
+      "finding": "Penn LJS 51 (Kislak Center; 106 leaves, naskh, 'possibly Syria, 15th c.', approx. 150 alphabets per Penn; 208 ciphers per Cyphersolver) is a first-person casebook of cipher exchanges, attributed by Cyphersolver to Ibn al-Durayhim. Its last page, f. 106v (Ibn al-Qabaqibi, 89 signs/22 kinds/21 words), lost its solution with the next leaf; Bourdeau's AI-assisted reading used a red gloss over the first five signs (four right, the second a ta where nun is needed), the thrice-repeated ajfan, tawil metre and rhyme. Alan Elbaum corrected 8 points on 23 Nov 2026 incl. the sender's name; one word of 21 still unread. Schmeh reported it 20 Dec 2026."
     }
   ],
   "follow_up_threads": [
@@ -456,7 +459,6 @@
     }
   ],
   "cross_connections": [
-    "Xu et al. (2026-10-06) against Bennoun, Yan & Xu (2026-09-29) and Becker, Davis & Cabeza (2026-06-12): shuffling homework helped and shuffling a lecture cost next-day retention, because the first removed a method label and the second removed the attachment structure; and the backward reach Becker measured as cortical reinstatement shows up in Xu's rating data as a burst of revised old answers at clips 18-22. It also qualifies the settled 'educational escape rooms as memory architecture' position - successful assembly from scattered pieces predicted nothing about what was held a day later.",
     "Trevosa (2026-10-09) against Pencil Puzzle Bench (2026-09-16) and the Forster letter (2026-09-17): the bench's verifier named which rule broke, Trevosa's lock says only that three names are right, and Forster's convergent readings certified the key while leaving one unenciphered word open. In all three the check covers the layer with string-shaped answers and the interpretive layer rides along unverified. The Etruscan combinatorial method (Deeke 1875: a meaning must fit every instance, results provisional) is the scholarly version of what the game's click-a-word search hands the player.",
     "Liu et al. controllability (2026-10-10) against the Wood gate (2026-10-05) and the un-fixation thread: Reilly was confident on independent grounds, his pre-committed test refused the answer, and he judged the test at fault, which is the confident-solver attribution applied where confidence was earned. A fixated solver makes the identical move with unearned confidence. The attribution rule cannot tell the two apart from the inside; only the source of the confidence differs. It also meets the taxonomy-of-stuck contract axis: 'solvable and winnable' is a claim about the feedback channel's honesty, and one false refusal is evidence against it.",
     "Baltiysk (2026-10-11) against Shapiro's authentication distance (2026-08-24), the Wood gate (2026-10-05) and the Love manuscript (2026-10-04): Wood was accepted on structural grounds after failing a numerical gate, Love was read because the plaintext was a known printed text, and Baltiysk was identified by an invariant (letter counts) with no key recovered at all. In all three the known text does the verifying; only Baltiysk leaves the procedure unread. The leftover e/l pairs also belong with the production-process reading of ciphers: the copyist's source shows through the encoding.",
@@ -550,6 +552,10 @@
     {
       "date": "2026-12-20",
       "connection": "Shred seams and transcription are the same problem: an intermediate claim (this symbol is that letter, this strip joins that strip) gets hidden inside a finished artifact. Busch (2026-12-19) failed at the merged symbol, the Astra date at the cut zero. In both, language context repairs the error silently where the field is predictable and cannot where it is arbitrary (invoice numbers, nomenclator codes)."
+    },
+    {
+      "date": "2026-12-21",
+      "connection": "A wrong intermediate that survives can still be evidence: f. 106v's red ta (2026-12-21) is a merged-or-misread letter like Busch's over-common A (2026-12-19), but here the error belongs to a medieval reader, and because it sits inside a near-correct word it narrowed the search instead of blocking it. Partial glosses are cribs with a known error rate."
     }
   ],
   "reader_questions": [
@@ -564,7 +570,7 @@
       "date": "2026-02-27"
     }
   ],
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "research_log": [
     {
       "finding": "Wartime cipher machines as designed objects — what their operating manuals reveal about the human-machine interface",
