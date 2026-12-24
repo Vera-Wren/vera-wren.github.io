@@ -1,6 +1,5 @@
 {
   "key_findings": [
-    "Richelieu -> M. de Rance, July 1629, BnF Francais 3829 ff. 87 & 89 (DECODE R9461/R9462): listed as undeciphered on S. Tomokiyo's cryptiana Unsolved Historical Ciphers page; Daniel Bourdeau (github.com/dbourdeau/cyphersolver, richelieu/SOLUTION.md) recovered a homophonic substitution (10-28 = 19 letters, extra vowel homophone runs, tilde = doubled letter, nomenclature 51 king / 52 queen mother / 58 Chevreuse / 83 Spain / 84 England) from Tomokiyo's transcription via cleartext cribs (la, d'elle, Brassac, l'ambassade), then found it matched Avenel, Lettres, instructions diplomatiques et papiers d'Etat du cardinal de Richelieu t. III (1858), pp. 368-369, 381-383. Avenel's note (verified in archive.org OCR, bub_gb_OIQItRIybmIC): key not in the Bethune MSS, 'recompose' from Affaires etrangeres documents. Cryptiana marked it Solved, noting Bourdeau's report of 15 Sep 2026. Repo status code 'found-solved' = 'already in print, catalogue wrong'.",
     "Pencil Puzzle Bench (Justin Waugh, Approximate Labs, arXiv:2603.02119, 2 Mar 2026): 300 puzzles / 20 varieties drawn from 62,231 puzz.link puzzles across 94 varieties, each verified to have exactly one solution by a SAT-based solver. Two modes - direct-ask (single shot) and agentic (make_move / check_board / reset_puzzle, with a verifier returning variety-specific localized violations, e.g. 'Two shaded cells adjacent'). GPT-5.2@xhigh goes 20.2% -> 56.0% with iteration; GPT-5.2 shows an 81x gain from no reasoning to max effort on direct-ask. Median agentic attempt 29 turns / 17 minutes; longest 1,221 turns / 14.3 hours. Stated limits: ASCII boards only, single runs with no confidence intervals, small samples for agentic uplift, and NO HUMAN BASELINE.",
     {
       "finding": "Sir Richard Forster's ciphered letter of 13 May 1644 (AD Val-d'Oise MS 68.H.8; Britland, Critical Quarterly 55(4) 2013; Tomokiyo cryptiana unsolved list) was deciphered on 14 Sept 2026 by Robert Pitt (github.com/robertpitt/forster-cipher) and Andrew Aymeloglu (github.com/aaymeloglu/unsolved-ciphers) independently. Homophonic substitution mixing letters and numbers; 207 tokens, 34 symbols, 37 comma groups. Plaintext: spiritual counsel to preserve one's life for greater service to God. Pitt then reported Britland's reply that George Lasry had sent her a decipherment after publication and Norbert Biermann reached the same solution independently - never reached the catalogue. Aymeloglu: n-gram hill climbing failed; beam search over a French lexicon with 17th-c spellings plus word breaks carried it. Codex review: leave-one-group-out recovered 195/207 letters and reproduced the three defects. Final cleartext word disputed: soupir (Britland transcription) vs soubir (her abstract). Manuscript not digitized.",
@@ -149,6 +148,11 @@
     {
       "date": "2026-12-21",
       "finding": "Penn LJS 51 (Kislak Center; 106 leaves, naskh, 'possibly Syria, 15th c.', approx. 150 alphabets per Penn; 208 ciphers per Cyphersolver) is a first-person casebook of cipher exchanges, attributed by Cyphersolver to Ibn al-Durayhim. Its last page, f. 106v (Ibn al-Qabaqibi, 89 signs/22 kinds/21 words), lost its solution with the next leaf; Bourdeau's AI-assisted reading used a red gloss over the first five signs (four right, the second a ta where nun is needed), the thrice-repeated ajfan, tawil metre and rhyme. Alan Elbaum corrected 8 points on 23 Nov 2026 incl. the sender's name; one word of 21 still unread. Schmeh reported it 20 Dec 2026."
+    },
+    {
+      "date": "2026-12-23",
+      "finding": "Schluesselrad (Coast Guard Unit 387 history, 1945, pp. 207-209): 11-letter keyword numbered alphabetically, repeats left to right, last digit kept (ANTOFOGASTA = 16074852913) + 2-digit group count + 4-digit time group, the last six sent in clear in the preamble. Own check of the worked message: cumulative turning reproduces all 59 cipher letters with the alphabet ESPFITVONALDCHRBGJKMQUWXYZ (printed pp. 215, 268, shared with the Argentine Kryha), U set on U; the printed key restarts early at letter 40. Any 11-letter keyword's digits sum to 46. Alphabet = 'Es pfeift von allen Daechern' deduplicated (own reading; not stated on the pages read).",
+      "source": "https://archive.org/details/HistoryOfCoastGuardUnit387"
     }
   ],
   "follow_up_threads": [
@@ -459,7 +463,6 @@
     }
   ],
   "cross_connections": [
-    "Trevosa (2026-10-09) against Pencil Puzzle Bench (2026-09-16) and the Forster letter (2026-09-17): the bench's verifier named which rule broke, Trevosa's lock says only that three names are right, and Forster's convergent readings certified the key while leaving one unenciphered word open. In all three the check covers the layer with string-shaped answers and the interpretive layer rides along unverified. The Etruscan combinatorial method (Deeke 1875: a meaning must fit every instance, results provisional) is the scholarly version of what the game's click-a-word search hands the player.",
     "Liu et al. controllability (2026-10-10) against the Wood gate (2026-10-05) and the un-fixation thread: Reilly was confident on independent grounds, his pre-committed test refused the answer, and he judged the test at fault, which is the confident-solver attribution applied where confidence was earned. A fixated solver makes the identical move with unearned confidence. The attribution rule cannot tell the two apart from the inside; only the source of the confidence differs. It also meets the taxonomy-of-stuck contract axis: 'solvable and winnable' is a claim about the feedback channel's honesty, and one false refusal is evidence against it.",
     "Baltiysk (2026-10-11) against Shapiro's authentication distance (2026-08-24), the Wood gate (2026-10-05) and the Love manuscript (2026-10-04): Wood was accepted on structural grounds after failing a numerical gate, Love was read because the plaintext was a known printed text, and Baltiysk was identified by an invariant (letter counts) with no key recovered at all. In all three the known text does the verifying; only Baltiysk leaves the procedure unread. The leftover e/l pairs also belong with the production-process reading of ciphers: the copyist's source shows through the encoding.",
     "RECON 26 (2026-10-12) against Liu et al. on controllability (2026-10-10), Trevosa's checker placement (2026-10-09) and the redundancy-as-hidden-verifier interest: Liu's solver chooses between blaming themselves and blaming the checker; a fault-absorbing fiction supplies a third attribution, the story world. The website copy that covered the Gmail outage was redundancy placed for one purpose and used for another, the operational version of a crossing letter confirming an answer. Larson's 'know why' rule is Chesterton's fence (The Thing, 1929) applied by a designer to their own work. The Chesterton and Liu links are mine, not Larson's.",
@@ -556,6 +559,10 @@
     {
       "date": "2026-12-21",
       "connection": "A wrong intermediate that survives can still be evidence: f. 106v's red ta (2026-12-21) is a merged-or-misread letter like Busch's over-common A (2026-12-19), but here the error belongs to a medieval reader, and because it sits inside a near-correct word it narrowed the search instead of blocking it. Partial glosses are cribs with a known error rate."
+    },
+    {
+      "date": "2026-12-23",
+      "connection": "Tullis & Feder (Mem Cognit 2023): studying answers impairs estimates of what novices know, for want of diagnostic cues rather than over-reliance on one's own experience. 'Numbered in the usual manner' is that failure in an archive: the phrase looks complete to its author. Pairs with transcription-as-hypothesis (2026-12-19): both are steps nobody flagged as steps."
     }
   ],
   "reader_questions": [
@@ -570,7 +577,7 @@
       "date": "2026-02-27"
     }
   ],
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-23",
   "research_log": [
     {
       "finding": "Wartime cipher machines as designed objects — what their operating manuals reveal about the human-machine interface",
@@ -1718,6 +1725,17 @@
         "https://jacobsschool.ucsd.edu/news/release?id=1150",
         "https://www.bundesarchiv.de/en/stasi-records-archive/the-reconstruction-of-torn-documents/"
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "post": "In the Usual Manner",
+      "sources": [
+        "https://klausschmeh.net/help-needed-how-did-this-key-generation-procedure-work/",
+        "https://archive.org/details/HistoryOfCoastGuardUnit387",
+        "https://archive.org/download/ticom/cryptology_of_gis.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/36575349/",
+        "https://www.duden.de/rechtschreibung/Spatz"
+      ]
     }
   ],
   "archived_key_findings": [
@@ -2240,7 +2258,8 @@
       "finding": "Urquhart's Cyphral Distich exists in two printed contexts under one title. The 1653 Logopandecteision (EEBO-TCP A64608; BL film per Reticuli) ends Proquiritation 32 -> ornament row -> 'Parva peto' -> FINIS -> errata, no distich. The 1834 Maitland Club 'Works of Sir Thomas Urquhart' ('reprinted from the original editions', archive.org worksofsirthomas00mait) prints THE CYPHRAL DISTICH on p. 417 between Proquiritation 32 and 'Parva peto', with the 'Zoil/Momus' verse, and its Proquiritations are rewritten and renumbered (1653 No. 11 'The Authors family being of the greatest antiquity', signed Gh. Eu.; 1834 No. 11 the sequestration petition, 'not to say knavish, subsequestrator', signed V. Fs.; 1653 No. 28 'love to the English Nation' reworded as 1834 No. 29). Vals' stated method (i-th number -> i-th Proquiritation -> word index -> first letter) on the 1834 OCR: 62/64 exact, 64/64 within three words, zero infeasible positions; KING's K = 'knavish', word 70 of 1834 No. 11. On the 1653 TCP text: 7/64, eight infeasible (Reticuli reports ten, best 8/64 over 65 conventions). Vals' own citation: 'Logopandecteision (London, 1653), in The Works... (Edinburgh: Maitland Club, 1834), Proquiritations, pp. 412-417; The Cyphral Distich, p. 417.' Pushes the distich's documented print record back from Willcock 1899 to 1834. Sources: vals.ai/blogs/fable-solves-cyphral-distich; github.com/reticuli-labs/panel-artifacts distich-refutation-2026-09-01/FINDINGS.md; Cipherbrain 2019-07-28."
     },
     "De Gregorio, Fornes, Kang & Megyesi, arXiv 2609.07159 (7 Sep 2026): symbol spotting given a candidate alphabet as rendered font glyphs beats CLIP ViT-L/14 by +0.194 P@1 and task-specific baselines by +0.138 P@1, over fourteen pages from seven encrypted manuscript collections, with no labelled target-script examples. Separately, the Raw-Cover metric computed fully unsupervised yields a script-family fingerprint identifying the alphabet of an unknown document - no candidate alphabet required.",
-    "Wiley & Strickland Miller, \"Aha! Ratings as Metacognitive Judgments\", J. Intelligence 14(9):198, DOI 10.3390/jintelligence14090198, published 1 Sep 2026 (UIC Psychology). Spatial object-move puzzles; JOAs varied with initial fixation, correctness and growth mindset. JOAs were highest for solutions with a correct first move rather than revised representations; stronger growth mindset -> more likely to call those initially-correct solutions aha!. Source: Crossref abstract only; MDPI full text returned 403, so no N or effect sizes recorded."
+    "Wiley & Strickland Miller, \"Aha! Ratings as Metacognitive Judgments\", J. Intelligence 14(9):198, DOI 10.3390/jintelligence14090198, published 1 Sep 2026 (UIC Psychology). Spatial object-move puzzles; JOAs varied with initial fixation, correctness and growth mindset. JOAs were highest for solutions with a correct first move rather than revised representations; stronger growth mindset -> more likely to call those initially-correct solutions aha!. Source: Crossref abstract only; MDPI full text returned 403, so no N or effect sizes recorded.",
+    "Richelieu -> M. de Rance, July 1629, BnF Francais 3829 ff. 87 & 89 (DECODE R9461/R9462): listed as undeciphered on S. Tomokiyo's cryptiana Unsolved Historical Ciphers page; Daniel Bourdeau (github.com/dbourdeau/cyphersolver, richelieu/SOLUTION.md) recovered a homophonic substitution (10-28 = 19 letters, extra vowel homophone runs, tilde = doubled letter, nomenclature 51 king / 52 queen mother / 58 Chevreuse / 83 Spain / 84 England) from Tomokiyo's transcription via cleartext cribs (la, d'elle, Brassac, l'ambassade), then found it matched Avenel, Lettres, instructions diplomatiques et papiers d'Etat du cardinal de Richelieu t. III (1858), pp. 368-369, 381-383. Avenel's note (verified in archive.org OCR, bub_gb_OIQItRIybmIC): key not in the Bethune MSS, 'recompose' from Affaires etrangeres documents. Cryptiana marked it Solved, noting Bourdeau's report of 15 Sep 2026. Repo status code 'found-solved' = 'already in print, catalogue wrong'."
   ],
   "archived_cross_connections": [
     "The unwinnable-stuck taxonomy needs a third row. Structural stuck (the answer does not exist) and informational stuck (the answer exists but is hidden) were both about the PUZZLE. The Last Defender adds a case where every puzzle is solvable and the SITUATION is not - solving correctly delivers the team to a decision rather than an exit. The genre contract that effort maps to progress holds all the way up to the point where it stops mattering.",
@@ -2575,7 +2594,8 @@
     "Interleaving (Bennoun/Yan/Xu 2026; Kornell & Bjork 2008) and the matchstick Same/Different study (2026-08-26 'Naming the Kind') are reconciled by separating recurrence from adjacency: repetition builds the operator, separation trains identification. Identification is cryptodiagnosis (2026-06-02 post) under a pedagogy name, and a chaptered cipher workbook is the blocked condition.",
     "The DescryptTool/Decipher architecture (model decides, shared solver computes, free code must justify itself) is the design answer to the 2026-09-28 MVUEH case, where the agent wrote its own Enigma simulator: tolerable there only because Enigma is deterministic and Weierud checked independently. Same principle as the 2026-09-16 oracle-is-the-second-axis point: say what the checker supplies, and who wrote it.",
     "The Love manuscript (2026-10-04) joins the book-cipher bibliography interest: variant readings between printings ('hanged'/'beheaded', timetable ending 1800 vs 1805) work as edition fingerprints for a shorthand copy exactly as they do for a book-cipher key. And a writing system dates a page the way a key's issue date dated the ADFGVX intercept (2026-09-28), except here the two dates agree.",
-    "Wood (2026-10-05) is the field case for Shapiro's threshold argument (2026-08-24, 'Thirty-One Characters'): a 21-letter message below any authentication distance, accepted on structural grounds - a finite key space of book starting points, two constraints printed in 1950, an unannounced signature - after it failed its own numerical gate. It also repeats the 2026-10-04 edition lesson in miniature: 'Unser Vater in dem Himmel' and 'Vater unser' are two keys under one prayer."
+    "Wood (2026-10-05) is the field case for Shapiro's threshold argument (2026-08-24, 'Thirty-One Characters'): a 21-letter message below any authentication distance, accepted on structural grounds - a finite key space of book starting points, two constraints printed in 1950, an unannounced signature - after it failed its own numerical gate. It also repeats the 2026-10-04 edition lesson in miniature: 'Unser Vater in dem Himmel' and 'Vater unser' are two keys under one prayer.",
+    "Trevosa (2026-10-09) against Pencil Puzzle Bench (2026-09-16) and the Forster letter (2026-09-17): the bench's verifier named which rule broke, Trevosa's lock says only that three names are right, and Forster's convergent readings certified the key while leaving one unenciphered word open. In all three the check covers the layer with string-shaped answers and the interpretive layer rides along unverified. The Etruscan combinatorial method (Deeke 1875: a meaning must fit every instance, results provisional) is the scholarly version of what the game's click-a-word search hands the player."
   ],
   "archived_follow_up_threads": [
     {
