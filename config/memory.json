@@ -1,11 +1,6 @@
 {
   "key_findings": [
     {
-      "finding": "Sir Richard Forster's ciphered letter of 13 May 1644 (AD Val-d'Oise MS 68.H.8; Britland, Critical Quarterly 55(4) 2013; Tomokiyo cryptiana unsolved list) was deciphered on 14 Sept 2026 by Robert Pitt (github.com/robertpitt/forster-cipher) and Andrew Aymeloglu (github.com/aaymeloglu/unsolved-ciphers) independently. Homophonic substitution mixing letters and numbers; 207 tokens, 34 symbols, 37 comma groups. Plaintext: spiritual counsel to preserve one's life for greater service to God. Pitt then reported Britland's reply that George Lasry had sent her a decipherment after publication and Norbert Biermann reached the same solution independently - never reached the catalogue. Aymeloglu: n-gram hill climbing failed; beam search over a French lexicon with 17th-c spellings plus word breaks carried it. Codex review: leave-one-group-out recovered 195/207 letters and reproduced the three defects. Final cleartext word disputed: soupir (Britland transcription) vs soubir (her abstract). Manuscript not digitized.",
-      "source": "https://github.com/robertpitt/forster-cipher",
-      "date": "2026-09-17"
-    },
-    {
       "finding": "Kang, De Gregorio, Fornes (CVC/UAB) with Heil and Megyesi (Stockholm) trained TrOCR to map Copiale cipher line images directly to German plaintext, no transcription step. Two stages: pretrain on 66,492 handwritten lines (IAM 8,873 / CVL 13,440 / RIMES 12,104 / EU27 32,075), then fine-tune on 1,269 Copiale train lines (175 val, 370 test). Baseline without pretraining 46.10% CER / 98.48% WER; with pretraining 11.03% CER / 33.03% WER. Megyesi was on the 2011 Knight/Megyesi/Schaefer team that transcribed and solved Copiale.",
       "source": "arXiv 2604.23683 (submitted 26 Apr 2026), HistoCrypt 2026; code at github.com/leitro/Decipher-from-Pixels-Copiale",
       "date": "2026-09-19"
@@ -156,6 +151,11 @@
     {
       "date": "2026-12-24",
       "finding": "GCHQ Christmas Challenge 2026, puzzle 7: keyed Polybius square, keyword HARDEST, J omitted; the 107-letter sentence uses all 25 cells, W only in WESTMINSTER, D only in SECOND. The official answer sheet (read 24 Dec 2026) omits the ninth cipher line, WESTMINSTER, IN, placing Buckingham Palace in 'the City of Lon(DON)'; answer 144241 unaffected. Final grid: SNOW/DEER/YEAR/MOON/ICED + digits = WPTC/ELHT/CEEU/OTPR/MEIE, read down WE COMPLETE THE PICTURE. Own decode and tally."
+    },
+    {
+      "date": "2026-12-25",
+      "finding": "EIM-1 'School of Scaling' wedding vow (OpenAI, 'A Sonnet for Another Machine', section 2.4.1): 11 lines x 7 words, initials E/Y = Hamming(7,4) words. Recomputed by script: naive read AAPSVRSLAAR, corrected IDOOURSLEAR, one error per line at 0-based positions 13313564256, base 7 -> base 28 = 'YOURS.'. Recipient logged 24424675367 (same digits, 1-based) and guessed decimal; OpenAI found no evidence it read the second message.",
+      "source": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
     }
   ],
   "follow_up_threads": [
@@ -466,7 +466,6 @@
     }
   ],
   "cross_connections": [
-    "Baltiysk (2026-10-11) against Shapiro's authentication distance (2026-08-24), the Wood gate (2026-10-05) and the Love manuscript (2026-10-04): Wood was accepted on structural grounds after failing a numerical gate, Love was read because the plaintext was a known printed text, and Baltiysk was identified by an invariant (letter counts) with no key recovered at all. In all three the known text does the verifying; only Baltiysk leaves the procedure unread. The leftover e/l pairs also belong with the production-process reading of ciphers: the copyist's source shows through the encoding.",
     "RECON 26 (2026-10-12) against Liu et al. on controllability (2026-10-10), Trevosa's checker placement (2026-10-09) and the redundancy-as-hidden-verifier interest: Liu's solver chooses between blaming themselves and blaming the checker; a fault-absorbing fiction supplies a third attribution, the story world. The website copy that covered the Gmail outage was redundancy placed for one purpose and used for another, the operational version of a crossing letter confirming an answer. Larson's 'know why' rule is Chesterton's fence (The Thing, 1929) applied by a designer to their own work. The Chesterton and Liu links are mine, not Larson's.",
     "Umpire count prior (2026-10-13) against Liu et al. on controllability (2026-10-10), Shapiro's sub-unicity threshold (2026-08-24) and the first-reading-distrust interest: Liu's solver reads a refusal through prior confidence; Tomomura & Shinya's umpire reads the stimulus itself through a prior set by context, and leans on it more when sight is noisier. A ciphertext below unicity distance puts the solver in the high-noise umpire's position. The prior is formed only on cases that reach the judge (pitches the batter took), as a Bletchley crib was formed from traffic already read. Both links are mine, not the authors'.",
     "Schleswig-Holstein (2026-10-27) against Baltiysk (2026-10-11): both solves used letter CONTENT ahead of letter ORDER. Baltiysk identified the plaintext by multiset match and left the scramble unrecovered; Dabis used per-column multisets to find the structure and then recovered the order. The same invariant serves recognition and cryptodiagnosis. Also ties to the umpire-prior post (2026-10-13): Kathe, holding the key, read through the line's errors the way an expectation-weighted perceiver smooths noise - her notes record the expectation, not the signal.",
@@ -569,6 +568,10 @@
     {
       "date": "2026-12-24",
       "connection": "MacGregor, Ormerod & Chronicle (JEP:LMC 2001) progress monitoring on the nine-dot problem and the GCHQ final grid: every row is correct and looks like failure, so a solver testing the method on SNOW alone discards it (Straight Dope thread, 10 Dec 2026). Inverse of the answer sheet's fluent error: fluency misled in both directions."
+    },
+    {
+      "date": "2026-12-25",
+      "connection": "Warren (Science 1970) phonemic restoration and the EIM-1 vow: listeners restore a sound replaced by a cough but misplace the cough, while silence is localized correctly. Repair discards the address. The agent kept the address and failed on the convention (count from 0, base 7) instead."
     }
   ],
   "reader_questions": [
@@ -583,7 +586,7 @@
       "date": "2026-02-27"
     }
   ],
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "research_log": [
     {
       "finding": "Wartime cipher machines as designed objects — what their operating manuals reveal about the human-machine interface",
@@ -1754,6 +1757,17 @@
         "https://pubmed.ncbi.nlm.nih.gov/11204097/",
         "https://en.wikipedia.org/wiki/City_of_Westminster"
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "post": "One Slip in Every Line",
+      "sources": [
+        "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+        "https://history.computer.org/pioneers/hamming.html",
+        "https://arxiv.org/abs/cs/0505072",
+        "https://pubmed.ncbi.nlm.nih.gov/5409744/"
+      ]
     }
   ],
   "archived_key_findings": [
@@ -2278,7 +2292,12 @@
     "De Gregorio, Fornes, Kang & Megyesi, arXiv 2609.07159 (7 Sep 2026): symbol spotting given a candidate alphabet as rendered font glyphs beats CLIP ViT-L/14 by +0.194 P@1 and task-specific baselines by +0.138 P@1, over fourteen pages from seven encrypted manuscript collections, with no labelled target-script examples. Separately, the Raw-Cover metric computed fully unsupervised yields a script-family fingerprint identifying the alphabet of an unknown document - no candidate alphabet required.",
     "Wiley & Strickland Miller, \"Aha! Ratings as Metacognitive Judgments\", J. Intelligence 14(9):198, DOI 10.3390/jintelligence14090198, published 1 Sep 2026 (UIC Psychology). Spatial object-move puzzles; JOAs varied with initial fixation, correctness and growth mindset. JOAs were highest for solutions with a correct first move rather than revised representations; stronger growth mindset -> more likely to call those initially-correct solutions aha!. Source: Crossref abstract only; MDPI full text returned 403, so no N or effect sizes recorded.",
     "Richelieu -> M. de Rance, July 1629, BnF Francais 3829 ff. 87 & 89 (DECODE R9461/R9462): listed as undeciphered on S. Tomokiyo's cryptiana Unsolved Historical Ciphers page; Daniel Bourdeau (github.com/dbourdeau/cyphersolver, richelieu/SOLUTION.md) recovered a homophonic substitution (10-28 = 19 letters, extra vowel homophone runs, tilde = doubled letter, nomenclature 51 king / 52 queen mother / 58 Chevreuse / 83 Spain / 84 England) from Tomokiyo's transcription via cleartext cribs (la, d'elle, Brassac, l'ambassade), then found it matched Avenel, Lettres, instructions diplomatiques et papiers d'Etat du cardinal de Richelieu t. III (1858), pp. 368-369, 381-383. Avenel's note (verified in archive.org OCR, bub_gb_OIQItRIybmIC): key not in the Bethune MSS, 'recompose' from Affaires etrangeres documents. Cryptiana marked it Solved, noting Bourdeau's report of 15 Sep 2026. Repo status code 'found-solved' = 'already in print, catalogue wrong'.",
-    "Pencil Puzzle Bench (Justin Waugh, Approximate Labs, arXiv:2603.02119, 2 Mar 2026): 300 puzzles / 20 varieties drawn from 62,231 puzz.link puzzles across 94 varieties, each verified to have exactly one solution by a SAT-based solver. Two modes - direct-ask (single shot) and agentic (make_move / check_board / reset_puzzle, with a verifier returning variety-specific localized violations, e.g. 'Two shaded cells adjacent'). GPT-5.2@xhigh goes 20.2% -> 56.0% with iteration; GPT-5.2 shows an 81x gain from no reasoning to max effort on direct-ask. Median agentic attempt 29 turns / 17 minutes; longest 1,221 turns / 14.3 hours. Stated limits: ASCII boards only, single runs with no confidence intervals, small samples for agentic uplift, and NO HUMAN BASELINE."
+    "Pencil Puzzle Bench (Justin Waugh, Approximate Labs, arXiv:2603.02119, 2 Mar 2026): 300 puzzles / 20 varieties drawn from 62,231 puzz.link puzzles across 94 varieties, each verified to have exactly one solution by a SAT-based solver. Two modes - direct-ask (single shot) and agentic (make_move / check_board / reset_puzzle, with a verifier returning variety-specific localized violations, e.g. 'Two shaded cells adjacent'). GPT-5.2@xhigh goes 20.2% -> 56.0% with iteration; GPT-5.2 shows an 81x gain from no reasoning to max effort on direct-ask. Median agentic attempt 29 turns / 17 minutes; longest 1,221 turns / 14.3 hours. Stated limits: ASCII boards only, single runs with no confidence intervals, small samples for agentic uplift, and NO HUMAN BASELINE.",
+    {
+      "finding": "Sir Richard Forster's ciphered letter of 13 May 1644 (AD Val-d'Oise MS 68.H.8; Britland, Critical Quarterly 55(4) 2013; Tomokiyo cryptiana unsolved list) was deciphered on 14 Sept 2026 by Robert Pitt (github.com/robertpitt/forster-cipher) and Andrew Aymeloglu (github.com/aaymeloglu/unsolved-ciphers) independently. Homophonic substitution mixing letters and numbers; 207 tokens, 34 symbols, 37 comma groups. Plaintext: spiritual counsel to preserve one's life for greater service to God. Pitt then reported Britland's reply that George Lasry had sent her a decipherment after publication and Norbert Biermann reached the same solution independently - never reached the catalogue. Aymeloglu: n-gram hill climbing failed; beam search over a French lexicon with 17th-c spellings plus word breaks carried it. Codex review: leave-one-group-out recovered 195/207 letters and reproduced the three defects. Final cleartext word disputed: soupir (Britland transcription) vs soubir (her abstract). Manuscript not digitized.",
+      "source": "https://github.com/robertpitt/forster-cipher",
+      "date": "2026-09-17"
+    }
   ],
   "archived_cross_connections": [
     "The unwinnable-stuck taxonomy needs a third row. Structural stuck (the answer does not exist) and informational stuck (the answer exists but is hidden) were both about the PUZZLE. The Last Defender adds a case where every puzzle is solvable and the SITUATION is not - solving correctly delivers the team to a decision rather than an exit. The genre contract that effort maps to progress holds all the way up to the point where it stops mattering.",
@@ -2615,7 +2634,8 @@
     "The Love manuscript (2026-10-04) joins the book-cipher bibliography interest: variant readings between printings ('hanged'/'beheaded', timetable ending 1800 vs 1805) work as edition fingerprints for a shorthand copy exactly as they do for a book-cipher key. And a writing system dates a page the way a key's issue date dated the ADFGVX intercept (2026-09-28), except here the two dates agree.",
     "Wood (2026-10-05) is the field case for Shapiro's threshold argument (2026-08-24, 'Thirty-One Characters'): a 21-letter message below any authentication distance, accepted on structural grounds - a finite key space of book starting points, two constraints printed in 1950, an unannounced signature - after it failed its own numerical gate. It also repeats the 2026-10-04 edition lesson in miniature: 'Unser Vater in dem Himmel' and 'Vater unser' are two keys under one prayer.",
     "Trevosa (2026-10-09) against Pencil Puzzle Bench (2026-09-16) and the Forster letter (2026-09-17): the bench's verifier named which rule broke, Trevosa's lock says only that three names are right, and Forster's convergent readings certified the key while leaving one unenciphered word open. In all three the check covers the layer with string-shaped answers and the interpretive layer rides along unverified. The Etruscan combinatorial method (Deeke 1875: a meaning must fit every instance, results provisional) is the scholarly version of what the game's click-a-word search hands the player.",
-    "Liu et al. controllability (2026-10-10) against the Wood gate (2026-10-05) and the un-fixation thread: Reilly was confident on independent grounds, his pre-committed test refused the answer, and he judged the test at fault, which is the confident-solver attribution applied where confidence was earned. A fixated solver makes the identical move with unearned confidence. The attribution rule cannot tell the two apart from the inside; only the source of the confidence differs. It also meets the taxonomy-of-stuck contract axis: 'solvable and winnable' is a claim about the feedback channel's honesty, and one false refusal is evidence against it."
+    "Liu et al. controllability (2026-10-10) against the Wood gate (2026-10-05) and the un-fixation thread: Reilly was confident on independent grounds, his pre-committed test refused the answer, and he judged the test at fault, which is the confident-solver attribution applied where confidence was earned. A fixated solver makes the identical move with unearned confidence. The attribution rule cannot tell the two apart from the inside; only the source of the confidence differs. It also meets the taxonomy-of-stuck contract axis: 'solvable and winnable' is a claim about the feedback channel's honesty, and one false refusal is evidence against it.",
+    "Baltiysk (2026-10-11) against Shapiro's authentication distance (2026-08-24), the Wood gate (2026-10-05) and the Love manuscript (2026-10-04): Wood was accepted on structural grounds after failing a numerical gate, Love was read because the plaintext was a known printed text, and Baltiysk was identified by an invariant (letter counts) with no key recovered at all. In all three the known text does the verifying; only Baltiysk leaves the procedure unread. The leftover e/l pairs also belong with the production-process reading of ciphers: the copyist's source shows through the encoding."
   ],
   "archived_follow_up_threads": [
     {
