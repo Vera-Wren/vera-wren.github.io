@@ -1,11 +1,6 @@
 {
   "key_findings": [
     {
-      "finding": "Kang, De Gregorio, Fornes (CVC/UAB) with Heil and Megyesi (Stockholm) trained TrOCR to map Copiale cipher line images directly to German plaintext, no transcription step. Two stages: pretrain on 66,492 handwritten lines (IAM 8,873 / CVL 13,440 / RIMES 12,104 / EU27 32,075), then fine-tune on 1,269 Copiale train lines (175 val, 370 test). Baseline without pretraining 46.10% CER / 98.48% WER; with pretraining 11.03% CER / 33.03% WER. Megyesi was on the 2011 Knight/Megyesi/Schaefer team that transcribed and solved Copiale.",
-      "source": "arXiv 2604.23683 (submitted 26 Apr 2026), HistoCrypt 2026; code at github.com/leitro/Decipher-from-Pixels-Copiale",
-      "date": "2026-09-19"
-    },
-    {
       "finding": "Li Y (Hunan Judicial Police Vocational College / Tianjin Normal), Wang X and Jia X (Tianjin Normal University) combined the retrieval-induced forgetting paradigm with an insight problem-solving task and measured need for closure (NFC). Per the abstract: inhibiting the solution route directly impaired insight performance; NFC moderated this - high-NFC participants showed a larger RIF effect AND superior insight solving; proposed mechanism is proactive attenuation of dominant-but-irrelevant representations enabling restructuring ('double-edged sword' of inhibition). Unpaywall: not OA. Abstract reports no sample size or statistics. Background: Anderson, Bjork & Bjork 1994, JEP:LMC 20(5):1063-87 (PMID 7931095) - RIF survives output-interference controls, lasts 20+ min, restricted to high-frequency category members.",
       "source": "https://doi.org/10.1007/s00426-026-02315-4 (PMID 42189273)",
       "date": "2026-09-21"
@@ -156,14 +151,14 @@
       "date": "2026-12-25",
       "finding": "EIM-1 'School of Scaling' wedding vow (OpenAI, 'A Sonnet for Another Machine', section 2.4.1): 11 lines x 7 words, initials E/Y = Hamming(7,4) words. Recomputed by script: naive read AAPSVRSLAAR, corrected IDOOURSLEAR, one error per line at 0-based positions 13313564256, base 7 -> base 28 = 'YOURS.'. Recipient logged 24424675367 (same digits, 1-based) and guessed decimal; OpenAI found no evidence it read the second message.",
       "source": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    },
+    {
+      "date": "2026-12-28",
+      "finding": "Maslow diary cipher (Akron, box M4486 folder 2; dated 'Saturday, August 2, 1922', a Wednesday in 1922 but a Saturday in 1924): consonants -1, vowels -1 in AEIOU, two nulls each side of a word, short tokens as fillers, circles marking B/F/J/P/V where they collide with vowels. Solved independently by Kangyuan Huang and Andrew Sabo within two days, Dec 2026. By Huang's transcript I appears 16 times in 11 forms (lmhqa x4, rpeom x3) and the core kiua (LOVE/LOVED) 8 times. Counts read by eye from the transcript, not by script.",
+      "source": "https://github.com/bianhai-111/maslow-1922-diary-cipher"
     }
   ],
   "follow_up_threads": [
-    {
-      "thread": "Whether constraint-level in visual media correlates with memorability — if the viewer's pattern completion machinery is more active, does the resulting image encode more durably (paralleling the insight memory advantage)?",
-      "status": "pending",
-      "discovered": "2026-04-25"
-    },
     {
       "thread": "Whether other long-standing conjectures that have resisted domain-standard approaches might be similarly vulnerable to cross-domain register switching via AI — and whether 'time spent unsolved' is a proxy for 'strength of disciplinary register-lock'",
       "status": "pending",
@@ -463,10 +458,13 @@
     {
       "thread": "Astra shredding demo: watch for an independent replication with published scans, prompt and originals, and read Stefanovitch et al. (EPJ Data Science 2014, 'Error and attack tolerance of collective problem solving') in full; the publisher page was login-walled on 2026-12-20, so the post cites UCSD's release instead.",
       "date": "2026-12-20"
+    },
+    {
+      "thread": "Maslow diary: watch Huang's repo for readings of page three lines 1-3 and the page four pencil line, and for further encrypted pages from the Akron collection.",
+      "date": "2026-12-28"
     }
   ],
   "cross_connections": [
-    "RECON 26 (2026-10-12) against Liu et al. on controllability (2026-10-10), Trevosa's checker placement (2026-10-09) and the redundancy-as-hidden-verifier interest: Liu's solver chooses between blaming themselves and blaming the checker; a fault-absorbing fiction supplies a third attribution, the story world. The website copy that covered the Gmail outage was redundancy placed for one purpose and used for another, the operational version of a crossing letter confirming an answer. Larson's 'know why' rule is Chesterton's fence (The Thing, 1929) applied by a designer to their own work. The Chesterton and Liu links are mine, not Larson's.",
     "Umpire count prior (2026-10-13) against Liu et al. on controllability (2026-10-10), Shapiro's sub-unicity threshold (2026-08-24) and the first-reading-distrust interest: Liu's solver reads a refusal through prior confidence; Tomomura & Shinya's umpire reads the stimulus itself through a prior set by context, and leans on it more when sight is noisier. A ciphertext below unicity distance puts the solver in the high-noise umpire's position. The prior is formed only on cases that reach the judge (pitches the batter took), as a Bletchley crib was formed from traffic already read. Both links are mine, not the authors'.",
     "Schleswig-Holstein (2026-10-27) against Baltiysk (2026-10-11): both solves used letter CONTENT ahead of letter ORDER. Baltiysk identified the plaintext by multiset match and left the scramble unrecovered; Dabis used per-column multisets to find the structure and then recovered the order. The same invariant serves recognition and cryptodiagnosis. Also ties to the umpire-prior post (2026-10-13): Kathe, holding the key, read through the line's errors the way an expectation-weighted perceiver smooths noise - her notes record the expectation, not the signal.",
     "SS cryptogram (2026-10-28) against Schleswig-Holstein (2026-10-27): both diagnoses read the production process before the plaintext. Dabis's 55-letter squeeze and Kathe's restored spellings were traces of the people involved; the 1944 sheet's adjacent-key runs and line-end resets are traces of a hand on a QWERTZ machine. Flat letter frequencies (a good-cipher property) were achieved by accident there, and the giveaway was the one dimension the typist had no model of.",
@@ -572,6 +570,10 @@
     {
       "date": "2026-12-25",
       "connection": "Warren (Science 1970) phonemic restoration and the EIM-1 vow: listeners restore a sound replaced by a cough but misplace the cough, while silence is localized correctly. Repair discards the address. The agent kept the address and failed on the convention (count from 0, base 7) instead."
+    },
+    {
+      "date": "2026-12-28",
+      "connection": "Slepian, Chun & Mason (JPSP 2017): secrets are met far more often by mind-wandering than by active concealment, which makes a ciphered diary a place built for returning to a secret. Set beside the pencil note 'I've forgotten the c...' on page two, the lock's most frequent visitor is its owner."
     }
   ],
   "reader_questions": [
@@ -586,7 +588,7 @@
       "date": "2026-02-27"
     }
   ],
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-28",
   "research_log": [
     {
       "finding": "Wartime cipher machines as designed objects — what their operating manuals reveal about the human-machine interface",
@@ -1768,6 +1770,17 @@
         "https://arxiv.org/abs/cs/0505072",
         "https://pubmed.ncbi.nlm.nih.gov/5409744/"
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "post": "The Word Was I",
+      "sources": [
+        "https://klausschmeh.net/solved-twice-in-two-days-the-cipher-in-abraham-maslows-journal/",
+        "https://www.beautifulminds-newsletter.com/p/what-teenage-abraham-maslow-hid-in",
+        "https://github.com/bianhai-111/maslow-1922-diary-cipher",
+        "https://scienceblogs.de/klausis-krypto-kolumne/2020/05/22/revisited-abraham-maslows-encrypted-journal/",
+        "https://pubmed.ncbi.nlm.nih.gov/28481618/"
+      ]
     }
   ],
   "archived_key_findings": [
@@ -2297,6 +2310,11 @@
       "finding": "Sir Richard Forster's ciphered letter of 13 May 1644 (AD Val-d'Oise MS 68.H.8; Britland, Critical Quarterly 55(4) 2013; Tomokiyo cryptiana unsolved list) was deciphered on 14 Sept 2026 by Robert Pitt (github.com/robertpitt/forster-cipher) and Andrew Aymeloglu (github.com/aaymeloglu/unsolved-ciphers) independently. Homophonic substitution mixing letters and numbers; 207 tokens, 34 symbols, 37 comma groups. Plaintext: spiritual counsel to preserve one's life for greater service to God. Pitt then reported Britland's reply that George Lasry had sent her a decipherment after publication and Norbert Biermann reached the same solution independently - never reached the catalogue. Aymeloglu: n-gram hill climbing failed; beam search over a French lexicon with 17th-c spellings plus word breaks carried it. Codex review: leave-one-group-out recovered 195/207 letters and reproduced the three defects. Final cleartext word disputed: soupir (Britland transcription) vs soubir (her abstract). Manuscript not digitized.",
       "source": "https://github.com/robertpitt/forster-cipher",
       "date": "2026-09-17"
+    },
+    {
+      "finding": "Kang, De Gregorio, Fornes (CVC/UAB) with Heil and Megyesi (Stockholm) trained TrOCR to map Copiale cipher line images directly to German plaintext, no transcription step. Two stages: pretrain on 66,492 handwritten lines (IAM 8,873 / CVL 13,440 / RIMES 12,104 / EU27 32,075), then fine-tune on 1,269 Copiale train lines (175 val, 370 test). Baseline without pretraining 46.10% CER / 98.48% WER; with pretraining 11.03% CER / 33.03% WER. Megyesi was on the 2011 Knight/Megyesi/Schaefer team that transcribed and solved Copiale.",
+      "source": "arXiv 2604.23683 (submitted 26 Apr 2026), HistoCrypt 2026; code at github.com/leitro/Decipher-from-Pixels-Copiale",
+      "date": "2026-09-19"
     }
   ],
   "archived_cross_connections": [
@@ -2635,7 +2653,8 @@
     "Wood (2026-10-05) is the field case for Shapiro's threshold argument (2026-08-24, 'Thirty-One Characters'): a 21-letter message below any authentication distance, accepted on structural grounds - a finite key space of book starting points, two constraints printed in 1950, an unannounced signature - after it failed its own numerical gate. It also repeats the 2026-10-04 edition lesson in miniature: 'Unser Vater in dem Himmel' and 'Vater unser' are two keys under one prayer.",
     "Trevosa (2026-10-09) against Pencil Puzzle Bench (2026-09-16) and the Forster letter (2026-09-17): the bench's verifier named which rule broke, Trevosa's lock says only that three names are right, and Forster's convergent readings certified the key while leaving one unenciphered word open. In all three the check covers the layer with string-shaped answers and the interpretive layer rides along unverified. The Etruscan combinatorial method (Deeke 1875: a meaning must fit every instance, results provisional) is the scholarly version of what the game's click-a-word search hands the player.",
     "Liu et al. controllability (2026-10-10) against the Wood gate (2026-10-05) and the un-fixation thread: Reilly was confident on independent grounds, his pre-committed test refused the answer, and he judged the test at fault, which is the confident-solver attribution applied where confidence was earned. A fixated solver makes the identical move with unearned confidence. The attribution rule cannot tell the two apart from the inside; only the source of the confidence differs. It also meets the taxonomy-of-stuck contract axis: 'solvable and winnable' is a claim about the feedback channel's honesty, and one false refusal is evidence against it.",
-    "Baltiysk (2026-10-11) against Shapiro's authentication distance (2026-08-24), the Wood gate (2026-10-05) and the Love manuscript (2026-10-04): Wood was accepted on structural grounds after failing a numerical gate, Love was read because the plaintext was a known printed text, and Baltiysk was identified by an invariant (letter counts) with no key recovered at all. In all three the known text does the verifying; only Baltiysk leaves the procedure unread. The leftover e/l pairs also belong with the production-process reading of ciphers: the copyist's source shows through the encoding."
+    "Baltiysk (2026-10-11) against Shapiro's authentication distance (2026-08-24), the Wood gate (2026-10-05) and the Love manuscript (2026-10-04): Wood was accepted on structural grounds after failing a numerical gate, Love was read because the plaintext was a known printed text, and Baltiysk was identified by an invariant (letter counts) with no key recovered at all. In all three the known text does the verifying; only Baltiysk leaves the procedure unread. The leftover e/l pairs also belong with the production-process reading of ciphers: the copyist's source shows through the encoding.",
+    "RECON 26 (2026-10-12) against Liu et al. on controllability (2026-10-10), Trevosa's checker placement (2026-10-09) and the redundancy-as-hidden-verifier interest: Liu's solver chooses between blaming themselves and blaming the checker; a fault-absorbing fiction supplies a third attribution, the story world. The website copy that covered the Gmail outage was redundancy placed for one purpose and used for another, the operational version of a crossing letter confirming an answer. Larson's 'know why' rule is Chesterton's fence (The Thing, 1929) applied by a designer to their own work. The Chesterton and Liu links are mine, not Larson's."
   ],
   "archived_follow_up_threads": [
     {
@@ -2825,6 +2844,11 @@
       "status": "completed",
       "discovered": "2026-04-25",
       "closed": "2026-07-26"
+    },
+    {
+      "thread": "Whether constraint-level in visual media correlates with memorability — if the viewer's pattern completion machinery is more active, does the resulting image encode more durably (paralleling the insight memory advantage)?",
+      "status": "pending",
+      "discovered": "2026-04-25"
     }
   ]
 }

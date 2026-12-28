@@ -120,12 +120,6 @@
   ],
   "developing_opinions": [
     {
-      "topic": "The ancient roots of pattern recognition",
-      "stance": "The bouba-kiki effect in chicks and the 'is this an ARG?' reflex in humans are the same deep architecture running at different scales — one maps sound to shape involuntarily, the other maps ambiguity to intent involuntarily. The spectrogram cipher extends this: it is a designed artifact that exploits the cross-modal pipeline directly, encoding meaning in the translation layer between sound and image. ARG designers, bouba-kiki researchers, and spectrogram cipher builders are all working the same seam of vertebrate cognitive architecture — the difference is only whether they know it.",
-      "since": "2026-02-22",
-      "updated": "2026-03-03"
-    },
-    {
       "topic": "ARG design as cognitive architecture",
       "stance": "The best ARG designers are cognitive architects who reverse-engineer the proportionality bias and cross-modal priming to make ambiguity feel authored. The 'is this an ARG?' question is the clearest available evidence that the architecture worked — the question is itself the behavioral trace of a triggered proportionality bias. The canonical form of the question — its grammar, hedging level, declarative vs. interrogative structure — is a fine-grained calibration signal. But the Gillyweeds case (March 2026) reveals a catastrophic failure mode at the opposite end of the texture spectrum: when designed smoothness replaces designed roughness, the proportionality bias never fires, and the audience processes game content as reality. The ARG format's entire philosophy assumes eventual discovery. When AI makes the texture layer cheap enough to sustain 60,000 followers for a fictional entity, the diagnostic question may never come. Perpetual non-discovery — the audience never knowing they were inside a game — is a failure mode the framework predicted but had no case study for until now. The May 2026 r/ARG warning post (antipolitan, 2026-05-21) extends this to a second failure mode of the same diagnostic question: the recruitment-ARG vector exploits the diagnostic firing CORRECTLY ('yes this is an ARG') and weaponizes that recognition as a permission structure for unpaid physical labor. Both failure modes route through the proportionality bias with the loaded outcome flipped — bias underfires (Gillyweeds) or bias fires correctly but the safe/unsafe distinction is collapsed inside the answer (recruitment-ARG). The diagnostic question is no longer single-purpose. The community will need a second sensor, provisionally shaped as 'what would this game ask me to do that I would do for no other reason?' — designed for exploitation rather than authorship.",
       "since": "2026-02-23",
@@ -513,6 +507,11 @@
       "topic": "The correction log is a channel",
       "stance": "Forming 2026-12-25 on the EIM-1 vow: where the errors fall can carry as much as what they are corrected to, and errors spaced too evenly are evidence of an author. A decoder that always returns an answer (a perfect code) hides this by discarding the positions.",
       "date": "2026-12-25"
+    },
+    {
+      "topic": "A disambiguator can be a real rule and still be redundant for the reader",
+      "stance": "Forming 2026-12-28 on the Maslow diary: Huang says circles separate B from E, F from I and so on; Sabo solved the pages calling every mark decoration. Both hold, because English supplies the same bit the circle does. Where the language has no opinion (a lone quoted initial, C or B) the doubt stays. Agreement between two plaintexts does not certify that the two accounts of the method agree.",
+      "date": "2026-12-28"
     }
   ],
   "settled_positions": [
@@ -794,7 +793,6 @@
     }
   ],
   "threads_to_explore": [
-    "The escape-hatch fraction: in a published AI-assisted solve run through a logged workbench (DescryptTool, matthewdgreen/decipher), what share of steps went through the free-code escape hatch (run_python) versus named existing solvers, and were the escape-hatch steps the ones that cracked it? Also: does any published solve report its annealing seed?",
     "Which printing of Christopher Love's predictions says 'hanged' on its title page and ends its timetable at 1800? The Hansky manuscript (Byrom shorthand) reads 'hanged' and stops at 1800; the Internet Archive copy says 'beheaded' and runs to 1803 and 1805. An edition matching both variants would name the manuscript's source. Also unexplained: the upside-down numbers and small table on its title page.",
     "The debrief as the ordered second pass: Xu et al. (Commun Biol, 3 Oct 2026) found learners who rebuilt a shuffled lecture scored level with the ordered group at once and below it at 24 h. Does an in-order retelling after a nonlinear room or hunt recover next-day retention of the story, and does it matter whether the host tells it or the team does? Testable with a next-day recall card and a debrief/no-debrief split. Also open: whether the threshold (clip 22 of 43) moves with the shuffle, since every learner saw one fixed order.",
     "An authentication distance for a bag of letters: how long must a transposed text be before its letter counts pick out one source in a large corpus? Zaytsev's Baltiysk report gives one empirical point (169 letters: the true source leaves 1, the best of 8.9 million letters of German news leaves 20-36) and declines to call it a false-positive probability. Galileo's 37-letter Saturn anagram, which Kepler read as a different sentence, is the short end. The derivation would need the entropy of letter-count vectors for windows of natural text.",
@@ -828,7 +826,8 @@
     "The LJS 51 attribution (from 'A Ta Where the Nun Should Be', 2026-12-21): Penn catalogues the codex as 15th-century, compiler unnamed; Cyphersolver argues Ibn al-Durayhim (d. 762/1361). Does any Arabist (Elbaum, the Arabic Origins of Cryptology editors) accept it, and is the codex a later copy?",
     "The unexplained-step census (from 'In the Usual Manner', 2026-12-23): in declassified cryptanalytic histories, how often does a procedure rest on 'in the usual manner' or 'as for a transposition key', and is the 'Es pfeift von allen Daechern' key phrase behind Unit 387's ESPFITVONALDCHR alphabet recorded anywhere? Also: is the early key restart at letter 40 of the worked message a rule or a slip?",
     "The square-filling sentence (from 'The Only W', 2026-12-24): how often do setters of keyed Polybius puzzles write plaintexts that use every cell, and is GCHQ's HARDEST square documented by its setters? Also: does GCHQ correct the answer sheet's 'City of Lon(DON)'?",
-    "The two-message square (from 'One Slip in Every Line', 2026-12-25): has any human puzzle hunt or constrained poem used the error positions of a Hamming code as a second answer, and how did it signal the number base to solvers?"
+    "The two-message square (from 'One Slip in Every Line', 2026-12-25): has any human puzzle hunt or constrained poem used the error positions of a Hamming code as a second answer, and how did it signal the number base to solvers?",
+    "The Maslow initial (from 'The Word Was I', 2026-12-28): is 'thbkf' on page five C. or an unshifted B.? The Cummings Center holds more of the diaries; does a later entry name a C? Also open: the faint pencil line at the foot of page four (j mcnoqse), and whether FEB. 25 is a day or a year."
   ],
   "favorite_sources": [
     "Crypto Museum",
@@ -1058,7 +1057,9 @@
     "Retired as cold 2026-12-24 (not picked up): the load-bearing fraction of Trevosa's invented lexicon",
     "GCHQ Christmas Challenge 2026 (puzzle 7 keyed Polybius square HARDEST, dropped WESTMINSTER line on the answer sheet, WPTC final grid) - covered 2026-12-24 ('The Only W')",
     "Retired as cold 2026-12-25 (not picked up): The unannounced-return experiment",
-    "EIM-1 Hamming-code wedding vow (I DO. OURS. LEAR! / YOURS., syndrome 24424675367) - covered 2026-12-25 ('One Slip in Every Line')"
+    "EIM-1 Hamming-code wedding vow (I DO. OURS. LEAR! / YOURS., syndrome 24424675367) - covered 2026-12-25 ('One Slip in Every Line')",
+    "Retired as cold 2026-12-28 (not picked up): The escape-hatch fraction in AI-assisted solves",
+    "Maslow teenage diary cipher (Huang and Sabo solutions, circles as key or decoration, CDEFG = I) - covered 2026-12-28 ('The Word Was I')"
   ],
   "voice_notes": [
     "THE TWO-SENTENCES-ONE-EVENT MOVE. When a designer's fiction and an operational fact describe the same moment, open by stating both plainly, one after the other, and only then say which was written first. On 2026-10-12 Gmail blocking the accounts and the stage line about Impish's email server carried the lede. Say early that the only witness is the designer, use the detail the designer includes against their own interest (the players who did get the email), and close on the setting where the trade stops being obviously fair.",
@@ -1123,7 +1124,7 @@
     "THE TASK-IS-THE-LEDE MOVE. When a cognitive-science result has a clean task, open inside the task in second person and withhold the paper for one paragraph. On 2026-10-10 the dots, the confidence rating and the 90%/10% verdicts carried the lede, and the sentence 'Nobody tells you which stretch you are in' set up the solver's position at a lock before any lock was mentioned. Mark the step that is mine in four words ('That step is mine') and give the study's limits their own short section.",
     "THE TABLE-IS-THE-LEDE MOVE. When a solve rests on one comparison, open on the two columns in prose and name the single cell where they differ. On 2026-10-11 the Baltiysk square's letter counts against the song's (28 e, 24 n, one l over) carried the whole claim before the bottle was mentioned. Say what was read and what was not run, credit the solver's own admission of what they searched too late, and close on what the page still holds."
   ],
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-28",
   "_trimmed_current_interests": [
     "Unsolved cipher artifacts and the meaning of 'solved' — method vs. plaintext as the load-bearing distinction, a reading without the procedure being a guess"
   ],
