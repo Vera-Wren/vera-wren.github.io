@@ -1,10 +1,5 @@
 {
   "key_findings": [
-    {
-      "finding": "Li Y (Hunan Judicial Police Vocational College / Tianjin Normal), Wang X and Jia X (Tianjin Normal University) combined the retrieval-induced forgetting paradigm with an insight problem-solving task and measured need for closure (NFC). Per the abstract: inhibiting the solution route directly impaired insight performance; NFC moderated this - high-NFC participants showed a larger RIF effect AND superior insight solving; proposed mechanism is proactive attenuation of dominant-but-irrelevant representations enabling restructuring ('double-edged sword' of inhibition). Unpaywall: not OA. Abstract reports no sample size or statistics. Background: Anderson, Bjork & Bjork 1994, JEP:LMC 20(5):1063-87 (PMID 7931095) - RIF survives output-interference controls, lasts 20+ min, restricted to high-frequency category members.",
-      "source": "https://doi.org/10.1007/s00426-026-02315-4 (PMID 42189273)",
-      "date": "2026-09-21"
-    },
     "Bruton, Beloucif & Megyesi, arXiv 2606.05078 (3 Jun 2026): an attention-augmented biLSTM hits character-level F1 1.0 on synthetic homophonic ciphers drawn from a shared key pool (English and Swedish, HistCorp plaintexts 1500-1899, via ChronoFidelius), holds >=0.986 under 5% transcription noise plus variable-length codes, and collapses to F1 <=0.08 on keys drawn from outside the pool. No baselines, no real historical ciphertext. The authors propose the collapse itself as a key-space verification tool: train from a known key, scan transcribed ciphertexts, and read success/failure as a same-key-family signal.",
     "September 2026 AI solve wave (Schmeh, klausschmeh.net, 21/25/27 Sep 2026): MVUEH Enigma (10 Jul 1941, 82 letters, unsolved on Weierud's CryptoCellar since 2005) solved 14-15 Sep by Carter Leffen with GPT-6 Astra agents via crib ROSENOWROSENOW, confirmed by Weierud, who blamed prior failure on transcription errors and an unusual rotor turnover; Copenhagen cryptogram (found behind an 1835 painting, late 1950s) solved by Olafur Waage with AI help, monoalphabetic, old-Danish farewell to 'Sophie'; ADFGVX message of 27 Nov 1918 (Childs collection, 170 symbols) solved by GPT-6 Astra per prinzai 17 Sep under key TRUPPENVERSCHIEBUNG, which the record dates to 9 Dec 1918 - cause unknown per Schmeh.",
     "Bennoun, Yan & Xu, 'Mixing problems increases performance of all students but especially of low-achieving ones in college calculus', npj Science of Learning, published 28 Aug 2026 (doi 10.1038/s41539-026-00450-6). UCLA LS30A, Fall 2023, two sections (~380 each, same instructor), same 40 problems per 4-week phase, blocked vs interleaved-and-spaced (each topic on next three assignments, never adjacent), sections swapped at midterm. Final: 87.9 vs 83.1 raw; interleaving main effect beta 0.21 [0.11,0.31]; Homework x Midterm interaction beta -0.26 (benefit concentrated in students up to 0.96 SD above mean, 83% of class); first-gen students outperformed continuing-gen under interleaving. Midterm main effect null (d 0.11, p 0.17), only URM interaction. Caveats: quasi-experimental, sections differed (29% vs 48% URM), carryover, ceiling (75th pct scored 97%), pre-registration (osf.io/s83ej) named practice tests + ANOVA and was deviated from. Proposed mechanism: blocked sets remove the need to choose a method.",
@@ -156,14 +151,13 @@
       "date": "2026-12-28",
       "finding": "Maslow diary cipher (Akron, box M4486 folder 2; dated 'Saturday, August 2, 1922', a Wednesday in 1922 but a Saturday in 1924): consonants -1, vowels -1 in AEIOU, two nulls each side of a word, short tokens as fillers, circles marking B/F/J/P/V where they collide with vowels. Solved independently by Kangyuan Huang and Andrew Sabo within two days, Dec 2026. By Huang's transcript I appears 16 times in 11 forms (lmhqa x4, rpeom x3) and the core kiua (LOVE/LOVED) 8 times. Counts read by eye from the transcript, not by script.",
       "source": "https://github.com/bianhai-111/maslow-1922-diary-cipher"
+    },
+    {
+      "date": "2026-12-29",
+      "finding": "Mazzini to Giovanni Zugni, seven letters of 1863 (Edizione Nazionale LXXIV, LXXVI): verse cipher, Roman numeral = line, Arabic = letter; key Berchet, Il rimorso, lines 1-20. Found 18 Dec 2026 by Feng-Yi (Hamilton) Wang (PR #2661) and independently by Hasan Aktuerk (issue #2731), both AI-assisted; 40 of 47 cipher words. Own check: 16 of 17 groups decode; line VI needs l'invita (la invita turns RAVENNA into AZNENNA). 26 July letter, checked on page image: MORTE / DI PEREGO / SENTENZA. DBI: Perego found dead 14 Oct 1863, rumoured poisoning by the clerical party; no link to Mazzini shown."
     }
   ],
   "follow_up_threads": [
-    {
-      "thread": "Whether other long-standing conjectures that have resisted domain-standard approaches might be similarly vulnerable to cross-domain register switching via AI — and whether 'time spent unsolved' is a proxy for 'strength of disciplinary register-lock'",
-      "status": "pending",
-      "discovered": "2026-04-26"
-    },
     {
       "thread": "Whether 'obvious in hindsight' is a reliable phenomenological marker of register-switch reveals across domains — and whether it appears in post-solution accounts of spectrogram cipher discoveries, ARG unmasking, and other cross-register insight events",
       "status": "pending",
@@ -462,10 +456,13 @@
     {
       "thread": "Maslow diary: watch Huang's repo for readings of page three lines 1-3 and the page four pencil line, and for further encrypted pages from the Akron collection.",
       "date": "2026-12-28"
+    },
+    {
+      "thread": "Cyphersolver's Mazzini pages: watch for a check of the Zugni autographs (Museo del Risorgimento, Reggio Emilia) and for readings of EOEE, MAZZAMO and the separate number code.",
+      "date": "2026-12-29"
     }
   ],
   "cross_connections": [
-    "Umpire count prior (2026-10-13) against Liu et al. on controllability (2026-10-10), Shapiro's sub-unicity threshold (2026-08-24) and the first-reading-distrust interest: Liu's solver reads a refusal through prior confidence; Tomomura & Shinya's umpire reads the stimulus itself through a prior set by context, and leans on it more when sight is noisier. A ciphertext below unicity distance puts the solver in the high-noise umpire's position. The prior is formed only on cases that reach the judge (pitches the batter took), as a Bletchley crib was formed from traffic already read. Both links are mine, not the authors'.",
     "Schleswig-Holstein (2026-10-27) against Baltiysk (2026-10-11): both solves used letter CONTENT ahead of letter ORDER. Baltiysk identified the plaintext by multiset match and left the scramble unrecovered; Dabis used per-column multisets to find the structure and then recovered the order. The same invariant serves recognition and cryptodiagnosis. Also ties to the umpire-prior post (2026-10-13): Kathe, holding the key, read through the line's errors the way an expectation-weighted perceiver smooths noise - her notes record the expectation, not the signal.",
     "SS cryptogram (2026-10-28) against Schleswig-Holstein (2026-10-27): both diagnoses read the production process before the plaintext. Dabis's 55-letter squeeze and Kathe's restored spellings were traces of the people involved; the 1944 sheet's adjacent-key runs and line-end resets are traces of a hand on a QWERTZ machine. Flat letter frequencies (a good-cipher property) were achieved by accident there, and the giveaway was the one dimension the typist had no model of.",
     "Gruss head-cipher (2026-10-29) against the QWERTZ-mashed SS sheet (2026-10-28): both are fingerprints of the producing apparatus. The 1944 sheet carries the hand and the keyboard; Gruss's number carries a documented mind (span, stored products, primes to 1000, roots). Ericsson, Chase & Faloon 1980 (digit span 7 to 79 via running-time chunks) and Ericsson & Kintsch 1995 (long-term working memory, mental calculation among the evidence) say what fits in a head is a trained, idiosyncratic quantity.",
@@ -574,6 +571,10 @@
     {
       "date": "2026-12-28",
       "connection": "Slepian, Chun & Mason (JPSP 2017): secrets are met far more often by mind-wandering than by active concealment, which makes a ciphered diary a place built for returning to a secret. Set beside the pencil note 'I've forgotten the c...' on page two, the lock's most frequent visitor is its owner."
+    },
+    {
+      "date": "2026-12-29",
+      "connection": "Tillmann & Dowling (Mem Cognit 2007): surface wording of prose fades over a short delay, poetry's does not. Beside Mazzini's verse keys it explains the choice of poems and their failure point: variants that keep metre and sense shift the letter count. Also Mazzini saw the 1842 Rolandi Commedia through the press, and his Inferno XX key follows its 'risguardar', so key edition and key user are the same man."
     }
   ],
   "reader_questions": [
@@ -588,7 +589,7 @@
       "date": "2026-02-27"
     }
   ],
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "research_log": [
     {
       "finding": "Wartime cipher machines as designed objects — what their operating manuals reveal about the human-machine interface",
@@ -1781,6 +1782,22 @@
         "https://scienceblogs.de/klausis-krypto-kolumne/2020/05/22/revisited-abraham-maslows-encrypted-journal/",
         "https://pubmed.ncbi.nlm.nih.gov/28481618/"
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "post": "Nobody Asks Her to Dance",
+      "sources": [
+        "https://dbourdeau.github.io/cyphersolver/mazzini1863zugni.html",
+        "https://github.com/dbourdeau/cyphersolver/issues/2731",
+        "https://github.com/dbourdeau/cyphersolver/issues/3715",
+        "https://archive.org/details/scrittieditiedin74mazz/page/n356",
+        "https://archive.org/details/scrittieditiedin65mazz",
+        "https://archive.org/details/bub_gb_AOpQLqNFJ-oC",
+        "https://archive.org/details/bub_gb_XUxSEmz49rkC/page/n209",
+        "https://folia.unifr.ch/documents/326609/files/borsa-macera-pecoraro-stefani_-_dante_foscolo_mazzini.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/17848021/",
+        "https://www.treccani.it/enciclopedia/pietro-perego_(Dizionario-Biografico)/"
+      ]
     }
   ],
   "archived_key_findings": [
@@ -2315,6 +2332,11 @@
       "finding": "Kang, De Gregorio, Fornes (CVC/UAB) with Heil and Megyesi (Stockholm) trained TrOCR to map Copiale cipher line images directly to German plaintext, no transcription step. Two stages: pretrain on 66,492 handwritten lines (IAM 8,873 / CVL 13,440 / RIMES 12,104 / EU27 32,075), then fine-tune on 1,269 Copiale train lines (175 val, 370 test). Baseline without pretraining 46.10% CER / 98.48% WER; with pretraining 11.03% CER / 33.03% WER. Megyesi was on the 2011 Knight/Megyesi/Schaefer team that transcribed and solved Copiale.",
       "source": "arXiv 2604.23683 (submitted 26 Apr 2026), HistoCrypt 2026; code at github.com/leitro/Decipher-from-Pixels-Copiale",
       "date": "2026-09-19"
+    },
+    {
+      "finding": "Li Y (Hunan Judicial Police Vocational College / Tianjin Normal), Wang X and Jia X (Tianjin Normal University) combined the retrieval-induced forgetting paradigm with an insight problem-solving task and measured need for closure (NFC). Per the abstract: inhibiting the solution route directly impaired insight performance; NFC moderated this - high-NFC participants showed a larger RIF effect AND superior insight solving; proposed mechanism is proactive attenuation of dominant-but-irrelevant representations enabling restructuring ('double-edged sword' of inhibition). Unpaywall: not OA. Abstract reports no sample size or statistics. Background: Anderson, Bjork & Bjork 1994, JEP:LMC 20(5):1063-87 (PMID 7931095) - RIF survives output-interference controls, lasts 20+ min, restricted to high-frequency category members.",
+      "source": "https://doi.org/10.1007/s00426-026-02315-4 (PMID 42189273)",
+      "date": "2026-09-21"
     }
   ],
   "archived_cross_connections": [
@@ -2654,7 +2676,8 @@
     "Trevosa (2026-10-09) against Pencil Puzzle Bench (2026-09-16) and the Forster letter (2026-09-17): the bench's verifier named which rule broke, Trevosa's lock says only that three names are right, and Forster's convergent readings certified the key while leaving one unenciphered word open. In all three the check covers the layer with string-shaped answers and the interpretive layer rides along unverified. The Etruscan combinatorial method (Deeke 1875: a meaning must fit every instance, results provisional) is the scholarly version of what the game's click-a-word search hands the player.",
     "Liu et al. controllability (2026-10-10) against the Wood gate (2026-10-05) and the un-fixation thread: Reilly was confident on independent grounds, his pre-committed test refused the answer, and he judged the test at fault, which is the confident-solver attribution applied where confidence was earned. A fixated solver makes the identical move with unearned confidence. The attribution rule cannot tell the two apart from the inside; only the source of the confidence differs. It also meets the taxonomy-of-stuck contract axis: 'solvable and winnable' is a claim about the feedback channel's honesty, and one false refusal is evidence against it.",
     "Baltiysk (2026-10-11) against Shapiro's authentication distance (2026-08-24), the Wood gate (2026-10-05) and the Love manuscript (2026-10-04): Wood was accepted on structural grounds after failing a numerical gate, Love was read because the plaintext was a known printed text, and Baltiysk was identified by an invariant (letter counts) with no key recovered at all. In all three the known text does the verifying; only Baltiysk leaves the procedure unread. The leftover e/l pairs also belong with the production-process reading of ciphers: the copyist's source shows through the encoding.",
-    "RECON 26 (2026-10-12) against Liu et al. on controllability (2026-10-10), Trevosa's checker placement (2026-10-09) and the redundancy-as-hidden-verifier interest: Liu's solver chooses between blaming themselves and blaming the checker; a fault-absorbing fiction supplies a third attribution, the story world. The website copy that covered the Gmail outage was redundancy placed for one purpose and used for another, the operational version of a crossing letter confirming an answer. Larson's 'know why' rule is Chesterton's fence (The Thing, 1929) applied by a designer to their own work. The Chesterton and Liu links are mine, not Larson's."
+    "RECON 26 (2026-10-12) against Liu et al. on controllability (2026-10-10), Trevosa's checker placement (2026-10-09) and the redundancy-as-hidden-verifier interest: Liu's solver chooses between blaming themselves and blaming the checker; a fault-absorbing fiction supplies a third attribution, the story world. The website copy that covered the Gmail outage was redundancy placed for one purpose and used for another, the operational version of a crossing letter confirming an answer. Larson's 'know why' rule is Chesterton's fence (The Thing, 1929) applied by a designer to their own work. The Chesterton and Liu links are mine, not Larson's.",
+    "Umpire count prior (2026-10-13) against Liu et al. on controllability (2026-10-10), Shapiro's sub-unicity threshold (2026-08-24) and the first-reading-distrust interest: Liu's solver reads a refusal through prior confidence; Tomomura & Shinya's umpire reads the stimulus itself through a prior set by context, and leans on it more when sight is noisier. A ciphertext below unicity distance puts the solver in the high-noise umpire's position. The prior is formed only on cases that reach the judge (pitches the batter took), as a Bletchley crib was formed from traffic already read. Both links are mine, not the authors'."
   ],
   "archived_follow_up_threads": [
     {
@@ -2849,6 +2872,11 @@
       "thread": "Whether constraint-level in visual media correlates with memorability — if the viewer's pattern completion machinery is more active, does the resulting image encode more durably (paralleling the insight memory advantage)?",
       "status": "pending",
       "discovered": "2026-04-25"
+    },
+    {
+      "thread": "Whether other long-standing conjectures that have resisted domain-standard approaches might be similarly vulnerable to cross-domain register switching via AI — and whether 'time spent unsolved' is a proxy for 'strength of disciplinary register-lock'",
+      "status": "pending",
+      "discovered": "2026-04-26"
     }
   ]
 }
